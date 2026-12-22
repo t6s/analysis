@@ -451,7 +451,7 @@ HB.mixin Record Content_isMeasure d (T : semiRingOfSetsType d)
       (mu x >= ereal_inf (mu @` ((>= x)%O `&` measurable)))%E ;
 *)
   measure_monotone : forall x y , x `<=` y -> (mu x <= mu y)%E ;
-  measure_ge_inf : forall x, (mu x >= mclosure mu x)%E ;
+  mclosure_le : forall x, (mu x >= mclosure mu x)%E ;
   measure_semi_sigma_additive : semi_sigma_additive mu }.
 
 #[short(type=measure)]
@@ -486,7 +486,7 @@ HB.factory Record isMeasure d (T : semiRingOfSetsType d) (R : realFieldType)
   measure_ge0 : forall x, (0 <= mu x)%E ;
   measure_semi_sigma_additive : semi_sigma_additive mu ;
   measure_monotone : forall x y , x `<=` y -> (mu x <= mu y)%E ;
-  measure_ge_inf : forall x, (mu x >= mclosure mu x)%E ; }.
+  mclosure_le : forall x, (mu x >= mclosure mu x)%E ; }.
 
 HB.builders Context d (T : semiRingOfSetsType d) (R : realFieldType)
   (mu : set T -> \bar R) & isMeasure _ T R mu.
@@ -501,7 +501,7 @@ Qed.
 HB.instance Definition _ := isContent.Build d T R mu
   measure_ge0 semi_additive_mu.
 HB.instance Definition _ := Content_isMeasure.Build d T R mu
-  measure_monotone measure_ge_inf measure_semi_sigma_additive.
+  measure_monotone mclosure_le measure_semi_sigma_additive.
 HB.end.
 
 #[global] Hint Extern 0 (_ set0 = 0%R)%E => solve [apply: measure0] : core.
@@ -534,7 +534,7 @@ Context {d} {R : realType} {T : semiRingOfSetsType d}
 
 Lemma measure_inf (X : set T) : (mclosure mu X = mu X)%E.
 Proof.
-apply: le_anti; rewrite measure_ge_inf/=.
+apply: le_anti; rewrite mclosure_le/=.
 rewrite /mclosure.
 apply/ereal_infP => _/= [Y [XY mY] <-] .
 exact: measure_monotone.
@@ -584,7 +584,7 @@ exists (\sum_(k < n) mclosure (m k) B).
   exists (\bigcap_(X in subset B `&` measurable) X).
     split; first by apply: sub_bigcap => X/= [].
     apply: (@bigcap_measurable _ _ idfun).
-have := measure_ge_inf
+have := mclosure_le
 rewrite /msum.
 
 XXXXX
