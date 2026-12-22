@@ -427,20 +427,43 @@ End content_on_ring_of_sets.
 #[global]
 Hint Resolve measureU measure_bigsetU : core.
 
+Definition mclosure d (T : semiRingOfSetsType d) (R : realFieldType) (mu : set T -> \bar R) x :=
+  (ereal_inf [set mu y | y in subset x `&` measurable]%classic)%E.
+
+(* NB for the reviewer
+   the set given to ereal_inf can also be succingly written as
+   ,
+   but this notation breaks and results in a terrible output when printing:
+
+  measure_ge_inf :
+  forall {d : measure_display} {T : semiRingOfSetsType d} {R : realFieldType} 
+    {s : measure T R} (x : set T),
+  (s x <=
+   ereal_inf
+     [set s x
+        | x in (fun x0 : SetOrder.Internal.classical_sets_set__canonical__Order_Preorder =>
+                (x <= x0)%O)
+               `&` d.-measurable])%E *)
 HB.mixin Record Content_isMeasure d (T : semiRingOfSetsType d)
-    (R : numFieldType) (mu : set T -> \bar R) & Content d mu := {
+    (R : realFieldType) (mu : set T -> \bar R) & Content d mu := {
+(*
+  measure_ge_inf : forall x,
+      (mu x >= ereal_inf (mu @` ((>= x)%O `&` measurable)))%E ;
+*)
+  measure_monotone : forall x y , x `<=` y -> (mu x <= mu y)%E ;
+  measure_ge_inf : forall x, (mu x >= mclosure mu x)%E ;
   measure_semi_sigma_additive : semi_sigma_additive mu }.
 
 #[short(type=measure)]
 HB.structure Definition Measure d (T : semiRingOfSetsType d)
-    (R : numFieldType) :=
+    (R : realFieldType) :=
   {mu of Content d mu & Content_isMeasure d T R mu }.
 
 Notation "{ 'measure' 'set' T '->' '\bar' R }" := (measure T%type R)
   : ring_scope.
 
 Section measure_signed.
-Context d (R : numFieldType) (T : semiRingOfSetsType d).
+Context d (R : realFieldType) (T : semiRingOfSetsType d).
 
 Variable mu : {measure set T -> \bar R}.
 
@@ -461,7 +484,9 @@ HB.factory Record isMeasure d (T : semiRingOfSetsType d) (R : realFieldType)
     (mu : set T -> \bar R) := {
   measure0 : mu set0 = 0 ;
   measure_ge0 : forall x, (0 <= mu x)%E ;
-  measure_semi_sigma_additive : semi_sigma_additive mu }.
+  measure_semi_sigma_additive : semi_sigma_additive mu ;
+  measure_monotone : forall x y , x `<=` y -> (mu x <= mu y)%E ;
+  measure_ge_inf : forall x, (mu x >= mclosure mu x)%E ; }.
 
 HB.builders Context d (T : semiRingOfSetsType d) (R : realFieldType)
   (mu : set T -> \bar R) & isMeasure _ T R mu.
@@ -476,21 +501,25 @@ Qed.
 HB.instance Definition _ := isContent.Build d T R mu
   measure_ge0 semi_additive_mu.
 HB.instance Definition _ := Content_isMeasure.Build d T R mu
-  measure_semi_sigma_additive.
+  measure_monotone measure_ge_inf measure_semi_sigma_additive.
 HB.end.
+
+#[global] Hint Extern 0 (_ set0 = 0%R)%E => solve [apply: measure0] : core.
+#[global] Hint Extern 0 (is_true (0%:E <= _)) => solve [apply: measure_ge0] : core.
 
 Lemma eq_measure d (T : measurableType d) (R : realFieldType)
   (m1 m2 : {measure set T -> \bar R}) :
   (m1 = m2 :> (set T -> \bar R)) -> m1 = m2.
 Proof.
-move: m1 m2 => [m1 [[m10 m1ge0 [m1sa]]]] [m2 [[+ + [+]]]] /= m1m2.
-rewrite -{}m1m2 => m10' m1ge0' m1sa'; f_equal.
-by rewrite (_ : m10' = m10)// (_ : m1ge0' = m1ge0)// (_ : m1sa' = m1sa).
+move: m1 m2 => [m1 [[m10 m1ge0 [m1sa m1mono m1inf]]]] [m2 [[+ + [+ + +]]]] /= m1m2.
+rewrite -{}m1m2 => m10' m1ge0' m1sa' m1mono' m1inf'; f_equal.
+rewrite (_ : m10' = m10)// (_ : m1mono' = m1mono)// (_ : m1ge0' = m1ge0)//.
+by rewrite (_ : m1sa' = m1sa)// (_ : m1inf = m1inf').
 Qed.
 
 Section measure_lemmas.
-Context d (R : realFieldType) (T : semiRingOfSetsType d).
-Variable mu : {measure set T -> \bar R}.
+Context {d} {R : realFieldType} {T : semiRingOfSetsType d}
+  (mu : {measure set T -> \bar R}).
 
 Lemma measure_semi_bigcup A : (forall i : nat, measurable (A i)) ->
     trivIset setT A -> measurable (\bigcup_n A n) ->
@@ -499,8 +528,18 @@ Proof. by move=> Am Atriv /measure_semi_sigma_additive/cvg_lim<-//. Qed.
 
 End measure_lemmas.
 
-#[global] Hint Extern 0 (_ set0 = 0%R)%E => solve [apply: measure0] : core.
-#[global] Hint Extern 0 (is_true (0%:E <= _)) => solve [apply: measure_ge0] : core.
+Section real_measure_lemmas.
+Context {d} {R : realType} {T : semiRingOfSetsType d}
+  (mu : {measure set T -> \bar R}).
+
+Lemma measure_inf (X : set T) : (mclosure mu X = mu X)%E.
+Proof.
+apply: le_anti; rewrite measure_ge_inf/=.
+rewrite /mclosure.
+apply/ereal_infP => _/= [Y [XY mY] <-] .
+exact: measure_monotone.
+Qed.
+End real_measure_lemmas.
 
 Section measure_lemmas.
 Context d (R : realFieldType) (T : sigmaRingType d).
@@ -534,6 +573,24 @@ Variables (m : {measure set T -> \bar R}^nat) (n : nat).
 
 Definition msum (A : set T) : \bar R := \sum_(k < n) m k A.
 
+Let msum_ge_inf B : mclosure msum B <= msum B.
+Proof.
+apply/ge_ereal_inf.
+simpl.
+
+XXXXX
+
+exists (\sum_(k < n) mclosure (m k) B).
+  exists (\bigcap_(X in subset B `&` measurable) X).
+    split; first by apply: sub_bigcap => X/= [].
+    apply: (@bigcap_measurable _ _ idfun).
+have := measure_ge_inf
+rewrite /msum.
+
+XXXXX
+
+by rewrite /msum big1// => ? ?; rewrite measure_inf. Qed.
+
 Let msum0 : msum set0 = 0. Proof. by rewrite /msum big1. Qed.
 
 Let msum_ge0 B : 0 <= msum B. Proof. by rewrite /msum; apply: sume_ge0. Qed.
@@ -548,7 +605,7 @@ exact: measure_semi_bigcup.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _ msum
-  msum0 msum_ge0 msum_sigma_additive.
+  msum_n0 msum0 msum_ge0 msum_sigma_additive.
 
 End measure_sum.
 Arguments msum {d T R}.
@@ -558,6 +615,9 @@ Local Open Scope ereal_scope.
 Context {d} {T : sigmaRingType d} {R : realFieldType}.
 
 Definition mzero (A : set T) : \bar R := 0.
+
+Let mzero_n0 B : B \notin measurable -> mzero B = 0.
+Proof. by []. Qed.
 
 Let mzero0 : mzero set0 = 0. Proof. by []. Qed.
 
@@ -570,7 +630,7 @@ by apply/funext => n; rewrite big1.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _ mzero
-  mzero0 mzero_ge0 mzero_sigma_additive.
+  mzero_n0 mzero0 mzero_ge0 mzero_sigma_additive.
 
 End measure_zero.
 Arguments mzero {d T R}.
@@ -599,6 +659,9 @@ Variables (r : {nonneg R}) (m : {measure set T -> \bar R}).
 
 Definition mscale (A : set T) : \bar R := r%:num%:E * m A.
 
+Let mscale_n0 B : B \notin measurable -> mscale B = 0.
+Proof. by move=> ?; rewrite /mscale nonmeasurable0// mule0. Qed.
+
 Let mscale0 : mscale set0 = 0. Proof. by rewrite /mscale measure0 mule0. Qed.
 
 Let mscale_ge0 B : 0 <= mscale B.
@@ -616,7 +679,7 @@ by apply: cvgeZl => //; exact: measure_semi_sigma_additive.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _ mscale
-  mscale0 mscale_ge0 mscale_sigma_additive.
+  mscale_n0 mscale0 mscale_ge0 mscale_sigma_additive.
 
 End measure_scale.
 Arguments mscale {d T R}.
@@ -627,6 +690,13 @@ Context d (T : sigmaRingType d) (R : realType).
 Variables (m : {measure set T -> \bar R}^nat) (n : nat).
 
 Definition mseries (A : set T) : \bar R := \sum_(n <= k <oo) m k A.
+
+Let mseries_n0 B : B \notin measurable -> mseries B = 0.
+Proof.
+move=> ?.
+rewrite /mseries ereal_series nneseries_esum// esum1//.
+move=> *; exact: nonmeasurable0.
+Qed.
 
 Let mseries0 : mseries set0 = 0.
 Proof. by rewrite /mseries ereal_series eseries0. Qed.
@@ -652,14 +722,14 @@ by rewrite /mseries ereal_series; exact: nneseries_ge0.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _ mseries
-  mseries0 mseries_ge0 mseries_sigma_additive.
+  mseries_n0 mseries0 mseries_ge0 mseries_sigma_additive.
 
 End measure_series.
 Arguments mseries {d T R}.
 
 Definition pushforward d1 d2 (T1 : sigmaRingType d1) (T2 : sigmaRingType d2)
   (R : realFieldType) (m : set T1 -> \bar R) (f : T1 -> T2)
-  := fun A => m (f @^-1` A).
+  := fun A => if A \in measurable then m (f @^-1` A) else 0.
 Arguments pushforward {d1 d2 T1 T2 R}.
 
 Section pushforward_measure.
@@ -669,15 +739,20 @@ Context d d' (T1 : measurableType d) (T2 : measurableType d')
 Variables (m : {measure set T1 -> \bar R}) (f : T1 -> T2).
 Hypothesis mf : measurable_fun [set: T1] f.
 
+Let pushforward_n0 B : B \notin measurable -> pushforward m f B = 0.
+Proof. by move=> H; rewrite /pushforward (negPf H). Qed.
+
 Let pushforward0 : pushforward m f set0 = 0.
-Proof. by rewrite /pushforward preimage_set0 measure0. Qed.
+Proof. by rewrite /pushforward (mem_set measurable0) preimage_set0. Qed.
 
 Let pushforward_ge0 A : 0 <= pushforward m f A.
-Proof. by apply: measure_ge0; rewrite -[X in measurable X]setIT; apply: mf. Qed.
+Proof. by rewrite /pushforward; case: ifPn. Qed.
 
 Let pushforward_sigma_additive : semi_sigma_additive (pushforward m f).
 Proof.
 move=> F mF tF mUF; rewrite /pushforward preimage_bigcup.
+rewrite (mem_set mUF).
+under eq_cvg do under eq_bigr do rewrite (mem_set (mF _)).
 apply: measure_semi_sigma_additive.
 - by move=> n; rewrite -[X in measurable X]setTI; exact: mf.
 - apply/trivIsetP => /= i j _ _ ij; rewrite -preimage_setI.
@@ -686,7 +761,8 @@ apply: measure_semi_sigma_additive.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _
-  (pushforward m f) pushforward0 pushforward_ge0 pushforward_sigma_additive.
+  (pushforward m f)
+  pushforward_n0 pushforward0 pushforward_ge0 pushforward_sigma_additive.
 
 End pushforward_measure.
 
@@ -889,6 +965,16 @@ move=> Am; rewrite -[A in LHS](@bigcup_set1 _ unit _ tt).
 by rewrite Rmu_fin_bigcup// ?fsbig_set1// => -[].
 Qed.
 
+Let Rmu_n0 A : A \notin measurable -> Rmu A = 0.
+Proof.
+move=> /[dup] H /negP; rewrite inE.
+rewrite /measure /decomp.
+case: pselect => //.
+have [ -> //| _ _ _ ] := eqVneq A set0.
+rewrite fsbig_set1 nonmeasurable0//.
+by move: H; apply: contra; rewrite !inE; exact: measurable_subring.
+Qed.
+
 Let Rmu0 : Rmu set0 = 0.
 Proof.
 rewrite -(bigcup_set0 (fun _ : void => set0)).
@@ -915,7 +1001,8 @@ by case: (coverAB0 x); split; exists X.
 Qed.
 
 #[export]
-HB.instance Definition _ := isContent.Build _ _ _ Rmu Rmu_ge0 Rmu_additive.
+HB.instance Definition _ :=
+  isContent.Build _ _ _ Rmu Rmu_n0 Rmu_ge0 Rmu_additive.
 
 End content.
 
@@ -930,6 +1017,7 @@ Notation "d .-ring" := (SetRing.display d) : measure_display_scope.
 Notation "d .-ring.-measurable" :=
   ((d%mdisp.-ring).-measurable : set_system (SetRing.type _)) : classical_set_scope.
 
+(* TODO: move the measure_monotone field from measure to content and deprecate this lemma *)
 Lemma le_measure d (R : realFieldType) (T : semiRingOfSetsType d)
     (mu : {content set T -> \bar R}) :
   {in measurable &, {homo mu : A B / A `<=` B >-> (A <= B)%E}}.
@@ -941,6 +1029,66 @@ rewrite -[leRHS]SetRing.RmuE// -[B](setDUK AB) measureU/= ?setDIK//.
 - by apply: measurableD; exact: sub_gen_smallest.
 - by rewrite SetRing.RmuE ?leeDl.
 Qed.
+
+
+Section measure_on_measurable_sets.
+Context d (T : algebraOfSetsType d) (R : realFieldType)
+        (mu : {content set T -> \bar R}).
+
+Lemma image_set0P :
+  forall {aT rT : Type} (f : aT -> rT) (A : set aT),
+    [set f x | x in A] = set0 <-> A = set0.
+Proof.
+move=> ? ? f A.
+split; last by move->; exact: image_set0.
+move/(congr1 (preimage f)).
+rewrite preimage_set0.
+have /(_ A) := preimage_image f.
+move/[swap]->.
+by rewrite subset0.
+Qed.
+
+Lemma image_set0E :
+  forall {aT rT : Type} (f : aT -> rT) (A : set aT),
+    ([set f x | x in A] == set0) = (A == set0).
+Proof.
+move=> *.
+by apply/idP/idP => /eqP H; apply/eqP; apply/image_set0P => //; exact: H.
+Qed.
+
+Lemma measureEinf x :
+  mu x = ereal_inf [set mu y | y in (fun y : set T => (x <= y)%O) `&` d.-measurable].
+Proof.
+apply: le_anti; apply/andP; split.
+  apply: le_ereal_inf_tmp.
+  rewrite -lbP/= => r [] y [] xy dy <-.
+  rewrite le_measure.
+
+
+apply: le_anti; rewrite measure_le_inf/=.
+rewrite /ereal_inf/ereal_sup/supremum/= !image_set0E.
+case: ifPn.
+  move/eqP.
+  rewrite -subset0 => /(_ setT)/= [].
+  by rewrite lex1; split.
+case/set0P => A/= [] xA mA.
+rewrite /supremums/=.
+
+Lemma eq_measure_in_measurable d (T : measurableType d) (R : realFieldType)
+  (m1 m2 : {measure set T -> \bar R}) :
+  {in measurable, m1 =1 m2 :> (set T -> \bar R)} -> m1 = m2.
+Proof.
+move: m1 m2 => [m1 [[m1inf m10 m1ge0 [m1sa]]]] [m2 [[m2inf + + [+]]]] /= m1m2.
+have m1m2' : m1 = m2.
+  apply: funext => A.
+  rewrite m1inf m2inf; congr ereal_inf.
+  by apply: eq_imagel => /= x [] Ax /mem_set /m1m2.
+move: m2inf; rewrite -{}m1m2' => m2inf m20 m2ge0 m2sa; f_equal.
+rewrite (_ : m2inf = m1inf)// (_ : m20 = m10)// (_ : m2ge0 = m1ge0)//.
+by rewrite (_ : m2sa = m1sa).
+Qed.
+
+End measure_on_measurable_sets.
 
 Lemma measure_le0 d (T : semiRingOfSetsType d) (R : realFieldType)
   (mu : {content set T -> \bar R}) (A : set T) :
@@ -1292,7 +1440,8 @@ by move=> n; split; case: ifPn => // _; rewrite fin_num_fun_lty.
 Qed.
 
 Definition mrestr d (T : sigmaRingType d) (R : realFieldType) (D : set T)
-  (f : set T -> \bar R) (mD : measurable D) := fun X => f (X `&` D).
+  (f : set T -> \bar R) (mD : measurable D) :=
+  fun X => if X \in measurable then f (X `&` D) else 0.
 
 Section measure_restr.
 Context d (T : sigmaRingType d) (R : realFieldType).
@@ -1300,15 +1449,21 @@ Variables (mu : {measure set T -> \bar R}) (D : set T) (mD : measurable D).
 
 Local Notation restr := (mrestr mu mD).
 
-Let restr0 : restr set0 = 0%E. Proof. by rewrite /mrestr set0I. Qed.
+Let restr_n0 A : A \notin measurable -> restr A = 0.
+Proof. by rewrite /mrestr => /negPf ->. Qed.
+
+Let restr0 : restr set0 = 0%E.
+Proof. by rewrite /mrestr (mem_set measurable0) set0I. Qed.
 
 Let restr_ge0 (A : set _) : (0 <= restr A)%E.
-Proof. by rewrite /restr; apply: measure_ge0; exact: measurableI. Qed.
+Proof. by rewrite /mrestr; case: ifP. Qed.
 
 Let restr_sigma_additive : semi_sigma_additive restr.
 Proof.
 move=> F mF tF mU; pose FD i := F i `&` D.
 have mFD i : measurable (FD i) by exact: measurableI.
+rewrite /mrestr (mem_set mU).
+under eq_cvg do under eq_bigr do rewrite (mem_set (mF _)).
 have tFD : trivIset setT FD.
   apply/trivIsetP => i j _ _ ij.
   move/trivIsetP : tF => /(_ i j Logic.I Logic.I ij).
@@ -1317,7 +1472,7 @@ by rewrite /restr setI_bigcupl; exact: measure_sigma_additive.
 Qed.
 
 HB.instance Definition _ := isMeasure.Build _ _ _ restr
-  restr0 restr_ge0 restr_sigma_additive.
+  restr_n0 restr0 restr_ge0 restr_sigma_additive.
 
 End measure_restr.
 
@@ -1332,13 +1487,14 @@ have mDF k : measurable (seqDU F k).
 exists (fun k => mrestr mu (mDF k)) => [n|U mU].
 - apply: lty_fin_num_fun => //=.
   rewrite /mrestr setTI (@le_lt_trans _ _ (mu (F n)))//.
-  + apply: le_measure; last exact: subDsetl.
+  + rewrite (mem_set measurableT); apply: le_measure; last exact: subDsetl.
     * rewrite inE; apply: measurableD; first exact: (mF n).1.
       by apply: bigsetU_measurable => i _; exact: (mF i).1.
     * by rewrite inE; exact: (mF n).1.
   + exact: (mF n).2.
 rewrite /mseries/= /mrestr/=; apply/esym/cvg_lim => //.
 rewrite -[X in _ --> mu X]setIT UF seqDU_bigcup_eq setI_bigcupr.
+rewrite (mem_set mU).
 apply: (@measure_sigma_additive _ _ _ mu (fun k => U `&` seqDU F k)).
   by move=> i; exact: measurableI.
 exact/trivIset_setIl/trivIset_seqDU.
@@ -1465,7 +1621,8 @@ Let fin_num_restr : fin_num_fun restr.
 Proof.
 move=> A mA; have := fin_num_measure mu A mA.
 rewrite !ge0_fin_numE//=; apply: le_lt_trans.
-by rewrite /mrestr; apply: le_measure => //; rewrite inE//=; exact: measurableI.
+rewrite /mrestr; case: ifP => // ?.
+by apply: le_measure => //; rewrite inE//=; exact: measurableI.
 Qed.
 
 HB.instance Definition _ := @Measure_isFinite.Build _ T _ restr fin_num_restr.
@@ -1512,6 +1669,9 @@ Context d (T : measurableType d) (R : realType)
 
 Let s : (set T -> \bar R)^nat := let: exist2 x _ _ := cid2 (s_finite mu) in x.
 
+Let s_n0 n x : x \notin measurable -> s n x = 0.
+Proof. by move=> ?; rewrite /s; case: cid2 => *; exact: nonmeasurable0. Qed.
+
 Let s0 n : s n set0 = 0.
 Proof. by rewrite /s; case: cid2. Qed.
 
@@ -1523,7 +1683,8 @@ Proof.
 by rewrite /s; case: cid2 => s' s'1 s'2; exact: measure_semi_sigma_additive.
 Qed.
 
-HB.instance Definition _ n := @isMeasure.Build _ _ _ (s n) (s0 n) (s_ge0 n)
+HB.instance Definition _ n :=
+  @isMeasure.Build _ _ _ (s n) (s_n0 n) (s0 n) (s_ge0 n)
   (@s_semi_sigma_additive n).
 
 Let s_fin n : fin_num_fun (s n).
@@ -1557,7 +1718,7 @@ HB.instance Definition _ := Measure.on restr.
 
 Let restr_fin : fin_num_fun restr.
 Proof.
-move=> U mU; rewrite /restr /mrestr ge0_fin_numE ?measure_ge0//.
+move=> U mU; rewrite /restr /mrestr (mem_set mU) ge0_fin_numE ?measure_ge0//.
 by rewrite (le_lt_trans _ moo)// le_measure// ?inE//; exact: measurableI.
 Qed.
 

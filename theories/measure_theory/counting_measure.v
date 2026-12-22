@@ -7,6 +7,12 @@ From mathcomp Require Import sequences measurable_structure measure_function.
 
 (**md**************************************************************************)
 (* # The Counting Measure                                                     *)
+(* The counting measure defined here counts the number of elements in a given *)
+(* measurable set with respect to a given measurable structure.               *)
+(* The value is zero if the set is nonmeasurable.                             *)
+(* (This is unlike the Isabelle/HOL definition of the counting measure,       *)
+(*  where the measurable structure is fixed to be discrete, i.e., any set is  *)
+(*  measurable.)                                                              *)
 (*                                                                            *)
 (* ```                                                                        *)
 (*      counting T R == counting measure                                      *)
@@ -21,44 +27,54 @@ Import Order.TTheory GRing.Theory Num.Theory.
 Local Open Scope classical_set_scope.
 Local Open Scope ring_scope.
 
-Definition counting (T : choiceType) (R : realType) (X : set T) : \bar R :=
-  if `[< finite_set X >] then (#|` fset_set X |)%:R%:E else +oo%E.
-Arguments counting {T R}.
-
 Section measure_count.
 Local Open Scope ereal_scope.
 Context d (T : sigmaRingType d) (R : realType).
-Variables (D : set T) (mD : measurable D).
 
-Local Notation counting := (@counting T R).
+Definition counting_fun (X : set T) : \bar R :=
+  if `[< finite_set X >] then (#|` fset_set X |)%:R%:E else +oo%E.
+
+Definition counting (X : set T) : \bar R :=
+  if X \in measurable then counting_fun X else 0.
+
+Let counting_n0 A : A \notin measurable -> counting A = 0.
+Proof. by rewrite /counting => /negPf ->. Qed.
 
 Let counting0 : counting set0 = 0.
-Proof. by rewrite /counting asboolT// fset_set0. Qed.
+Proof.
+by rewrite /counting (mem_set measurable0) /counting_fun asboolT// fset_set0.
+Qed.
+
+Let counting_fun_ge0 (A : set T) : 0 <= counting_fun A.
+Proof. by rewrite /counting_fun; case: ifPn; rewrite ?lee_fin// lee_pinfty. Qed.
 
 Let counting_ge0 (A : set T) : 0 <= counting A.
-Proof. by rewrite /counting; case: ifPn; rewrite ?lee_fin// lee_pinfty. Qed.
+Proof. by rewrite /counting; case: ifP. Qed.
 
 Let counting_sigma_additive : semi_sigma_additive counting.
 Proof.
 move=> F mF tF mU.
+rewrite /counting (mem_set mU).
+under eq_cvg do under eq_bigr do rewrite (mem_set (mF _)).
+rewrite -/(_ `<=` _) -/(_ --> _).
 have [[i Fi]|infinF] := pselect (exists k, infinite_set (F k)).
-  have -> : counting (\bigcup_n F n) = +oo.
-    rewrite /counting asboolF//.
+  have -> : counting_fun (\bigcup_n F n) = +oo.
+    rewrite /counting_fun asboolF//.
     by apply: contra_not Fi; exact/sub_finite_set/bigcup_sup.
   apply/cvgeyPge => M; near=> n.
   have ni : (i < n)%N by near: n; exists i.+1.
   rewrite (bigID (xpred1 i))/= big_mkord (big_pred1 (Ordinal ni))//=.
-  rewrite [X in X + _]/(counting _) asboolF// addye ?leey//.
+  rewrite [X in X + _]/(counting_fun _) asboolF// addye ?leey//.
   by rewrite gt_eqF// (@lt_le_trans _ _ 0)//; exact: sume_ge0.
 have {infinF}finF : forall i, finite_set (F i) by exact/not_forallP.
 pose u : nat^nat := fun n => #|` fset_set (F n) |.
-have sumFE n : \sum_(i < n) counting (F i) =
+have sumFE n : \sum_(i < n) counting_fun (F i) =
                #|` fset_set (\big[setU/set0]_(k < n) F k) |%:R%:E.
   rewrite -trivIset_sum_card// natr_sum -sumEFin.
-  by apply: eq_bigr => // i _; rewrite /counting asboolT.
+  by apply: eq_bigr => // i _; rewrite /counting_fun asboolT.
 have [cvg_u|dvg_u] := pselect (cvg (nseries u @ \oo)).
   have [N _ Nu] : \forall n \near \oo, u n = 0%N by apply: cvg_nseries_near.
-  rewrite [X in _ --> X](_ : _ = \sum_(i < N) counting (F i)).
+  rewrite [X in _ --> X](_ : _ = \sum_(i < N) counting_fun (F i)).
     have -> : \bigcup_i (F i) = \big[setU/set0]_(i < N) F i.
       rewrite (bigcupID (`I_N)) setTI bigcup_mkord.
       rewrite [X in _ `|` X](_ : _ = set0) ?setU0// bigcup0// => i [_ /negP].
@@ -95,6 +111,7 @@ HB.instance Definition _ := isMeasure.Build _ _ _ counting
   counting0 counting_ge0 counting_sigma_additive.
 
 End measure_count.
+Arguments counting {d T R}.
 
 Lemma sigma_finite_counting (R : realType) :
   sigma_finite [set: nat] (@counting _ R).
