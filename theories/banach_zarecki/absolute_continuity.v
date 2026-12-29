@@ -135,34 +135,12 @@ Lemma continuous_increasing_set_bij {R : realType} (f : R -> R) a b (ab : a < b)
   {in `[a, b] &, {homo f : x y / x < y}} ->
   set_bij `[a, b] `[f a, f b] f.
 Proof.
-move=> cf incf.
-split.
-- move=> x/=; rewrite 2!in_itv/= => /andP[ax xb]; apply/andP; split.
-  + move: ax; rewrite le_eqVlt => /predU1P[-> //|ax].
-    apply/ltW/incf; rewrite ?in_itv//=.
-    * by rewrite lexx (ltW ab).
-    * by rewrite xb andbT ltW.
-  + move: xb; rewrite le_eqVlt => /predU1P[-> //|xb].
-    apply/ltW/incf; rewrite ?in_itv//=.
-    * by rewrite ax/= ltW.
-    * by rewrite lexx (ltW ab).
-- move=> x y; rewrite 2!inE/= 2!in_itv/= => /andP[ax xb]/andP[ay yb].
-  move/eqP; rewrite eq_le => /andP[fxy fyx].
-  apply/not_notP => /eqP.
-  rewrite neq_lt => /orP[xy|yx].
-  + move: fyx => /not_notP; apply.
-    apply/negP; rewrite lt_geF//.
-    apply: incf; rewrite ?in_itv//=.
-    * by rewrite ax xb.
-    * by rewrite ay yb.
-  + move: fxy => /not_notP; apply.
-    apply/negP; rewrite lt_geF//.
-    apply: incf; rewrite ?in_itv//=.
-    * by rewrite ay yb.
-    * by rewrite ax xb.
-- apply: segment_continuous_le_surjective => //.
-  + exact: ltW.
-  + by apply/ltW/incf; rewrite //?boundl_in_itv ?boundr_in_itv bnd_simp/= ltW.
+move=> cf /le_mono_in incf; split.
+- move=> x/= xab.
+  by rewrite in_itv/= !incf/= ?in_itv/= ?(itvP xab) ?lexx.
+- by apply: inc_inj_in => ?? /[!inE]/= ??; exact: incf.
+- apply: segment_continuous_le_surjective; [exact: ltW| |by []].
+  by rewrite incf ?in_itv/= ?lexx/= ?andbT ltW.
 Qed.
 
 Lemma continuous_increasing_image_itv {R : realType} (f : R -> R) a b (ab : a < b) :
