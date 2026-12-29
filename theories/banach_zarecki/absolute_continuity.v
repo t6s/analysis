@@ -82,42 +82,23 @@ Lemma ball_is_interval (R : realType) (x e : R) :
 Proof. by move=> e0; rewrite ball_itv; exact: interval_is_interval. Abort.
 
 Lemma big_nat_setUP T (n : nat) (F : nat -> _) (x : T) :
-reflect (exists2 i, (i < n)%N & x \in F i) (x \in \big[setU/set0]_(0 <= i < n) F i).
+  reflect (exists2 i, (i < n)%N & x \in F i) (x \in \big[setU/set0]_(0 <= i < n) F i).
 Proof.
-apply: (iffP idP) => [|[i Pi]]; last first.
-  rewrite !inE.
-  rewrite big_mkord.
-  by apply: bigsetU_sup.
-rewrite inE.
-elim: n.
-  by rewrite big_nil.
-move => n IH.
-rewrite big_nat_recr //=; case.
-  move/IH => [k kn xFk].
-  exists k => //.
-  by rewrite ltnS ltnW.
-move=> Fnx.
-exists n => //.
+apply: (equivP idP).
+rewrite big_mkord -bigcup_mkord.
+under eq_exists2r do rewrite inE.
 by rewrite inE.
 Qed.
 
 Lemma big_ord_setUP T (n : nat) (F : 'I_n -> _) (x : T) :
   reflect (exists i, x \in F i) (x \in \big[setU/set0]_(i < n) F i).
 Proof.
-apply: (iffP idP) => [xFi|[i xFi]]; last first.
-  move: n => [[//]|n] in i F xFi *.
-  have /big_nat_setUP : (exists2 i, (i < n.+1)%N & x \in (F \o inord) i).
-    by exists i => //=; rewrite inord_val.
-  rewrite big_mkord /=.
-  by under eq_bigr do rewrite inord_val.
-move: n => [|n] in F xFi *.
-  by move: xFi; rewrite big_ord0 inE.
-suff: exists2 i, (i < n.+1)%N & x \in F (inord i).
-  move=> [i ni] xFi'.
-  by exists (inord i).
-apply/big_nat_setUP.
-rewrite big_mkord.
-by under eq_bigr do rewrite inord_val.
+apply: (equivP idP).
+case: n F; first by move=> ?; rewrite big_ord0 inE/=; split => // -[[]].
+move=> /= n F.
+rewrite -bigcup_mkord_ord inE.
+split; first by case=> [i??]; exists (inord i); rewrite inE.
+by case=> [i/[!inE]p]; exists i => //=; rewrite inord_val.
 Qed.
 
 (* already in sequences.v as a Let *)
