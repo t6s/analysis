@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.analysis.probability_theory.bernoulli_distribution</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.25-23:13">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.29-02:13">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -119,19 +119,17 @@ Qed.</div></details>
 Qed.</div></details>
 <br>
 <span class="vernacular">End bernoulli_pmf.</span></div><br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="bernoulli_prob" class="id"><span name="bernoulli_prob" class="id anchor tooltip">bernoulli_prob<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>join_order_topology_POrderedPointedTopological_between_topology_structure_PointedTopological_and_Order_Preorder :
-forall [td : filter_display] [od : disp_t],
-POrderedPointedTopological.type td od -&gt; preorderType od
+<span class="vernacular">Definition</span><span class="id"> </span><span id="bernoulli_prob" class="id"><span name="bernoulli_prob" class="id anchor tooltip">bernoulli_prob<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>POrderedUniform.phant_on_ :
+forall [td : filter_display] [od : disp_t] [T : POrderedUniform.type td od],
+phant T -&gt; POrderedUniform.axioms_ td od T
 
-join_order_topology_POrderedPointedTopological_between_topology_structure_PointedTopological_and_Order_Preorder is not universe polymorphic
-Arguments
-  join_order_topology_POrderedPointedTopological_between_topology_structure_PointedTopological_and_Order_Preorder
-  [td]%_fdisp_scope [od] T
-join_order_topology_POrderedPointedTopological_between_topology_structure_PointedTopological_and_Order_Preorder is transparent
+POrderedUniform.phant_on_ is not universe polymorphic
+Arguments POrderedUniform.phant_on_ [td]%_fdisp_scope [od T] Tph
+POrderedUniform.phant_on_ is transparent
 Expands to: Constant
-            mathcomp.analysis.topology_theory.order_topology.POrderedPointedTopological.Exports.join_order_topology_POrderedPointedTopological_between_topology_structure_PointedTopological_and_Order_Preorder
+            mathcomp.analysis.topology_theory.order_topology.POrderedUniform.phant_on_
 Declared in
-library mathcomp.analysis.topology_theory.order_topology, line 59, characters 0-115
+library mathcomp.analysis.topology_theory.order_topology, line 53, characters 0-93
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.probability_theory.binomial_distribution</summary><ul><li><a href="mathcomp.analysis.probability_theory.binomial_distribution.html#ref:6293">integral_binomial_prob 6293</a></li></ul></details></li><li><details><summary>mathcomp.analysis.probability_theory.beta_distribution</summary><ul><li><a href="mathcomp.analysis.probability_theory.beta_distribution.html#ref:25671">beta_prob_bernoulli_probE 25671</a></li><li><a href="mathcomp.analysis.probability_theory.beta_distribution.html#ref:25510">beta_prob_bernoulli_prob 25510</a></li><li><a href="mathcomp.analysis.probability_theory.beta_distribution.html#ref:20402">integral_beta_prob_bernoulli_prob_onem_lty 20402</a></li><li><a href="mathcomp.analysis.probability_theory.beta_distribution.html#ref:20006">integral_beta_prob_bernoulli_prob_onemX_lty 20006</a></li><li><a href="mathcomp.analysis.probability_theory.beta_distribution.html#ref:19514">integral_beta_prob_bernoulli_prob_lty 19514</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/probability_theory/bernoulli_distribution.v#L66" target="_blank">Source code</a></span></span></span><span class="id"> {</span><span id="R:12" class="id"><span name="R:12" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/probability_theory/bernoulli_distribution.v#L66" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:2442" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numfield.html#Num.RealField.Exports.realFieldType">realFieldType</a></span><span class="id">}</span>&nbsp;(<span id="p:13" class="id"><span name="p:13" class="id anchor tooltip">p<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/probability_theory/bernoulli_distribution.v#L66" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:2462" class="id link"><a href="mathcomp.analysis.probability_theory.bernoulli_distribution.html#R:12">R</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:2467" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:2471" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#bool">bool</a></span><span id="ref:2475" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:2478" class="id"> </span><span id="ref:2479" class="id link"><a href="mathcomp.reals.constructive_ereal.html#4c9ddfb63ff52527d9adecfde4a667c3">\bar</a></span><span id="ref:2483" class="id"> </span><span id="ref:2484" class="id link"><a href="mathcomp.analysis.probability_theory.bernoulli_distribution.html#R:12">R</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">fun</span><span class="id"> </span><span id="A:14" class="id"><span name="A:14" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/probability_theory/bernoulli_distribution.v#L67" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="gallina-kwd"> </span><span id="ref:2500" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x">if</a></span><span id="ref:2502" class="id"> </span><span class="id">0</span><span id="ref:2504" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#5285549f1bd0c3f181a17cc59d549bc0"> &lt;=</a></span><span id="ref:2507" class="id"> </span><span id="ref:2508" class="id link"><a href="mathcomp.analysis.probability_theory.bernoulli_distribution.html#p:13">p</a></span><span id="ref:2509" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#5285549f1bd0c3f181a17cc59d549bc0"> &lt;=</a></span><span id="ref:2512" class="id"> </span><span class="id">1</span><span id="ref:2514" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x"> then</a></span><br>

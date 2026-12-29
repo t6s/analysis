@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.reals.constructive_ereal</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.25-23:13">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.29-02:13">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -184,9 +184,7 @@ Detailed documentation:
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> move=&gt;</span><span class="id"> a</span><span class="id"> b;</span><span class="id"> case</span>. Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dual_extended" class="id"><span name="dual_extended" class="id anchor tooltip">dual_extended<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L150" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:10301" class="id link"><a href="mathcomp.reals.constructive_ereal.html#extended">extended</a></span>.<br>
-<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dEFin" class="id"><span name="dEFin" class="id anchor tooltip">dEFin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Nsatz_realType0 : forall T : realType, T
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dual_extended" class="id"><span name="dual_extended" class="id anchor tooltip">dual_extended<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Nsatz_realType0 : forall T : realType, T
 
 Nsatz_realType0 is not universe polymorphic
 Arguments Nsatz_realType0 T
@@ -194,6 +192,16 @@ Nsatz_realType0 is transparent
 Expands to: Constant mathcomp.reals_stdlib.nsatz_realtype.Nsatz_realType0
 Declared in
 library mathcomp.reals_stdlib.nsatz_realtype, line 29, characters 11-26
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L150" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:10301" class="id link"><a href="mathcomp.reals.constructive_ereal.html#extended">extended</a></span>.<br>
+<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dEFin" class="id"><span name="dEFin" class="id anchor tooltip">dEFin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Nsatz_realType1 : forall T : realType, T
+
+Nsatz_realType1 is not universe polymorphic
+Arguments Nsatz_realType1 T
+Nsatz_realType1 is transparent
+Expands to: Constant mathcomp.reals_stdlib.nsatz_realtype.Nsatz_realType1
+Declared in
+library mathcomp.reals_stdlib.nsatz_realtype, line 30, characters 11-26
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L152" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="gallina-kwd"> forall</span><span class="id"> {</span><span id="R:5" class="id"><span name="R:5" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L152" target="_blank">Source code</a></span></span></span><span class="id">},</span><span class="id"> </span><span id="ref:10343" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:5">R</a></span><span id="ref:10344" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:10347" class="id"> </span><span id="ref:10348" class="id link"><a href="mathcomp.reals.constructive_ereal.html#dual_extended">dual_extended</a></span><span class="id"> </span><span id="ref:10362" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:5">R</a></span><span class="id"> :=</span><span class="id"> @</span><span id="ref:10368" class="id link"><a href="mathcomp.reals.constructive_ereal.html#EFin">EFin</a></span>.<br>
 <br>
 <span class="vernacular">Notation</span>&nbsp;<span id="78e564c7ecacb57c4b0a0cf13b41fea4" class="id"><span name="78e564c7ecacb57c4b0a0cf13b41fea4" class="quoted id anchor tooltip">&quot;+oo&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L158" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span class="id">@</span><span id="ref:10628" class="id link"><a href="mathcomp.reals.constructive_ereal.html#EPInf">EPInf</a></span><span class="id"> _</span><span class="id"> :</span><span class="id"> </span><span id="ref:10638" class="id link"><a href="mathcomp.reals.constructive_ereal.html#dual_extended">dual_extended</a></span><span class="id"> _</span>)<span class="id"> :</span><span class="id"> ereal_dual_scope</span>.<br>
@@ -218,15 +226,7 @@ library mathcomp.reals_stdlib.nsatz_realtype, line 29, characters 11-26
 <br>
 <span class="vernacular">Local</span><span class="vernacular"> Open</span><span class="vernacular"> Scope</span><span class="id"> ereal_scope</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="er_map" class="id"><span name="er_map" class="id anchor tooltip">er_map<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Nsatz_realType1 : forall T : realType, T
-
-Nsatz_realType1 is not universe polymorphic
-Arguments Nsatz_realType1 T
-Nsatz_realType1 is transparent
-Expands to: Constant mathcomp.reals_stdlib.nsatz_realtype.Nsatz_realType1
-Declared in
-library mathcomp.reals_stdlib.nsatz_realtype, line 30, characters 11-26
-Nsatz_realType_add : forall T : realType, T -&gt; T -&gt; T
+<span class="vernacular">Definition</span><span class="id"> </span><span id="er_map" class="id"><span name="er_map" class="id anchor tooltip">er_map<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Nsatz_realType_add : forall T : realType, T -&gt; T -&gt; T
 
 Nsatz_realType_add is not universe polymorphic
 Arguments Nsatz_realType_add T (x y)%_ring_scope
@@ -6001,15 +6001,15 @@ Qed.</div></details>
 <span class="vernacular">Section Itv.</span><br>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="Itv.R" class="id"><span name="Itv.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3829" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:143683" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span><span class="id">}</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ext_num_sem" class="id"><span name="ext_num_sem" class="id anchor tooltip">ext_num_sem<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>enatmul :
-forall {R : GRing.Nmodule.Exports.nmodType}, \bar R -&gt; nat -&gt; \bar R
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ext_num_sem" class="id"><span name="ext_num_sem" class="id anchor tooltip">ext_num_sem<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ednatmul :
+forall {R : GRing.Nmodule.Exports.nmodType}, \bar^d R -&gt; nat -&gt; \bar^d R
 
-enatmul is not universe polymorphic
-Arguments enatmul {R} x%_ereal_scope n%_nat_scope
-enatmul is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.enatmul
+ednatmul is not universe polymorphic
+Arguments ednatmul {R} x%_ereal_dual_scope n%_nat_scope
+ednatmul is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ednatmul
 Declared in
-library mathcomp.reals.constructive_ereal, line 386, characters 11-18
+library mathcomp.reals.constructive_ereal, line 388, characters 11-19
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.measure_theory.measure_function</summary><ul><li><a href="mathcomp.analysis.measure_theory.measure_function.html#ref:20785">measure_inum_subproof 20785</a></li><li><a href="mathcomp.analysis.measure_theory.measure_function.html#ref:15237">content_inum_subproof 15237</a></li></ul></details></li><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:32856">ereal_inf_inum 32856</a></li><li><a href="mathcomp.analysis.ereal.html#ref:32293">ext_num_spec_ereal_inf 32293</a></li><li><a href="mathcomp.analysis.ereal.html#ref:32376">ext_num_spec_ereal_inf 32376</a></li><li><a href="mathcomp.analysis.ereal.html#ref:32180">ereal_sup_inum 32180</a></li><li><a href="mathcomp.analysis.ereal.html#ref:31531">ext_num_spec_ereal_sup 31531</a></li><li><a href="mathcomp.analysis.ereal.html#ref:31614">ext_num_spec_ereal_sup 31614</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3831" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="i:2068" class="id"><span name="i:2068" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3831" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:143728" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#interval">interval</a></span><span class="id"> </span><span id="ref:143737" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.ssrint.html#int">int</a></span>)&nbsp;(<span id="x:2069" class="id"><span name="x:2069" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3831" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:143747" class="id link"><a href="mathcomp.reals.constructive_ereal.html#4c9ddfb63ff52527d9adecfde4a667c3">\bar</a></span><span id="ref:143751" class="id"> </span><span id="ref:143752" class="id link"><a href="mathcomp.reals.constructive_ereal.html#Itv.R">R</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;(<span class="id">0</span><span id="ref:143762" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.preorder.html#be90acc7b8ec20a5cb3bf2d74dc2120c"> &gt;=&lt;</a></span><span id="ref:143766" class="id"> </span><span id="ref:143767" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2069">x</a></span>)<span class="id">%O</span><span id="ref:143771" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#::bool_scope:x_'&amp;&amp;'_x"> &amp;&amp;</a></span>&nbsp;(<span id="ref:143776" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2069">x</a></span><span id="ref:143777" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#b09457274bcb94927e289b8a9e9cd3f7"> \in</a></span><span id="ref:143781" class="id"> </span><span id="ref:143782" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#map_itv">map_itv</a></span>&nbsp;(<span id="ref:143791" class="id link"><a href="mathcomp.reals.constructive_ereal.html#EFin">EFin</a></span><span id="ref:143795" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#687e14754dadb7c0b04f27d8f71d2638"> \o</a></span><span id="ref:143798" class="id"> </span><span id="ref:143799" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.ssrint.html#intr">intr</a></span>)<span class="id"> </span><span id="ref:143805" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2068">i</a></span>).<br>
@@ -6093,15 +6093,17 @@ Qed.</div></details>
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> case:</span><span class="id"> x</span><span class="id"> =&gt;</span><span class="id"> x</span><span class="id"> /=</span><span class="id"> /</span><span id="ref:145900" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#d18bf1e242aa8006719f115a8f44092e">[swap]</a></span><span class="id"> /</span><span id="ref:145908" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_num_spec_sub">ext_num_spec_sub</a></span><span class="id">;</span><span class="id"> apply</span>. Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ext_widen_itv" class="id"><span name="ext_widen_itv" class="id anchor tooltip">ext_widen_itv<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ednatmul :
-forall {R : GRing.Nmodule.Exports.nmodType}, \bar^d R -&gt; nat -&gt; \bar^d R
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ext_widen_itv" class="id"><span name="ext_widen_itv" class="id anchor tooltip">ext_widen_itv<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>lteey :
+forall {R : realDomainType},
+(forall x : \bar R, (x &lt; +oo)%E = (x != +oo%E)) *
+(forall x : \bar R, (x &lt;= +oo)%E)
 
-ednatmul is not universe polymorphic
-Arguments ednatmul {R} x%_ereal_dual_scope n%_nat_scope
-ednatmul is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ednatmul
+lteey is not universe polymorphic
+Arguments lteey {R}
+lteey is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.lteey
 Declared in
-library mathcomp.reals.constructive_ereal, line 388, characters 11-19
+library mathcomp.reals.constructive_ereal, line 507, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3892" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="x:2088" class="id"><span name="x:2088" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3892" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i':2089" class="id"><span name="i':2089" class="id anchor tooltip">i'<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3892" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="uni:2090" class="id"><span name="uni:2090" class="id anchor tooltip">uni<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3892" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:145976" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#unify_itv">unify_itv</a></span><span class="id"> </span><span id="ref:145986" class="id link"><a href="mathcomp.reals.constructive_ereal.html#Itv.ItvTheory.i">i</a></span><span class="id"> </span><span id="ref:145988" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i':2089">i'</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:145997" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:146001" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:146005" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_widen_itv_subproof">ext_widen_itv_subproof</a></span><span class="id"> </span><span id="ref:146028" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2088">x</a></span><span class="id"> </span><span id="ref:146030" class="id link"><a href="mathcomp.reals.constructive_ereal.html#uni:2090">uni</a></span>).<br>
 <br>
@@ -6163,21 +6165,7 @@ Qed.</div></details>
 <span class="vernacular">Arguments</span><span class="id"> </span><span id="ref:147479" class="id link"><a href="mathcomp.reals.constructive_ereal.html#neqe0">neqe0</a></span><span class="id"> {R</span><span class="id"> i}</span><span class="id"> _</span><span class="id"> {_}</span>.<br>
 <span class="vernacular">Arguments</span><span class="id"> </span><span id="ref:147508" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_widen_itv">ext_widen_itv</a></span><span class="id"> {R</span><span class="id"> i}</span><span class="id"> _</span><span class="id"> {_</span><span class="id"> _}</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="posnume" class="id"><span name="posnume" class="id anchor tooltip">posnume<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>lteey :
-forall {R : realDomainType},
-(forall x : \bar R, (x &lt; +oo)%E = (x != +oo%E)) *
-(forall x : \bar R, (x &lt;= +oo)%E)
-
-lteey is not universe polymorphic
-Arguments lteey {R}
-lteey is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.lteey
-Declared in
-library mathcomp.reals.constructive_ereal, line 507, characters 11-16
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3942" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:2099" class="id"><span name="R:2099" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3942" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:147562" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)<span class="id"> &amp;</span><span class="id"> </span><span id="ref:147579" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#phant">phant</a></span><span class="id"> </span><span id="ref:147585" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2099">R</a></span><span class="id"> :=</span><br>
-&nbsp;&nbsp;<span id="ref:147592" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">Itv</a></span>.<span id="ref:147596" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">def</a></span>&nbsp;(<span class="id">@</span><span id="ref:147602" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_num_sem">ext_num_sem</a></span><span class="id"> </span><span id="ref:147614" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2099">R</a></span>)&nbsp;(<span id="ref:147618" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Itv</a></span>.<span id="ref:147622" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Real</a></span><span class="id"> </span><span id="ref:147627" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2">`]</a></span><span class="id">0%Z</span><span id="ref:147632" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2">,</a></span><span id="ref:147633" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2"> +oo[</a></span>).<br>
-<span class="vernacular">Notation</span>&nbsp;<span id="417a0a2e802c9fba533727530ab763cd" class="id"><span name="417a0a2e802c9fba533727530ab763cd" class="quoted id anchor tooltip">&quot;{ 'posnum' '\bar' R }&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3944" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span class="id">@</span><span id="ref:147679" class="id link"><a href="mathcomp.reals.constructive_ereal.html#posnume">posnume</a></span><span class="id"> _</span>&nbsp;(<span id="ref:147690" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#Phant">Phant</a></span><span class="id"> R</span>))<span class="id"> :</span><span class="id"> type_scope</span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="nonnege" class="id"><span name="nonnege" class="id anchor tooltip">nonnege<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>lteNye :
+<span class="vernacular">Definition</span><span class="id"> </span><span id="posnume" class="id"><span name="posnume" class="id anchor tooltip">posnume<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>lteNye :
 forall {R : realDomainType},
 (forall x : \bar R, (-oo &lt; x)%E = (x != -oo%E)) *
 (forall x : \bar R, (-oo &lt;= x)%E)
@@ -6188,6 +6176,26 @@ lteNye is transparent
 Expands to: Constant mathcomp.reals.constructive_ereal.lteNye
 Declared in
 library mathcomp.reals.constructive_ereal, line 509, characters 11-17
+oppe : forall {R : GRing.Zmodule.Exports.zmodType}, \bar R -&gt; \bar R
+
+oppe is not universe polymorphic
+Arguments oppe {R} x%_ereal_scope
+oppe is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.oppe
+Declared in
+library mathcomp.reals.constructive_ereal, line 535, characters 11-15
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3942" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:2099" class="id"><span name="R:2099" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3942" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:147562" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)<span class="id"> &amp;</span><span class="id"> </span><span id="ref:147579" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#phant">phant</a></span><span class="id"> </span><span id="ref:147585" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2099">R</a></span><span class="id"> :=</span><br>
+&nbsp;&nbsp;<span id="ref:147592" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">Itv</a></span>.<span id="ref:147596" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">def</a></span>&nbsp;(<span class="id">@</span><span id="ref:147602" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_num_sem">ext_num_sem</a></span><span class="id"> </span><span id="ref:147614" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2099">R</a></span>)&nbsp;(<span id="ref:147618" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Itv</a></span>.<span id="ref:147622" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Real</a></span><span class="id"> </span><span id="ref:147627" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2">`]</a></span><span class="id">0%Z</span><span id="ref:147632" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2">,</a></span><span id="ref:147633" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#1133a1612ce44fa1571c2c531aeb13a2"> +oo[</a></span>).<br>
+<span class="vernacular">Notation</span>&nbsp;<span id="417a0a2e802c9fba533727530ab763cd" class="id"><span name="417a0a2e802c9fba533727530ab763cd" class="quoted id anchor tooltip">&quot;{ 'posnum' '\bar' R }&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3944" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span class="id">@</span><span id="ref:147679" class="id link"><a href="mathcomp.reals.constructive_ereal.html#posnume">posnume</a></span><span class="id"> _</span>&nbsp;(<span id="ref:147690" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#Phant">Phant</a></span><span class="id"> R</span>))<span class="id"> :</span><span class="id"> type_scope</span>.<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="nonnege" class="id"><span name="nonnege" class="id anchor tooltip">nonnege<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mule : forall {R : numDomainType}, \bar R -&gt; \bar R -&gt; \bar R
+
+mule is not universe polymorphic
+Arguments mule {R} (x y)%_ereal_scope : simpl never
+The reduction tactics never unfold mule
+mule is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.mule
+Declared in
+library mathcomp.reals.constructive_ereal, line 548, characters 11-15
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3945" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:2100" class="id"><span name="R:2100" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3945" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:147738" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)<span class="id"> &amp;</span><span class="id"> </span><span id="ref:147755" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#phant">phant</a></span><span class="id"> </span><span id="ref:147761" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2100">R</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:147768" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">Itv</a></span>.<span id="ref:147772" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.def">def</a></span>&nbsp;(<span class="id">@</span><span id="ref:147778" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ext_num_sem">ext_num_sem</a></span><span class="id"> </span><span id="ref:147790" class="id link"><a href="mathcomp.reals.constructive_ereal.html#R:2100">R</a></span>)&nbsp;(<span id="ref:147794" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Itv</a></span>.<span id="ref:147798" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Real</a></span><span class="id"> </span><span id="ref:147803" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1">`[</a></span><span class="id">0%Z</span><span id="ref:147808" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1">,</a></span><span id="ref:147809" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1"> +oo[</a></span>).<br>
 <span class="vernacular">Notation</span>&nbsp;<span id="552dc2a46c60863b613f58ee1ef290fa" class="id"><span name="552dc2a46c60863b613f58ee1ef290fa" class="quoted id anchor tooltip">&quot;{ 'nonneg' '\bar' R }&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3947" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span class="id">@</span><span id="ref:147855" class="id link"><a href="mathcomp.reals.constructive_ereal.html#nonnege">nonnege</a></span><span class="id"> _</span>&nbsp;(<span id="ref:147866" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#Phant">Phant</a></span><span class="id"> R</span>))<span class="id"> :</span><span class="id"> type_scope</span>.<br>
@@ -6243,15 +6251,15 @@ library mathcomp.reals.constructive_ereal, line 509, characters 11-17
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> apply/</span><span id="ref:149879" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#and3P">and3P</a></span><span class="id">;</span><span class="id"> rewrite</span><span class="id"> /=</span><span class="id"> </span><span id="ref:149897" class="id link"><a href="mathcomp.reals.constructive_ereal.html#cmp0y">cmp0y</a></span><span class="id"> !</span><span id="ref:149904" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#bnd_simp">bnd_simp</a></span><span class="id"> </span><span id="ref:149913" class="id link"><a href="mathcomp.reals.constructive_ereal.html#real_ltry">real_ltry</a></span>. Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.pinfty_inum" class="id"><span name="ItvInstances.pinfty_inum" class="id anchor tooltip">pinfty_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>inve : forall {R : numDomainType}, \bar R -&gt; \bar R
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.pinfty_inum" class="id"><span name="ItvInstances.pinfty_inum" class="id anchor tooltip">pinfty_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>parse : Number.signed_int -&gt; Inatmul
 
-inve is not universe polymorphic
-Arguments inve {R} x%_ereal_scope : simpl never
-The reduction tactics never unfold inve
-inve is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.inve
+parse is not universe polymorphic
+Arguments parse x
+parse is transparent
+Expands to: Constant
+            mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.parse
 Declared in
-library mathcomp.reals.constructive_ereal, line 560, characters 11-15
+library mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras, line 4328, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3995" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:149955" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:149959" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:149963" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_pinfty">ext_num_spec_pinfty</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_num_spec_ninfty" class="id"><span name="ItvInstances.ext_num_spec_ninfty" class="id anchor tooltip">ext_num_spec_ninfty<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L3997" target="_blank">Source code</a></span></span></span><span class="id"> :</span><br>
@@ -6261,14 +6269,15 @@ library mathcomp.reals.constructive_ereal, line 560, characters 11-15
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> apply/</span><span id="ref:150087" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#and3P">and3P</a></span><span class="id">;</span><span class="id"> rewrite</span><span class="id"> /=</span><span class="id"> </span><span id="ref:150105" class="id link"><a href="mathcomp.reals.constructive_ereal.html#cmp0Ny">cmp0Ny</a></span><span class="id"> !</span><span id="ref:150113" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#bnd_simp">bnd_simp</a></span><span class="id"> </span><span id="ref:150122" class="id link"><a href="mathcomp.reals.constructive_ereal.html#real_ltNyr">real_ltNyr</a></span>. Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.ninfty_snum" class="id"><span name="ItvInstances.ninfty_snum" class="id anchor tooltip">ninfty_snum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>expe : forall {R : numDomainType}, \bar R -&gt; nat -&gt; \bar R
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.ninfty_snum" class="id"><span name="ItvInstances.ninfty_snum" class="id anchor tooltip">ninfty_snum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>print : Inatmul -&gt; option Number.signed_int
 
-expe is not universe polymorphic
-Arguments expe {R} x%_ereal_scope n%_nat_scope
-expe is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.expe
+print is not universe polymorphic
+Arguments print x
+print is transparent
+Expands to: Constant
+            mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.print
 Declared in
-library mathcomp.reals.constructive_ereal, line 568, characters 11-15
+library mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras, line 4338, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4001" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:150165" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:150169" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:150173" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_ninfty">ext_num_spec_ninfty</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_num_spec_EFin" class="id"><span name="ItvInstances.ext_num_spec_EFin" class="id anchor tooltip">ext_num_spec_EFin<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4003" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2102" class="id"><span name="i:2102" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4003" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2103" class="id"><span name="x:2103" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4003" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:150227" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.num_def">num_def</a></span><span class="id"> </span><span id="ref:150235" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.Itv.R">R</a></span><span class="id"> </span><span id="ref:150237" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2102">i</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:150242" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec">ext_num_spec</a></span><span class="id"> </span><span id="ref:150255" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2102">i</a></span><span class="id"> </span><span id="ref:150257" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2103">x</a></span><span id="ref:150258" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span><span id="ref:150263" class="id link"><a href="mathcomp.reals.constructive_ereal.html#bc34d0712444fb7fddc80987d6cdcb61">%:E</a></span>.<br>
@@ -6279,15 +6288,14 @@ library mathcomp.reals.constructive_ereal, line 568, characters 11-15
 <span class="id">by</span><span class="id"> apply/</span><span id="ref:150336" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#and3P">and3P</a></span><span class="id">;</span><span class="id"> split=&gt;</span><span class="id"> [//||];</span><span class="id"> [case:</span><span class="id"> l</span><span class="id"> lx</span><span class="id"> |</span><span class="id"> case:</span><span class="id"> u</span><span class="id"> xu]</span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.EFin_inum" class="id"><span name="ItvInstances.EFin_inum" class="id anchor tooltip">EFin_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>parse : Number.signed_int -&gt; Inatmul
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.EFin_inum" class="id"><span name="ItvInstances.EFin_inum" class="id anchor tooltip">EFin_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>fin_num : forall {R : numDomainType}, qualifier 1 \bar R
 
-parse is not universe polymorphic
-Arguments parse x
-parse is transparent
-Expands to: Constant
-            mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.parse
+fin_num is not universe polymorphic
+Arguments fin_num {R}
+fin_num is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.fin_num
 Declared in
-library mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras, line 4328, characters 11-16
+library mathcomp.reals.constructive_ereal, line 878, characters 11-18
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4009" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2104" class="id"><span name="i:2104" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4009" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2105" class="id"><span name="x:2105" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4009" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:150419" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.num_def">num_def</a></span><span class="id"> </span><span id="ref:150427" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.Itv.R">R</a></span><span class="id"> </span><span id="ref:150429" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2104">i</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:150435" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:150439" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:150443" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_EFin">ext_num_spec_EFin</a></span><span class="id"> </span><span id="ref:150461" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2105">x</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.num_spec_fine" class="id"><span name="ItvInstances.num_spec_fine" class="id anchor tooltip">num_spec_fine<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4011" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2106" class="id"><span name="i:2106" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4011" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2107" class="id"><span name="x:2107" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4011" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:150493" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:150505" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2106">i</a></span>)&nbsp;(<span id="r:2108" class="id"><span name="r:2108" class="id anchor tooltip">r<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4011" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:150514" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.real1">Itv</a></span>.<span id="ref:150518" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.real1">real1</a></span><span class="id"> </span><span id="ref:150524" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#IntItv.keep_sign">keep_sign</a></span><span class="id"> </span><span id="ref:150534" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2106">i</a></span>)<span class="id"> :</span><br>
@@ -6305,15 +6313,14 @@ library mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras, line 43
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="id">rewrite</span><span class="id"> </span><span id="ref:150999" class="id link"><a href="mathcomp.reals.constructive_ereal.html#lee_fin">lee_fin</a></span><span class="id">//</span><span class="id"> =&gt;</span><span class="id"> /</span><span id="ref:151013" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.le_trans">le_trans</a></span><span class="id">;</span><span class="id"> apply;</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:151038" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.ssrint.html#lerz0">lerz0</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.fine_inum" class="id"><span name="ItvInstances.fine_inum" class="id anchor tooltip">fine_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>print : Inatmul -&gt; option Number.signed_int
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.fine_inum" class="id"><span name="ItvInstances.fine_inum" class="id anchor tooltip">fine_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>adde_def : forall {R : numDomainType}, \bar R -&gt; \bar R -&gt; bool
 
-print is not universe polymorphic
-Arguments print x
-print is transparent
-Expands to: Constant
-            mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.print
+adde_def is not universe polymorphic
+Arguments adde_def {R} (x y)%_ereal_scope
+adde_def is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.adde_def
 Declared in
-library mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras, line 4338, characters 11-16
+library mathcomp.reals.constructive_ereal, line 960, characters 11-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4024" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2109" class="id"><span name="i:2109" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4024" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2110" class="id"><span name="x:2110" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4024" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:151078" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:151090" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2109">i</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:151096" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:151100" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:151104" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.num_spec_fine">num_spec_fine</a></span><span class="id"> </span><span id="ref:151118" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2110">x</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_num_sem_y" class="id"><span name="ItvInstances.ext_num_sem_y" class="id anchor tooltip">ext_num_sem_y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4026" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="l:2111" class="id"><span name="l:2111" class="id anchor tooltip">l<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4026" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="u:2112" class="id"><span name="u:2112" class="id anchor tooltip">u<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4026" target="_blank">Source code</a></span></span></span><span class="id"> :</span><br>
@@ -6374,22 +6381,14 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> rewrite</span><span class="id"> -[x]/</span>(<span id="ref:152585" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:152589" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span><span class="id"> Px</span>)<span id="ref:152595" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#ee0be1be6b88be01b7713452edbcc8cc">%:inum</a></span><span class="id"> </span><span id="ref:152602" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Instances.num_spec_opp">num_spec_opp</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.oppe_inum" class="id"><span name="ItvInstances.oppe_inum" class="id anchor tooltip">oppe_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>fin_num : forall {R : numDomainType}, qualifier 1 \bar R
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.oppe_inum" class="id"><span name="ItvInstances.oppe_inum" class="id anchor tooltip">oppe_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mule_def : forall {R : numDomainType}, \bar R -&gt; \bar R -&gt; bool
 
-fin_num is not universe polymorphic
-Arguments fin_num {R}
-fin_num is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.fin_num
+mule_def is not universe polymorphic
+Arguments mule_def {R} (x y)%_ereal_scope
+mule_def is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.mule_def
 Declared in
-library mathcomp.reals.constructive_ereal, line 878, characters 11-18
-adde_def : forall {R : numDomainType}, \bar R -&gt; \bar R -&gt; bool
-
-adde_def is not universe polymorphic
-Arguments adde_def {R} (x y)%_ereal_scope
-adde_def is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.adde_def
-Declared in
-library mathcomp.reals.constructive_ereal, line 960, characters 11-19
+library mathcomp.reals.constructive_ereal, line 1089, characters 11-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4074" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2122" class="id"><span name="i:2122" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4074" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2123" class="id"><span name="x:2123" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4074" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:152649" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:152661" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2122">i</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:152667" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:152671" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:152675" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_opp">ext_num_spec_opp</a></span><span class="id"> </span><span id="ref:152692" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2123">x</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_num_spec_add" class="id"><span name="ItvInstances.ext_num_spec_add" class="id anchor tooltip">ext_num_spec_add<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4076" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2124" class="id"><span name="xi:2124" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4076" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2125" class="id"><span name="yi:2125" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4076" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2126" class="id"><span name="x:2126" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4076" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:152731" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:152743" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2124">xi</a></span>)&nbsp;(<span id="y:2127" class="id"><span name="y:2127" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4076" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:152752" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:152764" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2125">yi</a></span>)<br>
@@ -6406,14 +6405,17 @@ library mathcomp.reals.constructive_ereal, line 960, characters 11-19
 <span class="id">by</span><span class="id"> rewrite</span><span class="id"> -[x]/</span>(<span id="ref:153136" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:153140" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span><span class="id"> Px</span>)<span id="ref:153146" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#ee0be1be6b88be01b7713452edbcc8cc">%:inum</a></span><span class="id"> -[y]/</span>(<span id="ref:153159" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:153163" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span><span class="id"> Py</span>)<span id="ref:153169" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#ee0be1be6b88be01b7713452edbcc8cc">%:inum</a></span><span class="id"> </span><span id="ref:153176" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Instances.num_spec_add">num_spec_add</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.adde_inum" class="id"><span name="ItvInstances.adde_inum" class="id anchor tooltip">adde_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mule_def : forall {R : numDomainType}, \bar R -&gt; \bar R -&gt; bool
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.adde_inum" class="id"><span name="ItvInstances.adde_inum" class="id anchor tooltip">adde_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mule_defE :
+forall {R : numDomainType} (x y : \bar R),
+(x *? y)%E =
+~~ ((x == 0%R) &amp;&amp; (`|y|%E == +oo%E) || (y == 0%R) &amp;&amp; (`|x|%E == +oo%E))
 
-mule_def is not universe polymorphic
-Arguments mule_def {R} (x y)%_ereal_scope
-mule_def is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.mule_def
+mule_defE is not universe polymorphic
+Arguments mule_defE {R} (x y)%_ereal_scope
+mule_defE is opaque
+Expands to: Constant mathcomp.reals.constructive_ereal.mule_defE
 Declared in
-library mathcomp.reals.constructive_ereal, line 1089, characters 11-19
+library mathcomp.reals.constructive_ereal, line 1097, characters 11-20
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4088" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2129" class="id"><span name="xi:2129" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4088" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2130" class="id"><span name="yi:2130" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4088" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2131" class="id"><span name="x:2131" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4088" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:153227" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:153239" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2129">xi</a></span>)&nbsp;(<span id="y:2132" class="id"><span name="y:2132" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4088" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:153248" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:153260" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2130">yi</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:153269" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:153273" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:153277" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_add">ext_num_spec_add</a></span><span class="id"> </span><span id="ref:153294" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2131">x</a></span><span class="id"> </span><span id="ref:153296" class="id link"><a href="mathcomp.reals.constructive_ereal.html#y:2132">y</a></span>).<br>
 <br>
@@ -6427,19 +6429,19 @@ library mathcomp.reals.constructive_ereal, line 1089, characters 11-19
 <span class="id">by</span><span class="id"> apply/</span><span id="ref:153470" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#and3P">and3P</a></span><span class="id">;</span><span class="id"> split=&gt;</span><span class="id"> [//||];</span><span class="id"> [case:</span><span class="id"> l</span><span class="id"> lx</span><span class="id"> |</span><span class="id"> case:</span><span class="id"> u</span><span class="id"> xu]</span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.dEFin_inum" class="id"><span name="ItvInstances.dEFin_inum" class="id anchor tooltip">dEFin_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>real_mulr_infty :
-forall {R : numDomainType},
-(forall r : R, r \is real_num -&gt; (r%:E * +oo)%E = ((sgr r)%:E * +oo)%E) *
-(forall r : R, r \is real_num -&gt; (+oo * r%:E)%E = ((sgr r)%:E * +oo)%E) *
-(forall r : R, r \is real_num -&gt; (r%:E * -oo)%E = ((sgr r)%:E * -oo)%E) *
-(forall r : R, r \is real_num -&gt; (-oo * r%:E)%E = ((sgr r)%:E * -oo)%E)
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.dEFin_inum" class="id"><span name="ItvInstances.dEFin_inum" class="id anchor tooltip">dEFin_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mulr_infty :
+forall {R : realDomainType},
+(forall r : R, (r%:E * +oo)%E = ((sgr r)%:E * +oo)%E) *
+(forall r : R, (+oo * r%:E)%E = ((sgr r)%:E * +oo)%E) *
+(forall r : R, (r%:E * -oo)%E = ((sgr r)%:E * -oo)%E) *
+(forall r : R, (-oo * r%:E)%E = ((sgr r)%:E * -oo)%E)
 
-real_mulr_infty is not universe polymorphic
-Arguments real_mulr_infty {R}
-real_mulr_infty is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.real_mulr_infty
+mulr_infty is not universe polymorphic
+Arguments mulr_infty {R}
+mulr_infty is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.mulr_infty
 Declared in
-library mathcomp.reals.constructive_ereal, line 1397, characters 11-26
+library mathcomp.reals.constructive_ereal, line 1946, characters 11-21
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4099" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2135" class="id"><span name="i:2135" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4099" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2136" class="id"><span name="x:2136" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4099" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:153554" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.num_def">num_def</a></span><span class="id"> </span><span id="ref:153562" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.Itv.R">R</a></span><span class="id"> </span><span id="ref:153564" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2135">i</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:153570" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:153574" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:153578" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_dEFin">ext_num_spec_dEFin</a></span><span class="id"> </span><span id="ref:153597" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2136">x</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_num_spec_dadd" class="id"><span name="ItvInstances.ext_num_spec_dadd" class="id anchor tooltip">ext_num_spec_dadd<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4101" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2137" class="id"><span name="xi:2137" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4101" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2138" class="id"><span name="yi:2138" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4101" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2139" class="id"><span name="x:2139" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4101" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:153637" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:153649" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2137">xi</a></span>)&nbsp;(<span id="y:2140" class="id"><span name="y:2140" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4101" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:153658" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:153670" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2138">yi</a></span>)<br>
@@ -6456,19 +6458,14 @@ library mathcomp.reals.constructive_ereal, line 1397, characters 11-26
 <span class="id">by</span><span class="id"> rewrite</span><span class="id"> -[x]/</span>(<span id="ref:154054" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:154058" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span><span class="id"> Px</span>)<span id="ref:154064" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#ee0be1be6b88be01b7713452edbcc8cc">%:inum</a></span><span class="id"> -[y]/</span>(<span id="ref:154077" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:154081" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span><span class="id"> Py</span>)<span id="ref:154087" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#ee0be1be6b88be01b7713452edbcc8cc">%:inum</a></span><span class="id"> </span><span id="ref:154094" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Instances.num_spec_add">num_spec_add</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.dadde_inum" class="id"><span name="ItvInstances.dadde_inum" class="id anchor tooltip">dadde_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mulr_infty :
-forall {R : realDomainType},
-(forall r : R, (r%:E * +oo)%E = ((sgr r)%:E * +oo)%E) *
-(forall r : R, (+oo * r%:E)%E = ((sgr r)%:E * +oo)%E) *
-(forall r : R, (r%:E * -oo)%E = ((sgr r)%:E * -oo)%E) *
-(forall r : R, (-oo * r%:E)%E = ((sgr r)%:E * -oo)%E)
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.dadde_inum" class="id"><span name="ItvInstances.dadde_inum" class="id anchor tooltip">dadde_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>esg : forall {R : realDomainType}, \bar R -&gt; \bar R
 
-mulr_infty is not universe polymorphic
-Arguments mulr_infty {R}
-mulr_infty is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.mulr_infty
+esg is not universe polymorphic
+Arguments esg {R} x%_ereal_scope
+esg is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.esg
 Declared in
-library mathcomp.reals.constructive_ereal, line 1946, characters 11-21
+library mathcomp.reals.constructive_ereal, line 3026, characters 11-14
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4113" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2142" class="id"><span name="xi:2142" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4113" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2143" class="id"><span name="yi:2143" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4113" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2144" class="id"><span name="x:2144" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4113" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:154146" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:154158" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2142">xi</a></span>)&nbsp;(<span id="y:2145" class="id"><span name="y:2145" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4113" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:154167" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:154179" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2143">yi</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:154188" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:154192" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:154196" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_dadd">ext_num_spec_dadd</a></span><span class="id"> </span><span id="ref:154214" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2144">x</a></span><span class="id"> </span><span id="ref:154216" class="id link"><a href="mathcomp.reals.constructive_ereal.html#y:2145">y</a></span>).<br>
 <br>
@@ -6736,15 +6733,7 @@ Qed.</div></details>
 &nbsp;&nbsp;<span class="id">by</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:165787" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#IntItv.opp_bound_gt0">opp_bound_gt0</a></span><span class="id"> </span><span id="ref:165801" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.ltW">ltW</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.mule_inum" class="id"><span name="ItvInstances.mule_inum" class="id anchor tooltip">mule_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>esg : forall {R : realDomainType}, \bar R -&gt; \bar R
-
-esg is not universe polymorphic
-Arguments esg {R} x%_ereal_scope
-esg is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.esg
-Declared in
-library mathcomp.reals.constructive_ereal, line 3026, characters 11-14
-inveM_def : forall [R : realFieldType], \bar R -&gt; \bar R -&gt; bool
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.mule_inum" class="id"><span name="ItvInstances.mule_inum" class="id anchor tooltip">mule_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>inveM_def : forall [R : realFieldType], \bar R -&gt; \bar R -&gt; bool
 
 inveM_def is not universe polymorphic
 Arguments inveM_def [R] (x y)%_ereal_scope
@@ -6775,10 +6764,7 @@ sqrte is transparent
 Expands to: Constant mathcomp.reals.constructive_ereal.sqrte
 Declared in
 library mathcomp.reals.constructive_ereal, line 3771, characters 11-16
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2179" class="id"><span name="xi:2179" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2180" class="id"><span name="yi:2180" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2181" class="id"><span name="x:2181" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:165843" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:165855" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2179">xi</a></span>)&nbsp;(<span id="y:2182" class="id"><span name="y:2182" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:165864" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:165876" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2180">yi</a></span>)<span class="id"> :=</span><br>
-&nbsp;&nbsp;<span id="ref:165885" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:165889" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:165893" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_mul">ext_num_spec_mul</a></span><span class="id"> </span><span id="ref:165910" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2181">x</a></span><span class="id"> </span><span id="ref:165912" class="id link"><a href="mathcomp.reals.constructive_ereal.html#y:2182">y</a></span>).<br>
-<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ItvInstances.abse_itv" class="id"><span name="ItvInstances.abse_itv" class="id anchor tooltip">abse_itv<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ext_num_sem : forall {R : numDomainType}, interval int -&gt; \bar R -&gt; bool
+ext_num_sem : forall {R : numDomainType}, interval int -&gt; \bar R -&gt; bool
 
 ext_num_sem is not universe polymorphic
 Arguments ext_num_sem {R} i x%_ereal_scope
@@ -6786,6 +6772,46 @@ ext_num_sem is transparent
 Expands to: Constant mathcomp.reals.constructive_ereal.ext_num_sem
 Declared in
 library mathcomp.reals.constructive_ereal, line 3831, characters 11-22
+ext_widen_itv :
+forall {R : numDomainType} {i : Itv.t},
+Itv.def ext_num_sem i -&gt;
+forall {i' : Itv.t}, unify_itv i i' -&gt; Itv.def ext_num_sem i'
+
+ext_widen_itv is not universe polymorphic
+Arguments ext_widen_itv {R i} x {i' uni}
+ext_widen_itv is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ext_widen_itv
+Declared in
+library mathcomp.reals.constructive_ereal, line 3892, characters 11-24
+posnume : forall [R : numDomainType], phant R -&gt; Type
+
+posnume is not universe polymorphic
+Arguments posnume [R] _
+posnume is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.posnume
+Declared in
+library mathcomp.reals.constructive_ereal, line 3942, characters 11-18
+nonnege : forall [R : numDomainType], phant R -&gt; Type
+
+nonnege is not universe polymorphic
+Arguments nonnege [R] _
+nonnege is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.nonnege
+Declared in
+library mathcomp.reals.constructive_ereal, line 3945, characters 11-18
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="xi:2179" class="id"><span name="xi:2179" class="id anchor tooltip">xi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="yi:2180" class="id"><span name="yi:2180" class="id anchor tooltip">yi<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2181" class="id"><span name="x:2181" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:165843" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:165855" class="id link"><a href="mathcomp.reals.constructive_ereal.html#xi:2179">xi</a></span>)&nbsp;(<span id="y:2182" class="id"><span name="y:2182" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4364" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:165864" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:165876" class="id link"><a href="mathcomp.reals.constructive_ereal.html#yi:2180">yi</a></span>)<span class="id"> :=</span><br>
+&nbsp;&nbsp;<span id="ref:165885" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:165889" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:165893" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_mul">ext_num_spec_mul</a></span><span class="id"> </span><span id="ref:165910" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2181">x</a></span><span class="id"> </span><span id="ref:165912" class="id link"><a href="mathcomp.reals.constructive_ereal.html#y:2182">y</a></span>).<br>
+<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ItvInstances.abse_itv" class="id"><span name="ItvInstances.abse_itv" class="id anchor tooltip">abse_itv<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.pinfty_inum :
+forall {R : numDomainType}, Itv.def ext_num_sem (Itv.Real `]1%Z, +oo[%R)
+
+ItvInstances.pinfty_inum is not universe polymorphic
+Arguments ItvInstances.pinfty_inum {R}
+ItvInstances.pinfty_inum is transparent
+Expands to: Constant
+            mathcomp.reals.constructive_ereal.ItvInstances.pinfty_inum
+Declared in
+library mathcomp.reals.constructive_ereal, line 3995, characters 10-21
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4367" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="i:2183" class="id"><span name="i:2183" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4367" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:165942" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.t">Itv</a></span>.<span id="ref:165946" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.t">t</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:165951" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.t">Itv</a></span>.<span id="ref:165955" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.t">t</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">match</span><span class="id"> </span><span id="ref:165968" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2183">i</a></span><span class="gallina-kwd"> with</span><br>
 &nbsp;&nbsp;<span class="id">|</span><span class="id"> </span><span id="ref:165979" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Top">Itv</a></span>.<span id="ref:165983" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Top">Top</a></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:165990" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Itv</a></span>.<span id="ref:165994" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.Real">Real</a></span><span class="id"> </span><span id="ref:165999" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1">`[</a></span><span class="id">0%Z</span><span id="ref:166004" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1">,</a></span><span id="ref:166005" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#c5d1424554ae4f6d783beb7e2b68e8c1"> +oo[</a></span><br>
@@ -6817,17 +6843,16 @@ library mathcomp.reals.constructive_ereal, line 3831, characters 11-22
 <span class="id">-</span><span class="id"> by</span><span class="id"> apply:</span><span class="id"> </span><span id="ref:166996" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.lt_trans">lt_trans</a></span><span class="id"> lx;</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:167017" class="id link"><a href="mathcomp.reals.constructive_ereal.html#lte_fin">lte_fin</a></span><span class="id"> </span><span id="ref:167025" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.ssrint.html#ltr0z">ltr0z</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.abse_inum" class="id"><span name="ItvInstances.abse_inum" class="id anchor tooltip">abse_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ext_widen_itv :
-forall {R : numDomainType} {i : Itv.t},
-Itv.def ext_num_sem i -&gt;
-forall {i' : Itv.t}, unify_itv i i' -&gt; Itv.def ext_num_sem i'
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.abse_inum" class="id"><span name="ItvInstances.abse_inum" class="id anchor tooltip">abse_inum<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.ninfty_snum :
+forall {R : numDomainType}, Itv.def ext_num_sem (Itv.Real `]-oo, (-1)%Z[%R)
 
-ext_widen_itv is not universe polymorphic
-Arguments ext_widen_itv {R i} x {i' uni}
-ext_widen_itv is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ext_widen_itv
+ItvInstances.ninfty_snum is not universe polymorphic
+Arguments ItvInstances.ninfty_snum {R}
+ItvInstances.ninfty_snum is transparent
+Expands to: Constant
+            mathcomp.reals.constructive_ereal.ItvInstances.ninfty_snum
 Declared in
-library mathcomp.reals.constructive_ereal, line 3892, characters 11-24
+library mathcomp.reals.constructive_ereal, line 4001, characters 10-21
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4396" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="i:2189" class="id"><span name="i:2189" class="id anchor tooltip">i<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4396" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:2190" class="id"><span name="x:2190" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4396" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:167065" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_def">ext_num_def</a></span><span class="id"> </span><span id="ref:167077" class="id link"><a href="mathcomp.reals.constructive_ereal.html#i:2189">i</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:167083" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">Itv</a></span>.<span id="ref:167087" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Itv.mk">mk</a></span>&nbsp;(<span id="ref:167091" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_abse">ext_num_spec_abse</a></span><span class="id"> </span><span id="ref:167109" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2190">x</a></span>).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="ItvInstances.ext_min_itv_boundl_spec" class="id"><span name="ItvInstances.ext_min_itv_boundl_spec" class="id anchor tooltip">ext_min_itv_boundl_spec<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4398" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="x1:2191" class="id"><span name="x1:2191" class="id anchor tooltip">x1<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4398" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="x2:2192" class="id"><span name="x2:2192" class="id anchor tooltip">x2<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4398" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="b1:2193" class="id"><span name="b1:2193" class="id anchor tooltip">b1<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4398" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="b2:2194" class="id"><span name="b2:2194" class="id anchor tooltip">b2<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4398" target="_blank">Source code</a></span></span></span><span class="id"> :</span><br>
@@ -6923,22 +6948,36 @@ Qed.</div></details>
 <span class="id">-</span><span class="id"> exact:</span><span class="id"> </span><span id="ref:170491" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_max_itv_boundr_spec">ext_max_itv_boundr_spec</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.ext_min_max_typ" class="id"><span name="ItvInstances.ext_min_max_typ" class="id anchor tooltip">ext_min_max_typ<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>posnume : forall [R : numDomainType], phant R -&gt; Type
+<span class="vernacular">Canonical</span><span class="id"> </span><span id="ItvInstances.ext_min_max_typ" class="id"><span name="ItvInstances.ext_min_max_typ" class="id anchor tooltip">ext_min_max_typ<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.EFin_inum :
+forall {R : numDomainType} [i : Itv.t],
+Itv.def (Itv.num_sem (R:=R)) i -&gt; Itv.def ext_num_sem i
 
-posnume is not universe polymorphic
-Arguments posnume [R] _
-posnume is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.posnume
+ItvInstances.EFin_inum is not universe polymorphic
+Arguments ItvInstances.EFin_inum {R} [i] x
+ItvInstances.EFin_inum is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.EFin_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 3942, characters 11-18
-nonnege : forall [R : numDomainType], phant R -&gt; Type
+library mathcomp.reals.constructive_ereal, line 4009, characters 10-19
+ItvInstances.fine_inum :
+forall {R : numDomainType} [i : Itv.t],
+Itv.def ext_num_sem i -&gt; Itv.def (Itv.num_sem (R:=R)) (Itv.real1 keep_sign i)
 
-nonnege is not universe polymorphic
-Arguments nonnege [R] _
-nonnege is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.nonnege
+ItvInstances.fine_inum is not universe polymorphic
+Arguments ItvInstances.fine_inum {R} [i] x
+ItvInstances.fine_inum is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.fine_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 3945, characters 11-18
+library mathcomp.reals.constructive_ereal, line 4024, characters 10-19
+ItvInstances.oppe_inum :
+forall {R : numDomainType} [i : Itv.t],
+Itv.def ext_num_sem i -&gt; Itv.def ext_num_sem (Itv.real1 opp i)
+
+ItvInstances.oppe_inum is not universe polymorphic
+Arguments ItvInstances.oppe_inum {R} [i] x
+ItvInstances.oppe_inum is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.oppe_inum
+Declared in
+library mathcomp.reals.constructive_ereal, line 4074, characters 10-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4479" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:170551" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#Instances.MinMaxTyp">MinMaxTyp</a></span><span class="id"> </span><span id="ref:170561" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_min">ext_num_spec_min</a></span><span class="id"> </span><span id="ref:170578" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ItvInstances.ext_num_spec_max">ext_num_spec_max</a></span>.<br>
 <br>
 <span class="vernacular">End Itv.</span></div><br>
@@ -7057,16 +7096,17 @@ Qed.</div></details>
 <span class="vernacular">Variable</span><span class="id"> </span><span id="contract_expand.R" class="id"><span name="contract_expand.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4564" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:173353" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numfield.html#Num.RealField.Exports.realFieldType">realFieldType</a></span>.<br>
 <span class="vernacular">Implicit</span><span class="id"> Types</span>&nbsp;(<span class="id">x</span><span class="id"> :</span><span class="id"> </span><span id="ref:173388" class="id link"><a href="mathcomp.reals.constructive_ereal.html#4c9ddfb63ff52527d9adecfde4a667c3">\bar</a></span><span id="ref:173392" class="id"> </span><span id="ref:173393" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract_expand.R">R</a></span>)&nbsp;(<span class="id">r</span><span class="id"> :</span><span class="id"> </span><span id="ref:173401" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract_expand.R">R</a></span>).<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="contract" class="id"><span name="contract" class="id anchor tooltip">contract<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.ninfty_snum :
-forall {R : numDomainType}, Itv.def ext_num_sem (Itv.Real `]-oo, (-1)%Z[%R)
+<span class="vernacular">Definition</span><span class="id"> </span><span id="contract" class="id"><span name="contract" class="id anchor tooltip">contract<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.dEFin_inum :
+forall {R : numDomainType} [i : Itv.t],
+Itv.def (Itv.num_sem (R:=R)) i -&gt; Itv.def ext_num_sem i
 
-ItvInstances.ninfty_snum is not universe polymorphic
-Arguments ItvInstances.ninfty_snum {R}
-ItvInstances.ninfty_snum is transparent
+ItvInstances.dEFin_inum is not universe polymorphic
+Arguments ItvInstances.dEFin_inum {R} [i] x
+ItvInstances.dEFin_inum is transparent
 Expands to: Constant
-            mathcomp.reals.constructive_ereal.ItvInstances.ninfty_snum
+            mathcomp.reals.constructive_ereal.ItvInstances.dEFin_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 4001, characters 10-21
+library mathcomp.reals.constructive_ereal, line 4099, characters 10-20
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_nonneg</summary><ul><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_nonneg.html#ref:53437">ae_eq_integral_abs 53437</a></li></ul></details></li><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:58402">ereal_nbhsE 58402</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58418">ereal_nbhsE 58418</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58477">ereal_nbhsE 58477</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58507">ereal_nbhsE 58507</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58859">ereal_nbhsE 58859</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58876">ereal_nbhsE 58876</a></li><li><a href="mathcomp.analysis.ereal.html#ref:59006">ereal_nbhsE 59006</a></li><li><a href="mathcomp.analysis.ereal.html#ref:59036">ereal_nbhsE 59036</a></li><li><a href="mathcomp.analysis.ereal.html#ref:59714">ereal_nbhsE 59714</a></li><li><a href="mathcomp.analysis.ereal.html#ref:59731">ereal_nbhsE 59731</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60027">ereal_nbhsE 60027</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60118">ereal_nbhsE 60118</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60652">ereal_nbhsE 60652</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60985">ereal_nbhsE 60985</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61037">ereal_nbhsE 61037</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61553">ereal_nbhsE 61553</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61623">ereal_nbhsE 61623</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61675">ereal_nbhsE 61675</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61720">ereal_nbhsE 61720</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61943">ereal_nbhsE 61943</a></li><li><a href="mathcomp.analysis.ereal.html#ref:62059">ereal_nbhsE 62059</a></li><li><a href="mathcomp.analysis.ereal.html#ref:62177">ereal_nbhsE 62177</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53726">nbhs_fin_inbound 53726</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53823">nbhs_fin_inbound 53823</a></li><li><a href="mathcomp.analysis.ereal.html#ref:54623">nbhs_fin_inbound 54623</a></li><li><a href="mathcomp.analysis.ereal.html#ref:54639">nbhs_fin_inbound 54639</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55290">nbhs_fin_inbound 55290</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55443">nbhs_fin_inbound 55443</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55509">nbhs_fin_inbound 55509</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55659">nbhs_fin_inbound 55659</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55872">nbhs_fin_inbound 55872</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55921">nbhs_fin_inbound 55921</a></li><li><a href="mathcomp.analysis.ereal.html#ref:56784">nbhs_fin_inbound 56784</a></li><li><a href="mathcomp.analysis.ereal.html#ref:56912">nbhs_fin_inbound 56912</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57370">nbhs_fin_inbound 57370</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57386">nbhs_fin_inbound 57386</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57710">nbhs_fin_inbound 57710</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53044">nbhs_fin_out_above_below 53044</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53085">nbhs_fin_out_above_below 53085</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52260">nbhs_fin_out_below 52260</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52299">nbhs_fin_out_below 52299</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52387">nbhs_fin_out_below 52387</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52468">nbhs_fin_out_below 52468</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52587">nbhs_fin_out_below 52587</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51499">nbhs_fin_out_above 51499</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51536">nbhs_fin_out_above 51536</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51622">nbhs_fin_out_above 51622</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51798">nbhs_fin_out_above 51798</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48682">ball_ereal_ball_fin_le 48682</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48756">ball_ereal_ball_fin_le 48756</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48191">ball_ereal_ball_fin_lt 48191</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48259">ball_ereal_ball_fin_lt 48259</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47845">expand_ereal_ball_fin_lt 47845</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47887">expand_ereal_ball_fin_lt 47887</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47484">contract_ereal_ball_fin_lt 47484</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47094">contract_ereal_ball_fin_le 47094</a></li><li><a href="mathcomp.analysis.ereal.html#ref:44154">contract_expand_realType.contract 44154</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43979">contract_eq1 43979</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43873">contract_eqN1 43873</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43762">contract_eq0 43762</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43185">bijective_contract 43185</a></li><li><a href="mathcomp.analysis.ereal.html#ref:42960">contractK 42960</a></li><li><a href="mathcomp.analysis.ereal.html#ref:42678">contract_imageN 42678</a></li><li><a href="mathcomp.analysis.ereal.html#ref:42716">contract_imageN 42716</a></li><li><a href="mathcomp.analysis.ereal.html#ref:42833">contract_imageN 42833</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4567" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="x:2263" class="id"><span name="x:2263" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4567" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:173430" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract_expand.R">R</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">match</span><span class="id"> </span><span id="ref:173443" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2263">x</a></span><span class="gallina-kwd"> with</span><br>
@@ -7104,16 +7144,18 @@ Qed.</div></details>
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> case:</span><span class="id"> x</span><span class="id"> =&gt;</span><span class="id"> //=</span><span class="id"> [r|];</span><span class="id"> [</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:174006" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.Theory.normrN">normrN</a></span><span class="id"> </span><span id="ref:174013" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#GRing.Theory.mulNr">mulNr</a></span><span class="id"> |</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:174029" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.opprK">opprK</a></span><span class="id">]</span>. Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="expand" class="id"><span name="expand" class="id anchor tooltip">expand<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.EFin_inum :
-forall {R : numDomainType} [i : Itv.t],
-Itv.def (Itv.num_sem (R:=R)) i -&gt; Itv.def ext_num_sem i
+<span class="vernacular">Definition</span><span class="id"> </span><span id="expand" class="id"><span name="expand" class="id anchor tooltip">expand<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.dadde_inum :
+forall {R : numDomainType} [xi yi : Itv.t],
+Itv.def ext_num_sem xi -&gt;
+Itv.def ext_num_sem yi -&gt; Itv.def ext_num_sem (Itv.real2 add xi yi)
 
-ItvInstances.EFin_inum is not universe polymorphic
-Arguments ItvInstances.EFin_inum {R} [i] x
-ItvInstances.EFin_inum is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.EFin_inum
+ItvInstances.dadde_inum is not universe polymorphic
+Arguments ItvInstances.dadde_inum {R} [xi yi] x y
+ItvInstances.dadde_inum is transparent
+Expands to: Constant
+            mathcomp.reals.constructive_ereal.ItvInstances.dadde_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 4009, characters 10-19
+library mathcomp.reals.constructive_ereal, line 4113, characters 10-20
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:55864">nbhs_fin_inbound 55864</a></li><li><a href="mathcomp.analysis.ereal.html#ref:55913">nbhs_fin_inbound 55913</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52579">nbhs_fin_out_below 52579</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51790">nbhs_fin_out_above 51790</a></li><li><a href="mathcomp.analysis.ereal.html#ref:49360">nbhs_oo_up_e1 49360</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48674">ball_ereal_ball_fin_le 48674</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48183">ball_ereal_ball_fin_lt 48183</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47837">expand_ereal_ball_fin_lt 47837</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46728">expand_ereal_ball_pinfty 46728</a></li><li><a href="mathcomp.analysis.ereal.html#ref:45269">contract_sup 45269</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43215">bijective_contract 43215</a></li><li><a href="mathcomp.analysis.ereal.html#ref:42974">contractK 42974</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4592" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="r:2268" class="id"><span name="r:2268" class="id anchor tooltip">r<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4592" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:174234" class="id link"><a href="mathcomp.reals.constructive_ereal.html#4c9ddfb63ff52527d9adecfde4a667c3">\bar</a></span><span id="ref:174238" class="id"> </span><span id="ref:174239" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract_expand.R">R</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:174246" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x">if</a></span>&nbsp;(<span id="ref:174250" class="id link"><a href="mathcomp.reals.constructive_ereal.html#r:2268">r</a></span><span id="ref:174251" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#a3446a989be902579d41cbac1597f4cf"> &gt;=</a></span><span id="ref:174254" class="id"> </span><span class="id">1</span>)<span class="id">%R</span><span id="ref:174259" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x"> then</a></span><span id="ref:174264" class="id"> </span><span id="ref:174265" class="id link"><a href="mathcomp.reals.constructive_ereal.html#d5becfdd26043e7de5a21e6270f35a00">+oo</a></span><span id="ref:174268" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x"> else</a></span><span id="ref:174273" class="gallina-kwd"> </span><span id="ref:174274" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x">if</a></span>&nbsp;(<span id="ref:174278" class="id link"><a href="mathcomp.reals.constructive_ereal.html#r:2268">r</a></span><span id="ref:174279" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#cb42ec59ad57b25928e1718b4e69e031"> &lt;=</a></span><span id="ref:174282" class="id"> </span><span class="id">-1</span>)<span class="id">%R</span><span id="ref:174288" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x"> then</a></span><span id="ref:174293" class="id"> </span><span id="ref:174294" class="id link"><a href="mathcomp.reals.constructive_ereal.html#::ereal_scope:'-oo'">-oo</a></span><span id="ref:174297" class="gallina-kwd link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect.html#::boolean_if_scope:'if'_x_'then'_x_'else'_x"> else</a></span>&nbsp;(<span id="ref:174304" class="id link"><a href="mathcomp.reals.constructive_ereal.html#r:2268">r</a></span><span id="ref:174305" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.divalg.html#69c431a9c94f6f30a655bd7ddb59037b"> /</a></span>&nbsp;(<span class="id">1</span><span id="ref:174310" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#::ring_scope:x_'-'_x"> -</a></span><span id="ref:174312" class="id"> </span><span id="ref:174313" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#55297ec87c6b3f98c14c99daeafb55d3">`|</a></span><span id="ref:174315" class="id link"><a href="mathcomp.reals.constructive_ereal.html#r:2268">r</a></span><span id="ref:174316" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#55297ec87c6b3f98c14c99daeafb55d3">|</a></span>))<span id="ref:174319" class="id link"><a href="mathcomp.reals.constructive_ereal.html#bc34d0712444fb7fddc80987d6cdcb61">%:E</a></span>.<br>
@@ -7196,28 +7238,37 @@ Qed.</div></details>
 &nbsp;&nbsp;<span class="id">by</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:176979" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Theory.ltrNl">ltrNl</a></span><span class="id"> </span><span id="ref:176985" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Theory.ltr_pwDl">ltr_pwDl</a></span><span class="id"> //</span><span class="id"> </span><span id="ref:176997" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.Theory.ler_normr">ler_normr</a></span><span class="id"> </span><span id="ref:177007" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.lexx">lexx</a></span><span class="id"> </span><span id="ref:177012" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#orbT">orbT</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="lt_contract" class="id"><span name="lt_contract" class="id anchor tooltip">lt_contract<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.fine_inum :
-forall {R : numDomainType} [i : Itv.t],
-Itv.def ext_num_sem i -&gt; Itv.def (Itv.num_sem (R:=R)) (Itv.real1 keep_sign i)
+<span class="vernacular">Definition</span><span class="id"> </span><span id="lt_contract" class="id"><span name="lt_contract" class="id anchor tooltip">lt_contract<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.mule_inum :
+forall {R : numDomainType} [xi yi : Itv.t],
+Itv.def ext_num_sem xi -&gt;
+Itv.def ext_num_sem yi -&gt; Itv.def ext_num_sem (Itv.real2 mul xi yi)
 
-ItvInstances.fine_inum is not universe polymorphic
-Arguments ItvInstances.fine_inum {R} [i] x
-ItvInstances.fine_inum is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.fine_inum
+ItvInstances.mule_inum is not universe polymorphic
+Arguments ItvInstances.mule_inum {R} [xi yi] x y
+ItvInstances.mule_inum is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.mule_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 4024, characters 10-19
+library mathcomp.reals.constructive_ereal, line 4364, characters 10-19
+ItvInstances.abse_itv : Itv.t -&gt; Itv.t
+
+ItvInstances.abse_itv is not universe polymorphic
+Arguments ItvInstances.abse_itv i
+ItvInstances.abse_itv is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.abse_itv
+Declared in
+library mathcomp.reals.constructive_ereal, line 4367, characters 11-19
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:58661">ereal_nbhsE 58661</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58722">ereal_nbhsE 58722</a></li><li><a href="mathcomp.analysis.ereal.html#ref:59627">ereal_nbhsE 59627</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61349">ereal_nbhsE 61349</a></li><li><a href="mathcomp.analysis.ereal.html#ref:62074">ereal_nbhsE 62074</a></li><li><a href="mathcomp.analysis.ereal.html#ref:49040">ball_ereal_ball_fin_le 49040</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48407">ball_ereal_ball_fin_lt 48407</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48019">expand_ereal_ball_fin_lt 48019</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47624">contract_ereal_ball_fin_lt 47624</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47297">contract_ereal_ball_fin_le 47297</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46939">expand_ereal_ball_pinfty 46939</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4656" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:177050" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.leW_mono">leW_mono</a></span><span class="id"> </span><span id="ref:177059" class="id link"><a href="mathcomp.reals.constructive_ereal.html#le_contract">le_contract</a></span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="contract_inj" class="id"><span name="contract_inj" class="id anchor tooltip">contract_inj<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.oppe_inum :
+<span class="vernacular">Definition</span><span class="id"> </span><span id="contract_inj" class="id"><span name="contract_inj" class="id anchor tooltip">contract_inj<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.abse_inum :
 forall {R : numDomainType} [i : Itv.t],
-Itv.def ext_num_sem i -&gt; Itv.def ext_num_sem (Itv.real1 opp i)
+Itv.def ext_num_sem i -&gt; Itv.def ext_num_sem (ItvInstances.abse_itv i)
 
-ItvInstances.oppe_inum is not universe polymorphic
-Arguments ItvInstances.oppe_inum {R} [i] x
-ItvInstances.oppe_inum is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.oppe_inum
+ItvInstances.abse_inum is not universe polymorphic
+Arguments ItvInstances.abse_inum {R} [i] x
+ItvInstances.abse_inum is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.abse_inum
 Declared in
-library mathcomp.reals.constructive_ereal, line 4074, characters 10-19
+library mathcomp.reals.constructive_ereal, line 4396, characters 10-19
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:43094">contractK 43094</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4657" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:177099" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.eqtype.html#mono_inj">mono_inj</a></span><span class="id"> </span><span id="ref:177108" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.lexx">lexx</a></span><span class="id"> </span><span id="ref:177113" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.le_anti">le_anti</a></span><span class="id"> </span><span id="ref:177121" class="id link"><a href="mathcomp.reals.constructive_ereal.html#le_contract">le_contract</a></span>.<br>
 <br>
@@ -7229,30 +7280,25 @@ library mathcomp.reals.constructive_ereal, line 4074, characters 10-19
 <div class="proofscript">
 <span class="id"> exact:</span><span class="id"> </span><span id="ref:177237" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#can_mono_in">can_mono_in</a></span>&nbsp;(<span id="ref:177250" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#onW_can_in">onW_can_in</a></span><span class="id"> </span><span id="ref:177261" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#predT">predT</a></span><span class="id"> </span><span id="ref:177267" class="id link"><a href="mathcomp.reals.constructive_ereal.html#expandK">expandK</a></span>)<span class="id"> _</span>&nbsp;(<span id="ref:177279" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#in2W">in2W</a></span><span class="id"> </span><span id="ref:177284" class="id link"><a href="mathcomp.reals.constructive_ereal.html#le_contract">le_contract</a></span>). Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="lt_expand" class="id"><span name="lt_expand" class="id anchor tooltip">lt_expand<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.adde_inum :
-forall {R : numDomainType} [xi yi : Itv.t],
-Itv.def ext_num_sem xi -&gt;
-Itv.def ext_num_sem yi -&gt; Itv.def ext_num_sem (Itv.real2 add xi yi)
+<span class="vernacular">Definition</span><span class="id"> </span><span id="lt_expand" class="id"><span name="lt_expand" class="id anchor tooltip">lt_expand<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.ext_min_max_typ : numDomainType -&gt; min_max_typ ereal_display
 
-ItvInstances.adde_inum is not universe polymorphic
-Arguments ItvInstances.adde_inum {R} [xi yi] x y
-ItvInstances.adde_inum is transparent
-Expands to: Constant mathcomp.reals.constructive_ereal.ItvInstances.adde_inum
+ItvInstances.ext_min_max_typ is not universe polymorphic
+Arguments ItvInstances.ext_min_max_typ {R}
+ItvInstances.ext_min_max_typ is transparent
+Expands to: Constant
+            mathcomp.reals.constructive_ereal.ItvInstances.ext_min_max_typ
 Declared in
-library mathcomp.reals.constructive_ereal, line 4088, characters 10-19
+library mathcomp.reals.constructive_ereal, line 4479, characters 10-25
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:59949">ereal_nbhsE 59949</a></li><li><a href="mathcomp.analysis.ereal.html#ref:54940">nbhs_fin_inbound 54940</a></li><li><a href="mathcomp.analysis.ereal.html#ref:56120">nbhs_fin_inbound 56120</a></li><li><a href="mathcomp.analysis.ereal.html#ref:56285">nbhs_fin_inbound 56285</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52732">nbhs_fin_out_below 52732</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51929">nbhs_fin_out_above 51929</a></li><li><a href="mathcomp.analysis.ereal.html#ref:45340">contract_sup 45340</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43723">lt_expandRL 43723</a></li><li><a href="mathcomp.analysis.ereal.html#ref:43494">lt_expandLR 43494</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4663" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:177328" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.leW_mono_in">leW_mono_in</a></span><span class="id"> </span><span id="ref:177340" class="id link"><a href="mathcomp.reals.constructive_ereal.html#le_expand_in">le_expand_in</a></span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="expand_inj" class="id"><span name="expand_inj" class="id anchor tooltip">expand_inj<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.dEFin_inum :
-forall {R : numDomainType} [i : Itv.t],
-Itv.def (Itv.num_sem (R:=R)) i -&gt; Itv.def ext_num_sem i
+<span class="vernacular">Definition</span><span class="id"> </span><span id="expand_inj" class="id"><span name="expand_inj" class="id anchor tooltip">expand_inj<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>contract : forall [R : realFieldType], \bar R -&gt; R
 
-ItvInstances.dEFin_inum is not universe polymorphic
-Arguments ItvInstances.dEFin_inum {R} [i] x
-ItvInstances.dEFin_inum is transparent
-Expands to: Constant
-            mathcomp.reals.constructive_ereal.ItvInstances.dEFin_inum
+contract is not universe polymorphic
+Arguments contract [R] x%_ereal_scope
+contract is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.contract
 Declared in
-library mathcomp.reals.constructive_ereal, line 4099, characters 10-20
+library mathcomp.reals.constructive_ereal, line 4567, characters 11-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4664" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:177379" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.eqtype.html#mono_inj_in">mono_inj_in</a></span><span class="id"> </span><span id="ref:177391" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.lexx">lexx</a></span><span class="id"> </span><span id="ref:177396" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.le_anti">le_anti</a></span><span class="id"> </span><span id="ref:177404" class="id link"><a href="mathcomp.reals.constructive_ereal.html#le_expand_in">le_expand_in</a></span>.<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="fine_expand" class="id"><span name="fine_expand" class="id anchor tooltip">fine_expand<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content -->Used by
@@ -7298,18 +7344,24 @@ Qed.</div></details>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="ereal_PseudoMetric.R" class="id"><span name="ereal_PseudoMetric.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4695" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:178407" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numfield.html#Num.RealField.Exports.realFieldType">realFieldType</a></span><span class="id">}</span>.<br>
 <span class="vernacular">Implicit</span><span class="id"> Types</span>&nbsp;(<span class="id">x</span><span class="id"> y</span><span class="id"> :</span><span class="id"> </span><span id="ref:178445" class="id link"><a href="mathcomp.reals.constructive_ereal.html#4c9ddfb63ff52527d9adecfde4a667c3">\bar</a></span><span id="ref:178449" class="id"> </span><span id="ref:178450" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ereal_PseudoMetric.R">R</a></span>)&nbsp;(<span class="id">r</span><span class="id"> :</span><span class="id"> </span><span id="ref:178458" class="id link"><a href="mathcomp.reals.constructive_ereal.html#ereal_PseudoMetric.R">R</a></span>).<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ereal_ball" class="id"><span name="ereal_ball" class="id anchor tooltip">ereal_ball<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ItvInstances.dadde_inum :
-forall {R : numDomainType} [xi yi : Itv.t],
-Itv.def ext_num_sem xi -&gt;
-Itv.def ext_num_sem yi -&gt; Itv.def ext_num_sem (Itv.real2 add xi yi)
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ereal_ball" class="id"><span name="ereal_ball" class="id anchor tooltip">ereal_ball<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>expand : forall [R : realFieldType], R -&gt; \bar R
 
-ItvInstances.dadde_inum is not universe polymorphic
-Arguments ItvInstances.dadde_inum {R} [xi yi] x y
-ItvInstances.dadde_inum is transparent
-Expands to: Constant
-            mathcomp.reals.constructive_ereal.ItvInstances.dadde_inum
+expand is not universe polymorphic
+Arguments expand [R] r%_ring_scope
+expand is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.expand
 Declared in
-library mathcomp.reals.constructive_ereal, line 4113, characters 10-20
+library mathcomp.reals.constructive_ereal, line 4592, characters 11-17
+lt_contract :
+forall [R : realFieldType],
+{mono contract (R:=R) : x y / (x &lt; y)%E &gt;-&gt; (x &lt; y)%R}
+
+lt_contract is not universe polymorphic
+Arguments lt_contract [R] x y
+lt_contract is transparent
+Expands to: Constant mathcomp.reals.constructive_ereal.lt_contract
+Declared in
+library mathcomp.reals.constructive_ereal, line 4656, characters 11-22
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_nonneg</summary><ul><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_nonneg.html#ref:53363">ae_eq_integral_abs 53363</a></li></ul></details></li><li><details><summary>mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_differentiation</summary><ul><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_differentiation.html#ref:5509">approximation_continuous_integrable 5509</a></li></ul></details></li><li><details><summary>mathcomp.analysis.real_measure.lebesgue_measure</summary><ul><li><a href="mathcomp.analysis.real_measure.lebesgue_measure.html#ref:43387">lebesgue_nearly_bounded 43387</a></li></ul></details></li><li><details><summary>mathcomp.analysis.normedtype_theory.normed_module</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:40268">cvg_abse0P 40268</a></li></ul></details></li><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:58150">ereal_nbhsE 58150</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58204">ereal_nbhsE 58204</a></li><li><a href="mathcomp.analysis.ereal.html#ref:58808">ereal_nbhsE 58808</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60015">ereal_nbhsE 60015</a></li><li><a href="mathcomp.analysis.ereal.html#ref:60640">ereal_nbhsE 60640</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61183">ereal_nbhsE 61183</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61380">ereal_nbhsE 61380</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61439">ereal_nbhsE 61439</a></li><li><a href="mathcomp.analysis.ereal.html#ref:61824">ereal_nbhsE 61824</a></li><li><a href="mathcomp.analysis.ereal.html#ref:62110">ereal_nbhsE 62110</a></li><li><a href="mathcomp.analysis.ereal.html#ref:62256">ereal_nbhsE 62256</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53633">nbhs_fin_inbound 53633</a></li><li><a href="mathcomp.analysis.ereal.html#ref:54134">nbhs_fin_inbound 54134</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57328">nbhs_fin_inbound 57328</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57529">nbhs_fin_inbound 57529</a></li><li><a href="mathcomp.analysis.ereal.html#ref:57685">nbhs_fin_inbound 57685</a></li><li><a href="mathcomp.analysis.ereal.html#ref:53008">nbhs_fin_out_above_below 53008</a></li><li><a href="mathcomp.analysis.ereal.html#ref:52224">nbhs_fin_out_below 52224</a></li><li><a href="mathcomp.analysis.ereal.html#ref:51457">nbhs_fin_out_above 51457</a></li><li><a href="mathcomp.analysis.ereal.html#ref:50824">nbhs_oo_down_1e 50824</a></li><li><a href="mathcomp.analysis.ereal.html#ref:50163">nbhs_oo_up_1e 50163</a></li><li><a href="mathcomp.analysis.ereal.html#ref:49679">nbhs_oo_down_e1 49679</a></li><li><a href="mathcomp.analysis.ereal.html#ref:49279">nbhs_oo_up_e1 49279</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48793">ball_ereal_ball_fin_le 48793</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48864">ball_ereal_ball_fin_le 48864</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48295">ball_ereal_ball_fin_lt 48295</a></li><li><a href="mathcomp.analysis.ereal.html#ref:48364">ball_ereal_ball_fin_lt 48364</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47921">expand_ereal_ball_fin_lt 47921</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47987">expand_ereal_ball_fin_lt 47987</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47520">contract_ereal_ball_fin_lt 47520</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47583">contract_ereal_ball_fin_lt 47583</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47123">contract_ereal_ball_fin_le 47123</a></li><li><a href="mathcomp.analysis.ereal.html#ref:47249">contract_ereal_ball_fin_le 47249</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46760">expand_ereal_ball_pinfty 46760</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46818">expand_ereal_ball_pinfty 46818</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46526">le_ereal_ball 46526</a></li><li><a href="mathcomp.analysis.ereal.html#ref:46614">le_ereal_ball 46614</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4698" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="x:2290" class="id"><span name="x:2290" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4698" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="r:2291" class="id"><span name="r:2291" class="id anchor tooltip">r<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4698" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="y:2292" class="id"><span name="y:2292" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/reals/constructive_ereal.v#L4698" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span id="ref:178495" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#55297ec87c6b3f98c14c99daeafb55d3">`|</a></span><span id="ref:178497" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract">contract</a></span><span class="id"> </span><span id="ref:178506" class="id link"><a href="mathcomp.reals.constructive_ereal.html#x:2290">x</a></span><span id="ref:178507" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#::ring_scope:x_'-'_x"> -</a></span><span id="ref:178509" class="id"> </span><span id="ref:178510" class="id link"><a href="mathcomp.reals.constructive_ereal.html#contract">contract</a></span><span class="id"> </span><span id="ref:178519" class="id link"><a href="mathcomp.reals.constructive_ereal.html#y:2292">y</a></span><span id="ref:178520" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#55297ec87c6b3f98c14c99daeafb55d3">|</a></span><span id="ref:178521" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Syntax.::ring_scope:x_'&lt;'_x"> &lt;</a></span><span id="ref:178523" class="id"> </span><span id="ref:178524" class="id link"><a href="mathcomp.reals.constructive_ereal.html#r:2291">r</a></span>)<span class="id">%R</span>.<br>
 <br>

@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.experimental_reals.distr</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.25-23:13">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2026.12.29-02:13">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -907,79 +907,6 @@ drat is transparent
 Expands to: Constant mathcomp.experimental_reals.distr.drat
 Declared in
 library mathcomp.experimental_reals.distr, line 304, characters 11-15
-dunit : forall {R : realType} [T : choiceType], T -&gt; distr R T
-
-dunit is not universe polymorphic
-Arguments dunit {R} [T] x
-dunit is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dunit
-Declared in
-library mathcomp.experimental_reals.distr, line 310, characters 11-16
-duni : forall {R : realType} [T : choiceType], seq T -&gt; distr R T
-
-duni is not universe polymorphic
-Arguments duni {R} [T] s%_seq_scope
-duni is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.duni
-Declared in
-library mathcomp.experimental_reals.distr, line 311, characters 11-15
-mflip : forall {R : realType}, R -&gt; bool -&gt; R
-
-mflip is not universe polymorphic
-Arguments mflip {R} xt%_ring_scope b%_bool_scope
-mflip is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.mflip
-Declared in
-library mathcomp.experimental_reals.distr, line 332, characters 11-16
-dflip :
-forall {R : realType}, R -&gt; distr R Datatypes_bool__canonical__choice_Choice
-
-dflip is not universe polymorphic
-Arguments dflip {R} xt%_ring_scope
-dflip is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dflip
-Declared in
-library mathcomp.experimental_reals.distr, line 341, characters 11-16
-mlet :
-forall {R : realType} {T U : choiceType},
-(T -&gt; {distr U / R}) -&gt; {distr T / R} -&gt; U -&gt; R
-
-mlet is not universe polymorphic
-Arguments mlet {R T U} f%_function_scope mu y
-mlet is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.mlet
-Declared in
-library mathcomp.experimental_reals.distr, line 359, characters 11-15
-dlet :
-forall {R : realType} {T U : choiceType},
-(T -&gt; {distr U / R}) -&gt; {distr T / R} -&gt; distr R U
-
-dlet is not universe polymorphic
-Arguments dlet {R T U} f%_function_scope mu
-dlet is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dlet
-Declared in
-library mathcomp.experimental_reals.distr, line 374, characters 11-15
-dlift :
-forall {R : realType} {A : choiceType},
-(A -&gt; {distr A / R}) -&gt; {distr A / R} -&gt; distr R A
-
-dlift is not universe polymorphic
-Arguments dlift {R A} f%_function_scope d
-dlift is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dlift
-Declared in
-library mathcomp.experimental_reals.distr, line 382, characters 11-16
-diter :
-forall {R : realType} {A : choiceType},
-nat -&gt; (A -&gt; {distr A / R}) -&gt; A -&gt; {distr A / R}
-
-diter is not universe polymorphic
-Arguments diter {R A} n%_nat_scope f%_function_scope a
-diter is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.diter
-Declared in
-library mathcomp.experimental_reals.distr, line 385, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L545" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T:241" class="id"><span name="T:241" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L545" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="f:242" class="id"><span name="f:242" class="id anchor tooltip">f<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L545" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:18204" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:18207" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:18210" class="id"> </span><span id="ref:18211" class="id link"><a href="mathcomp.experimental_reals.distr.html#distr">distr</a></span><span class="id"> </span><span id="ref:18217" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:241">T</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:18222" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:241">T</a></span><span id="ref:18223" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:18226" class="id"> </span><span id="ref:18227" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.R">R</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">fun</span><span class="id"> </span><span id="x:243" class="id"><span name="x:243" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L546" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:18243" class="id link"><a href="mathcomp.reals.constructive_ereal.html#fine">fine</a></span>&nbsp;(<span id="ref:18249" class="id link"><a href="mathcomp.experimental_reals.realseq.html#nlim">nlim</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:244" class="id"><span name="n:244" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L546" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:18264" class="id link"><a href="mathcomp.experimental_reals.distr.html#f:242">f</a></span><span class="id"> </span><span id="ref:18266" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:244">n</a></span><span class="id"> </span><span id="ref:18268" class="id link"><a href="mathcomp.experimental_reals.distr.html#x:243">x</a></span>)).<br>
 <br>
@@ -1012,15 +939,22 @@ library mathcomp.experimental_reals.distr, line 385, characters 11-16
 <span class="id">by</span><span class="id"> apply/</span><span id="ref:19426" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Theory.ler_sum">ler_sum</a></span><span class="id">=&gt;</span><span class="id"> j</span><span class="id"> _;</span><span class="id"> rewrite</span><span class="id"> /F;</span><span class="id"> case/</span><span id="ref:19458" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#boolP">boolP</a></span><span class="id">:</span><span class="id"> </span><span id="ref:19465" class="id link"><a href="mathcomp.classical.boolp.html#cd531d9d29c2247dfa84f185bc7200e2">`[&lt;</a></span><span id="ref:19468" class="id"> </span>_<span id="ref:19470" class="id link"><a href="mathcomp.classical.boolp.html#cd531d9d29c2247dfa84f185bc7200e2"> &gt;]</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim" class="id"><span name="dlim" class="id anchor tooltip">dlim<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mlim :
-forall {R : realType} [T : choiceType], (nat -&gt; {distr T / R}) -&gt; T -&gt; R
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim" class="id"><span name="dlim" class="id anchor tooltip">dlim<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dunit : forall {R : realType} [T : choiceType], T -&gt; distr R T
 
-mlim is not universe polymorphic
-Arguments mlim {R} [T] f%_function_scope _
-mlim is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.mlim
+dunit is not universe polymorphic
+Arguments dunit {R} [T] x
+dunit is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dunit
 Declared in
-library mathcomp.experimental_reals.distr, line 545, characters 11-15
+library mathcomp.experimental_reals.distr, line 310, characters 11-16
+duni : forall {R : realType} [T : choiceType], seq T -&gt; distr R T
+
+duni is not universe polymorphic
+Arguments duni {R} [T] s%_seq_scope
+duni is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.duni
+Declared in
+library mathcomp.experimental_reals.distr, line 311, characters 11-15
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L575" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T:266" class="id"><span name="T:266" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L575" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="f:267" class="id"><span name="f:267" class="id anchor tooltip">f<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L575" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:19504" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:19507" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:19510" class="id"> </span><span id="ref:19511" class="id link"><a href="mathcomp.experimental_reals.distr.html#distr">distr</a></span><span class="id"> </span><span id="ref:19517" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:266">T</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:19525" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssreflect_rw.html#locked">locked</a></span>&nbsp;(<span id="ref:19533" class="id link"><a href="mathcomp.experimental_reals.distr.html#mkdistr">mkdistr</a></span>&nbsp;(<span id="ref:19542" class="id link"><a href="mathcomp.experimental_reals.distr.html#isd_mlim">isd_mlim</a></span><span class="id"> </span><span id="ref:19551" class="id link"><a href="mathcomp.experimental_reals.distr.html#f:267">f</a></span>)).<br>
 <br>
@@ -1063,15 +997,23 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> apply/</span>(<span id="ref:20358" class="id link"><a href="mathcomp.experimental_reals.realseq.html#eq_from_nlim">eq_from_nlim</a></span>&nbsp;(<span class="id">K</span><span class="id"> :=</span><span class="id"> K</span>))<span class="id">;</span><span class="id"> move=&gt;</span><span class="id"> n</span><span class="id"> /eq_fg</span><span class="id"> /</span>(_<span class="id"> x</span>).<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim_bump" class="id"><span name="dlim_bump" class="id anchor tooltip">dlim_bump<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlim :
-forall {R : realType} [T : choiceType], (nat -&gt; {distr T / R}) -&gt; distr R T
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim_bump" class="id"><span name="dlim_bump" class="id anchor tooltip">dlim_bump<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mflip : forall {R : realType}, R -&gt; bool -&gt; R
 
-dlim is not universe polymorphic
-Arguments dlim {R} [T] f%_function_scope
-dlim is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dlim
+mflip is not universe polymorphic
+Arguments mflip {R} xt%_ring_scope b%_bool_scope
+mflip is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.mflip
 Declared in
-library mathcomp.experimental_reals.distr, line 575, characters 11-15
+library mathcomp.experimental_reals.distr, line 332, characters 11-16
+dflip :
+forall {R : realType}, R -&gt; distr R Datatypes_bool__canonical__choice_Choice
+
+dflip is not universe polymorphic
+Arguments dflip {R} xt%_ring_scope
+dflip is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dflip
+Declared in
+library mathcomp.experimental_reals.distr, line 341, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L607" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="mu:286" class="id"><span name="mu:286" class="id anchor tooltip">mu<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L607" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20439" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:20442" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:20445" class="id"> </span><span id="ref:20446" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span><span id="ref:20452" class="id"> </span><span id="ref:20453" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.DLimTheory.T">T</a></span><span id="ref:20454" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:20456" class="id"> </span><span id="ref:20457" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.R">R</a></span><span id="ref:20458" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span>)<span class="id"> :</span><br>
 &nbsp;&nbsp;<span id="ref:20465" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlim">dlim</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:287" class="id"><span name="n:287" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L608" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:20480" class="id link"><a href="mathcomp.experimental_reals.distr.html#mu:286">mu</a></span><span class="id"> </span><span id="ref:20483" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:287">n</a></span>.<span id="ref:20485" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.ssrnat.html#bda89d73ec4a8f23ae92b565ffb5aaa6">+1</a></span>)<span id="ref:20488" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#44b19bd81f7a1388073ea8a65e6fa993"> =1</a></span><span id="ref:20491" class="id"> </span><span id="ref:20492" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlim">dlim</a></span><span class="id"> </span><span id="ref:20497" class="id link"><a href="mathcomp.experimental_reals.distr.html#mu:286">mu</a></span>.<br>
 <details>
@@ -1079,16 +1021,16 @@ library mathcomp.experimental_reals.distr, line 575, characters 11-15
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> move=&gt;</span><span class="id"> x;</span><span class="id"> rewrite</span><span class="id"> !</span><span id="ref:20530" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlimE">dlimE</a></span><span class="id"> -[in</span><span class="id"> </span><span id="ref:20541" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssrmatching.ssrmatching.html#SsrMatchingSyntax.RHS">RHS</a></span><span class="id">]</span><span id="ref:20545" class="id link"><a href="mathcomp.experimental_reals.realseq.html#nlim_bump">nlim_bump</a></span>. Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim_lift" class="id"><span name="dlim_lift" class="id anchor tooltip">dlim_lift<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlim_bump :
-forall {R : realType} [T : choiceType] (mu0 : nat -&gt; {distr T / R}),
-\dlim_(n) mu0 n.+1 =1 \dlim_(n) mu0 n
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dlim_lift" class="id"><span name="dlim_lift" class="id anchor tooltip">dlim_lift<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mlet :
+forall {R : realType} {T U : choiceType},
+(T -&gt; {distr U / R}) -&gt; {distr T / R} -&gt; U -&gt; R
 
-dlim_bump is not universe polymorphic
-Arguments dlim_bump {R} [T] mu%_function_scope x
-dlim_bump is opaque
-Expands to: Constant mathcomp.experimental_reals.distr.dlim_bump
+mlet is not universe polymorphic
+Arguments mlet {R T U} f%_function_scope mu y
+mlet is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.mlet
 Declared in
-library mathcomp.experimental_reals.distr, line 607, characters 11-20
+library mathcomp.experimental_reals.distr, line 359, characters 11-15
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L611" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="mu:288" class="id"><span name="mu:288" class="id anchor tooltip">mu<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L611" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20589" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:20592" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:20595" class="id"> </span><span id="ref:20596" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span><span id="ref:20602" class="id"> </span><span id="ref:20603" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.DLimTheory.T">T</a></span><span id="ref:20604" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:20606" class="id"> </span><span id="ref:20607" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.R">R</a></span><span id="ref:20608" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span>)<span class="id"> </span><span id="p:289" class="id"><span name="p:289" class="id anchor tooltip">p<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L611" target="_blank">Source code</a></span></span></span><span class="id"> :</span><br>
 &nbsp;&nbsp;<span id="ref:20617" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlim">dlim</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:290" class="id"><span name="n:290" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L612" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:20632" class="id link"><a href="mathcomp.experimental_reals.distr.html#mu:288">mu</a></span>&nbsp;(<span id="ref:20636" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:290">n</a></span><span id="ref:20637" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.ssrnat.html#0dacc1786c5ba797d47dd85006231633"> +</a></span><span id="ref:20639" class="id"> </span><span id="ref:20640" class="id link"><a href="mathcomp.experimental_reals.distr.html#p:289">p</a></span>)<span class="id">%N</span>)<span id="ref:20645" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#44b19bd81f7a1388073ea8a65e6fa993"> =1</a></span><span id="ref:20648" class="id"> </span><span id="ref:20649" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlim">dlim</a></span><span class="id"> </span><span id="ref:20654" class="id link"><a href="mathcomp.experimental_reals.distr.html#mu:288">mu</a></span>.<br>
 <details>
@@ -1096,27 +1038,29 @@ library mathcomp.experimental_reals.distr, line 607, characters 11-20
 <div class="proofscript">
 <span class="id"> by</span><span class="id"> move=&gt;</span><span class="id"> x;</span><span class="id"> rewrite</span><span class="id"> !</span><span id="ref:20687" class="id link"><a href="mathcomp.experimental_reals.distr.html#dlimE">dlimE</a></span>&nbsp;(<span id="ref:20694" class="id link"><a href="mathcomp.experimental_reals.realseq.html#nlim_lift">nlim_lift</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:293" class="id"><span id="n:291" class="id"><span id="n:292" class="id"><span name="n:293" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L613" target="_blank">Source code</a></span></span></span></span></span><span class="id"> =&gt;</span>&nbsp;(<span class="id">mu</span><span class="id"> </span><span id="ref:20718" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:293">n</a></span>)<span class="id"> x</span>)). Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dcvg" class="id"><span name="dcvg" class="id anchor tooltip">dcvg<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlim_lift :
-forall {R : realType} [T : choiceType] (mu0 : nat -&gt; {distr T / R}) (p : nat),
-\dlim_(n) mu0 (n + p) =1 \dlim_(n) mu0 n
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dcvg" class="id"><span name="dcvg" class="id anchor tooltip">dcvg<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlet :
+forall {R : realType} {T U : choiceType},
+(T -&gt; {distr U / R}) -&gt; {distr T / R} -&gt; distr R U
 
-dlim_lift is not universe polymorphic
-Arguments dlim_lift {R} [T] mu%_function_scope p%_nat_scope x
-dlim_lift is opaque
-Expands to: Constant mathcomp.experimental_reals.distr.dlim_lift
+dlet is not universe polymorphic
+Arguments dlet {R T U} f%_function_scope mu
+dlet is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dlet
 Declared in
-library mathcomp.experimental_reals.distr, line 611, characters 11-20
+library mathcomp.experimental_reals.distr, line 374, characters 11-15
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L615" target="_blank">Source code</a></span></span></span><span class="id"> {</span><span id="T:294" class="id"><span name="T:294" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L615" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20753" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span><span class="id">}</span>&nbsp;(<span id="f:295" class="id"><span name="f:295" class="id anchor tooltip">f<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L615" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20770" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:20773" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:20776" class="id"> </span><span id="ref:20777" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span><span id="ref:20783" class="id"> </span><span id="ref:20784" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:294">T</a></span><span id="ref:20785" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:20787" class="id"> </span><span id="ref:20788" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.R">R</a></span><span id="ref:20789" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">forall</span><span class="id"> </span><span id="x:296" class="id"><span name="x:296" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L616" target="_blank">Source code</a></span></span></span><span class="id">,</span><span class="id"> </span><span id="ref:20807" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#a883bdd010993579f99d60b3775bcf54">exists</a></span><span id="ref:20813" class="id"> </span><span id="l:297" class="id"><span name="l:297" class="id anchor tooltip">l<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L616" target="_blank">Source code</a></span></span></span><span id="ref:20815" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#a883bdd010993579f99d60b3775bcf54">,</a></span><span id="ref:20816" class="id"> </span><span id="ref:20817" class="id link"><a href="mathcomp.experimental_reals.realseq.html#ncvg">ncvg</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:298" class="id"><span name="n:298" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L616" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:20832" class="id link"><a href="mathcomp.experimental_reals.distr.html#f:295">f</a></span><span class="id"> </span><span id="ref:20834" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:298">n</a></span><span class="id"> </span><span id="ref:20836" class="id link"><a href="mathcomp.experimental_reals.distr.html#x:296">x</a></span>)<span class="id"> </span><span id="ref:20839" class="id link"><a href="mathcomp.experimental_reals.distr.html#l:297">l</a></span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ducvg" class="id"><span name="ducvg" class="id anchor tooltip">ducvg<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dcvg : forall {R : realType} {T : choiceType}, (nat -&gt; {distr T / R}) -&gt; Prop
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ducvg" class="id"><span name="ducvg" class="id anchor tooltip">ducvg<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlift :
+forall {R : realType} {A : choiceType},
+(A -&gt; {distr A / R}) -&gt; {distr A / R} -&gt; distr R A
 
-dcvg is not universe polymorphic
-Arguments dcvg {R T} f%_function_scope
-dcvg is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dcvg
+dlift is not universe polymorphic
+Arguments dlift {R A} f%_function_scope d
+dlift is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dlift
 Declared in
-library mathcomp.experimental_reals.distr, line 615, characters 11-15
+library mathcomp.experimental_reals.distr, line 382, characters 11-16
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L618" target="_blank">Source code</a></span></span></span><span class="id"> {</span><span id="T:299" class="id"><span name="T:299" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L618" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20865" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span><span class="id">}</span>&nbsp;(<span id="f:300" class="id"><span name="f:300" class="id anchor tooltip">f<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L618" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:20882" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span><span id="ref:20885" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:20888" class="id"> </span><span id="ref:20889" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span><span id="ref:20895" class="id"> </span><span id="ref:20896" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:299">T</a></span><span id="ref:20897" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:20899" class="id"> </span><span id="ref:20900" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.R">R</a></span><span id="ref:20901" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:20909" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#a883bdd010993579f99d60b3775bcf54">exists</a></span><span id="ref:20915" class="id"> </span><span id="l:301" class="id"><span name="l:301" class="id anchor tooltip">l<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L619" target="_blank">Source code</a></span></span></span><span id="ref:20917" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#a883bdd010993579f99d60b3775bcf54">,</a></span><span id="ref:20918" class="gallina-kwd"> </span><span class="gallina-kwd">forall</span><span class="id"> </span><span id="x:302" class="id"><span name="x:302" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L619" target="_blank">Source code</a></span></span></span><span class="id">,</span><span class="id"> </span><span id="ref:20929" class="id link"><a href="mathcomp.experimental_reals.realseq.html#ncvg">ncvg</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="n:303" class="id"><span name="n:303" class="id anchor tooltip">n<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L619" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:20944" class="id link"><a href="mathcomp.experimental_reals.distr.html#f:300">f</a></span><span class="id"> </span><span id="ref:20946" class="id link"><a href="mathcomp.experimental_reals.distr.html#n:303">n</a></span><span class="id"> </span><span id="ref:20948" class="id link"><a href="mathcomp.experimental_reals.distr.html#x:302">x</a></span>)<span class="id"> </span><span id="ref:20951" class="id link"><a href="mathcomp.experimental_reals.distr.html#l:301">l</a></span>.<br>
 <br>
@@ -1225,15 +1169,34 @@ Qed.</div></details>
 <span class="vernacular">Section Marginals.</span><br>
 <span class="vernacular">Variable</span>&nbsp;(<span id="Std.Marginals.T" class="id"><span name="Std.Marginals.T" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L705" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="Std.Marginals.U" class="id"><span name="Std.Marginals.U" class="id anchor tooltip">U<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L705" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:23914" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span>)&nbsp;(<span id="Std.Marginals.h" class="id"><span name="Std.Marginals.h" class="id anchor tooltip">h<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L705" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:23931" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:358">T</a></span><span id="ref:23932" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:23935" class="id"> </span><span id="ref:23936" class="id link"><a href="mathcomp.experimental_reals.distr.html#U:359">U</a></span>)&nbsp;(<span id="Std.Marginals.mu" class="id"><span name="Std.Marginals.mu" class="id anchor tooltip">mu<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L705" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:23945" class="id link"><a href="mathcomp.experimental_reals.distr.html#distr">distr</a></span><span class="id"> </span><span id="ref:23951" class="id link"><a href="mathcomp.experimental_reals.distr.html#T:358">T</a></span>).<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dmargin" class="id"><span name="dmargin" class="id anchor tooltip">dmargin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ducvg :
-forall {R : realType} {T : choiceType}, (nat -&gt; {distr T / R}) -&gt; Prop
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dmargin" class="id"><span name="dmargin" class="id anchor tooltip">dmargin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>diter :
+forall {R : realType} {A : choiceType},
+nat -&gt; (A -&gt; {distr A / R}) -&gt; A -&gt; {distr A / R}
 
-ducvg is not universe polymorphic
-Arguments ducvg {R T} f%_function_scope
-ducvg is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.ducvg
+diter is not universe polymorphic
+Arguments diter {R A} n%_nat_scope f%_function_scope a
+diter is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.diter
 Declared in
-library mathcomp.experimental_reals.distr, line 618, characters 11-16
+library mathcomp.experimental_reals.distr, line 385, characters 11-16
+mlim :
+forall {R : realType} [T : choiceType], (nat -&gt; {distr T / R}) -&gt; T -&gt; R
+
+mlim is not universe polymorphic
+Arguments mlim {R} [T] f%_function_scope _
+mlim is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.mlim
+Declared in
+library mathcomp.experimental_reals.distr, line 545, characters 11-15
+dlim :
+forall {R : realType} [T : choiceType], (nat -&gt; {distr T / R}) -&gt; distr R T
+
+dlim is not universe polymorphic
+Arguments dlim {R} [T] f%_function_scope
+dlim is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dlim
+Declared in
+library mathcomp.experimental_reals.distr, line 575, characters 11-15
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L707" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:23978" class="id link"><a href="mathcomp.experimental_reals.distr.html#f5f8664a628c17b1ce9ad892e99eadd3">\dlet_</a></span>(<span id="x:364" class="id"><span name="x:364" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L707" target="_blank">Source code</a></span></span></span><span id="ref:23986" class="id link"><a href="mathcomp.experimental_reals.distr.html#f5f8664a628c17b1ce9ad892e99eadd3"> &lt;-</a></span><span id="ref:23989" class="id"> </span><span id="ref:23990" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.Marginals.mu">mu</a></span>)&nbsp;(<span id="ref:23995" class="id link"><a href="mathcomp.experimental_reals.distr.html#dunit">dunit</a></span>&nbsp;(<span id="ref:24002" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.Marginals.h">h</a></span><span class="id"> </span><span id="ref:24004" class="id link"><a href="mathcomp.experimental_reals.distr.html#x:364">x</a></span>)).<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="dmarginE" class="id"><span name="dmarginE" class="id anchor tooltip">dmarginE<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L709" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:24027" class="id link"><a href="mathcomp.experimental_reals.distr.html#dmargin">dmargin</a></span><span id="ref:24034" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span><span id="ref:24036" class="id"> </span><span id="ref:24037" class="id link"><a href="mathcomp.experimental_reals.distr.html#f5f8664a628c17b1ce9ad892e99eadd3">\dlet_</a></span>(<span id="y:365" class="id"><span name="y:365" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L709" target="_blank">Source code</a></span></span></span><span id="ref:24045" class="id link"><a href="mathcomp.experimental_reals.distr.html#f5f8664a628c17b1ce9ad892e99eadd3"> &lt;-</a></span><span id="ref:24048" class="id"> </span><span id="ref:24049" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.Marginals.mu">mu</a></span>)&nbsp;(<span id="ref:24054" class="id link"><a href="mathcomp.experimental_reals.distr.html#dunit">dunit</a></span>&nbsp;(<span id="ref:24061" class="id link"><a href="mathcomp.experimental_reals.distr.html#Std.Marginals.h">h</a></span><span class="id"> </span><span id="ref:24063" class="id link"><a href="mathcomp.experimental_reals.distr.html#y:365">y</a></span>)).<br>
@@ -1295,16 +1258,16 @@ Qed.</div></details>
 <span class="vernacular">Section DSwap.</span><br>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="DSwap.R" class="id"><span name="DSwap.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L757" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:25779" class="id link"><a href="mathcomp.reals.reals.html#Real.Exports.realType">realType</a></span><span class="id">}</span><span class="id"> {</span><span id="DSwap.A" class="id"><span name="DSwap.A" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L757" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="DSwap.B" class="id"><span name="DSwap.B" class="id anchor tooltip">B<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L757" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:25796" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span><span class="id">}</span>&nbsp;(<span id="DSwap.mu" class="id"><span name="DSwap.mu" class="id anchor tooltip">mu<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L757" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:25814" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span>&nbsp;(<span id="ref:25822" class="id link"><a href="mathcomp.experimental_reals.distr.html#A:391">A</a></span><span id="ref:25823" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#11c698c8685bb8ab1cf725545c085ac4"> *</a></span><span id="ref:25825" class="id"> </span><span id="ref:25826" class="id link"><a href="mathcomp.experimental_reals.distr.html#B:392">B</a></span>)<span id="ref:25828" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:25830" class="id"> </span><span id="ref:25831" class="id link"><a href="mathcomp.experimental_reals.distr.html#R:390">R</a></span><span id="ref:25832" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span>).<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="dswap" class="id"><span name="dswap" class="id anchor tooltip">dswap<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dmargin :
-forall {R : realType} [T U : choiceType],
-(T -&gt; U) -&gt; {distr T / R} -&gt; distr R U
+<span class="vernacular">Definition</span><span class="id"> </span><span id="dswap" class="id"><span name="dswap" class="id anchor tooltip">dswap<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlim_bump :
+forall {R : realType} [T : choiceType] (mu0 : nat -&gt; {distr T / R}),
+\dlim_(n) mu0 n.+1 =1 \dlim_(n) mu0 n
 
-dmargin is not universe polymorphic
-Arguments dmargin {R} [T U] h%_function_scope mu
-dmargin is transparent
-Expands to: Constant mathcomp.experimental_reals.distr.dmargin
+dlim_bump is not universe polymorphic
+Arguments dlim_bump {R} [T] mu%_function_scope x
+dlim_bump is opaque
+Expands to: Constant mathcomp.experimental_reals.distr.dlim_bump
 Declared in
-library mathcomp.experimental_reals.distr, line 707, characters 11-18
+library mathcomp.experimental_reals.distr, line 607, characters 11-20
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L759" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:25856" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">{distr</a></span>&nbsp;(<span id="ref:25864" class="id link"><a href="mathcomp.experimental_reals.distr.html#DSwap.B">B</a></span><span id="ref:25865" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#11c698c8685bb8ab1cf725545c085ac4"> *</a></span><span id="ref:25867" class="id"> </span><span id="ref:25868" class="id link"><a href="mathcomp.experimental_reals.distr.html#DSwap.A">A</a></span>)<span id="ref:25870" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277"> /</a></span><span id="ref:25872" class="id"> </span><span id="ref:25873" class="id link"><a href="mathcomp.experimental_reals.distr.html#DSwap.R">R</a></span><span id="ref:25874" class="id link"><a href="mathcomp.experimental_reals.distr.html#32b977dfdad0dd6a09acba6cc5915277">}</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:25881" class="id link"><a href="mathcomp.experimental_reals.distr.html#dmargin">dmargin</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="xy:394" class="id"><span name="xy:394" class="id anchor tooltip">xy<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L760" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span>&nbsp;(<span id="ref:25901" class="id link"><a href="mathcomp.experimental_reals.distr.html#xy:394">xy</a></span>.<span id="ref:25904" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#::pair_scope:x_'.2'">2</a></span><span id="ref:25905" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:25906" class="id"> </span><span id="ref:25907" class="id link"><a href="mathcomp.experimental_reals.distr.html#xy:394">xy</a></span>.<span id="ref:25910" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#::pair_scope:x_'.1'">1</a></span>))<span class="id"> </span><span id="ref:25914" class="id link"><a href="mathcomp.experimental_reals.distr.html#DSwap.mu">mu</a></span>.<br>
 <span class="vernacular">End DSwap.</span></div><br>
@@ -1888,7 +1851,44 @@ Qed.</div></details>
 <span class="vernacular">Section Jensen.</span><br>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="Jensen.R" class="id"><span name="Jensen.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L1219" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:41709" class="id link"><a href="mathcomp.reals.reals.html#Real.Exports.realType">realType</a></span><span class="id">}</span><span class="id"> {</span><span id="Jensen.I" class="id"><span name="Jensen.I" class="id anchor tooltip">I<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/experimental_reals/distr.v#L1219" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:41724" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.fintype.html#Finite.Exports.finType">finType</a></span><span class="id">}</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convexon" class="id"><span name="convexon" class="id anchor tooltip">convexon<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dswap :
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convexon" class="id"><span name="convexon" class="id anchor tooltip">convexon<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>dlim_lift :
+forall {R : realType} [T : choiceType] (mu0 : nat -&gt; {distr T / R}) (p : nat),
+\dlim_(n) mu0 (n + p) =1 \dlim_(n) mu0 n
+
+dlim_lift is not universe polymorphic
+Arguments dlim_lift {R} [T] mu%_function_scope p%_nat_scope x
+dlim_lift is opaque
+Expands to: Constant mathcomp.experimental_reals.distr.dlim_lift
+Declared in
+library mathcomp.experimental_reals.distr, line 611, characters 11-20
+dcvg : forall {R : realType} {T : choiceType}, (nat -&gt; {distr T / R}) -&gt; Prop
+
+dcvg is not universe polymorphic
+Arguments dcvg {R T} f%_function_scope
+dcvg is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dcvg
+Declared in
+library mathcomp.experimental_reals.distr, line 615, characters 11-15
+ducvg :
+forall {R : realType} {T : choiceType}, (nat -&gt; {distr T / R}) -&gt; Prop
+
+ducvg is not universe polymorphic
+Arguments ducvg {R T} f%_function_scope
+ducvg is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.ducvg
+Declared in
+library mathcomp.experimental_reals.distr, line 618, characters 11-16
+dmargin :
+forall {R : realType} [T U : choiceType],
+(T -&gt; U) -&gt; {distr T / R} -&gt; distr R U
+
+dmargin is not universe polymorphic
+Arguments dmargin {R} [T U] h%_function_scope mu
+dmargin is transparent
+Expands to: Constant mathcomp.experimental_reals.distr.dmargin
+Declared in
+library mathcomp.experimental_reals.distr, line 707, characters 11-18
+dswap :
 forall {R : realType} {A B : choiceType},
 {distr (A * B) / R} -&gt; {distr (B * A) / R}
 
