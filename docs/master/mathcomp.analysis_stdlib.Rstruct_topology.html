@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.analysis_stdlib.Rstruct_topology</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.01-00:01">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.02-00:07">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -250,7 +250,9 @@ Qed.</div></details>
 <span class="id"> by</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:6527" class="id link"><a href="https://rocq-prover.org/doc/V9.1.0/stdlib/Stdlib.Reals.Rtrigo1.html#sin_cos">sin_cos</a></span><span class="id"> </span><span id="ref:6535" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RtrigoE.RcosE">RcosE</a></span><span class="id"> </span><span id="ref:6541" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RtrigoE.PIE">PIE</a></span><span class="id"> !</span><span id="ref:6546" class="id link"><a href="mathcomp.reals_stdlib.Rstruct.html#RealsE">RealsE</a></span><span class="id">/=</span><span class="id"> </span><span id="ref:6555" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.addrC">addrC</a></span><span class="id"> </span><span id="ref:6561" class="id link"><a href="mathcomp.analysis.elementary_functions.trigonometry_functions.html#cosDpihalf">cosDpihalf</a></span><span class="id"> </span><span id="ref:6572" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.opprK">opprK</a></span>. Qed.</div></details>
 <br>
 <span class="vernacular">End </span><span id="ref:6589" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RtrigoE">RtrigoE</a></span><span class="id">.</span></div><br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="RcosE" class="id"><span name="RcosE" class="id anchor tooltip">RcosE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>balanced_set : forall {K : numDomainType} {V : lmodType K}, set V -&gt; Prop
+<span class="vernacular">Definition</span><span class="id"> </span><span id="RcosE" class="id"><span name="RcosE" class="id anchor tooltip">RcosE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L187" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6619" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RcosE">RtrigoE</a></span>.<span id="ref:6627" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RcosE">RcosE</a></span>.<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="Rtrigo_PIE" class="id"><span name="Rtrigo_PIE" class="id anchor tooltip">Rtrigo_PIE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L188" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6659" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#PIE">RtrigoE</a></span>.<span id="ref:6667" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#PIE">PIE</a></span>.<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="RsinE" class="id"><span name="RsinE" class="id anchor tooltip">RsinE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>balanced_set : forall {K : numDomainType} {V : lmodType K}, set V -&gt; Prop
 
 balanced_set is not universe polymorphic
 Arguments balanced_set {K V} A%_classical_set_scope
@@ -258,8 +260,9 @@ balanced_set is transparent
 Expands to: Constant mathcomp.analysis.normedtype_theory.tvs.balanced_set
 Declared in
 library mathcomp.analysis.normedtype_theory.tvs, line 132, characters 11-23
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L187" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6619" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RcosE">RtrigoE</a></span>.<span id="ref:6627" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RcosE">RcosE</a></span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="Rtrigo_PIE" class="id"><span name="Rtrigo_PIE" class="id anchor tooltip">Rtrigo_PIE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>absolutely_convex_set :
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L189" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6692" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RsinE">RtrigoE</a></span>.<span id="ref:6700" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RsinE">RsinE</a></span>.<br>
+<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="RealsE" class="id"><span name="RealsE" class="id anchor tooltip">RealsE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>absolutely_convex_set :
 forall {K : numDomainType} {V : lmodType K}, set V -&gt; Prop
 
 absolutely_convex_set is not universe polymorphic
@@ -269,50 +272,6 @@ Expands to: Constant
             mathcomp.analysis.normedtype_theory.tvs.absolutely_convex_set
 Declared in
 library mathcomp.analysis.normedtype_theory.tvs, line 134, characters 11-32
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L188" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6659" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#PIE">RtrigoE</a></span>.<span id="ref:6667" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#PIE">PIE</a></span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="RsinE" class="id"><span name="RsinE" class="id anchor tooltip">RsinE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>absorbing_set : forall {K : numDomainType} {V : lmodType K}, set V -&gt; Prop
-
-absorbing_set is not universe polymorphic
-Arguments absorbing_set {K V} A%_classical_set_scope
-absorbing_set is transparent
-Expands to: Constant mathcomp.analysis.normedtype_theory.tvs.absorbing_set
-Declared in
-library mathcomp.analysis.normedtype_theory.tvs, line 142, characters 11-24
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L189" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:6692" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RsinE">RtrigoE</a></span>.<span id="ref:6700" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RsinE">RsinE</a></span>.<br>
-<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="RealsE" class="id"><span name="RealsE" class="id anchor tooltip">RealsE<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>ConvexTvs.pack_ :
-forall [d : filter_display] [R : numDomainType] [E : Type]
-  [m : selfFiltered.axioms_ E] [m0 : isFiltered.axioms_ d E E]
-  [m1 : Algebra.hasOpp.axioms_ E] [m2 : Algebra.hasZero.axioms_ E]
-  [m3 : Algebra.hasAdd.axioms_ E]
-  [m4 : Algebra.BaseZmoduleNmodule_isZmodule.axioms_ E m1 m2 m3]
-  [m5 : Algebra.BaseAddUMagma_isAddUMagma.axioms_ E m2 m3]
-  [m6 : Algebra.BaseAddMagma_isAddMagma.axioms_ E m3]
-  [m7 : hasChoice.axioms_ E] [m8 : Equality.mixin_of E]
-  [m9 : Nbhs_isUniform_mixin.axioms_ d E m7 m8 m m0]
-  [m10 : Nbhs_isTopological.axioms_ d E m7 m8 m m0]
-  [m11 : Algebra.AddMagma_isAddSemigroup.axioms_ E m7 m8 m3 m6],
-UniformNmodule_isUniformZmodule.axioms_ d E m m0 m7 m8 m9 m10 m1 m2 m3 m4 m5
-  m6 m11 -&gt;
-TopologicalNmodule_isTopologicalZmodule.axioms_ d E m m0 m7 m8 m10 m1 m2 m3
-  m4 m5 m6 m11 -&gt;
-PreUniformNmodule_isUniformNmodule.axioms_ d E m m0 m2 m3 m5 m6 m7 m8 m9 m10
-  m11 -&gt;
-PreTopologicalNmodule_isTopologicalNmodule.axioms_ d E m m0 m2 m3 m5 m6 m7 m8
-  m10 m11 -&gt;
-forall [m12 : GRing.Nmodule_isLSemiModule.axioms_ R E m2 m3 m5 m6 m7 m8 m11],
-Uniform_isConvexTvs.axioms_ d R E m m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 m12 -&gt;
-TopologicalZmodule_isTopologicalLmodule.axioms_ d R E m m0 m1 m2 m3 m4 m5 m6
-  m7 m8 m10 m11 m12 -&gt;
-convexTvsType d R
-
-ConvexTvs.pack_ is not universe polymorphic
-Arguments ConvexTvs.pack_ [d]%_fdisp_scope [R] [E]%_type_scope
-  [m m m m m m m m m m m m m] m m m m [m] m m
-ConvexTvs.pack_ is transparent
-Expands to: Constant mathcomp.analysis.normedtype_theory.tvs.ConvexTvs.pack_
-Declared in
-library mathcomp.analysis.normedtype_theory.tvs, line 378, characters 0-179
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/analysis_stdlib/Rstruct_topology.v#L192" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span id="ref:6765" class="id link"><a href="mathcomp.reals_stdlib.Rstruct.html#RealsE">RealsE</a></span><span id="ref:6771" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:6772" class="id"> </span><span id="ref:6773" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RexpE">RexpE</a></span><span id="ref:6778" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:6779" class="id"> </span><span id="ref:6780" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RlnE">RlnE</a></span><span id="ref:6784" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:6785" class="id"> </span><span id="ref:6786" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RcosE">RcosE</a></span><span id="ref:6791" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:6792" class="id"> </span><span id="ref:6793" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#Rtrigo_PIE">Rtrigo_PIE</a></span><span id="ref:6803" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:6804" class="id"> </span><span id="ref:6805" class="id link"><a href="mathcomp.analysis_stdlib.Rstruct_topology.html#RsinE">RsinE</a></span>).<br>
 
       <div class="footer"><hr>Generated by <a href="https://github.com/affeldt-aist/rocqnavi/">rocqnavi</a></div>

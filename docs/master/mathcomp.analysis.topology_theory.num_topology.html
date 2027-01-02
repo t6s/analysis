@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.analysis.topology_theory.num_topology</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.01-00:01">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.02-00:07">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -299,17 +299,15 @@ Qed.</div></details>
 <span class="vernacular">Section at_left_right.</span><br>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="at_left_right.R" class="id"><span name="at_left_right.R" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/topology_theory/num_topology.v#L226" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:8577" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numfield.html#Num.NumField.Exports.numFieldType">numFieldType</a></span><span class="id">}</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="at_left" class="id"><span name="at_left" class="id anchor tooltip">at_left<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>SemiRingOfSets.phant_on_ :
-forall [d : measure_display] [T : semiRingOfSetsType d],
-phant T -&gt; SemiRingOfSets.axioms_ d T
+<span class="vernacular">Definition</span><span class="id"> </span><span id="at_left" class="id"><span name="at_left" class="id anchor tooltip">at_left<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>strace : forall [T : Type], set_system T -&gt; set T -&gt; set (set T)
 
-SemiRingOfSets.phant_on_ is not universe polymorphic
-Arguments SemiRingOfSets.phant_on_ [d]%_measure_display_scope [T] Tph
-SemiRingOfSets.phant_on_ is transparent
+strace is not universe polymorphic
+Arguments strace [T]%_type_scope G D%_classical_set_scope _
+strace is transparent
 Expands to: Constant
-            mathcomp.analysis.measure_theory.measurable_structure.SemiRingOfSets.phant_on_
+            mathcomp.analysis.measure_theory.measurable_structure.strace
 Declared in
-library mathcomp.analysis.measure_theory.measurable_structure, line 852, characters 0-121
+library mathcomp.analysis.measure_theory.measurable_structure, line 731, characters 11-17
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.normedtype_theory.pseudometric_normed_Zmodule</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.pseudometric_normed_Zmodule.html#ref:47633">at_leftN 47633</a></li></ul></details></li><li><details><summary>mathcomp.analysis.derive.derivative_lemmas</summary><ul><li><a href="mathcomp.analysis.derive.derivative_lemmas.html#ref:19736">cvg_at_leftE 19736</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/topology_theory/num_topology.v#L228" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="x:61" class="id"><span name="x:61" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/topology_theory/num_topology.v#L228" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:8617" class="id link"><a href="mathcomp.analysis.topology_theory.num_topology.html#at_left_right.R">R</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:8623" class="id link"><a href="mathcomp.classical.filter.html#within">within</a></span>&nbsp;(<span class="gallina-kwd">fun</span><span class="id"> </span><span id="u:62" class="id"><span name="u:62" class="id anchor tooltip">u<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/topology_theory/num_topology.v#L228" target="_blank">Source code</a></span></span></span><span class="id"> =&gt;</span><span class="id"> </span><span id="ref:8640" class="id link"><a href="mathcomp.analysis.topology_theory.num_topology.html#u:62">u</a></span><span id="ref:8641" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Syntax.::ring_scope:x_'&lt;'_x"> &lt;</a></span><span id="ref:8643" class="id"> </span><span id="ref:8644" class="id link"><a href="mathcomp.analysis.topology_theory.num_topology.html#x:61">x</a></span>)&nbsp;(<span id="ref:8648" class="id link"><a href="mathcomp.classical.filter.html#nbhs">nbhs</a></span><span class="id"> </span><span id="ref:8653" class="id link"><a href="mathcomp.analysis.topology_theory.num_topology.html#x:61">x</a></span>).<br>
 <span class="vernacular">Definition</span><span class="id"> </span><span id="at_right" class="id"><span name="at_right" class="id anchor tooltip">at_right<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>SemiRingOfSets.phant_on_ :

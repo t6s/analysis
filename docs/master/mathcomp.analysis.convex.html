@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.analysis.convex</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.01-00:01">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.02-00:07">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -130,41 +130,19 @@ Qed.</div></details>
 <br>
 <span class="vernacular">Local</span><span class="vernacular"> Notation</span>&nbsp;<span id="6aaf1cc3006a85ce41b301def407e2f0" class="id"><span name="6aaf1cc3006a85ce41b301def407e2f0" class="quoted id anchor tooltip">&quot;x &lt;| p |&gt; y&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L85" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span id="ref:4356" class="id link"><a href="mathcomp.analysis.convex.html#ConvexQuasiAssoc.def.conv">conv</a></span><span class="id"> p</span><span class="id"> x</span><span class="id"> y</span>).<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="ConvexQuasiAssoc.law" class="id"><span name="ConvexQuasiAssoc.law" class="id anchor tooltip">law<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Kernel_isSubProbability.phant_Build :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType]
-  [k : X -&gt; {measure set Y -&gt; \bar R}%R] [m : isKernel.axioms_ d d' X Y R k]
-  [d0 d'0 : measure_display] [X0 : measurableType d0]
-  [Y0 : measurableType d'0] [R0 : realType]
-  [klocal : X0 -&gt; {measure set Y0 -&gt; \bar R0}%R],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X -&gt; {measure set Y -&gt; \bar R}%R) klocal k nomsg -&gt;
-forall [s : R0.-ker X0 ~&gt; Y0],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R) klocal s
-  (is_not_canonically_a (R0.-ker X0 ~&gt; Y0)) -&gt;
-forall [c : Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal],
-structures.unify (R0.-ker X0 ~&gt; Y0) (R0.-ker X0 ~&gt; Y0) s
-  {| Kernel.sort := klocal; Kernel.class := c |} nomsg -&gt;
-forall [m0 : isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal],
-structures.unify (isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal)
-  (isKernel.axioms_ d d' X Y R k) m0 m nomsg -&gt;
-structures.unify (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  {| Kernel.kernel_isKernel_mixin := m0 |} c nomsg -&gt;
-(ereal_sup (R:=R) [set k x [set: Y]%classic | x in [set: X]] &lt;= 1)%E -&gt;
-Kernel_isSubProbability.axioms_ d d' X Y R k m
+<span class="vernacular">Definition</span><span class="id"> </span><span id="ConvexQuasiAssoc.law" class="id"><span name="ConvexQuasiAssoc.law" class="id anchor tooltip">law<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kproduct_snd :
+forall [d0 d1 d2 : measure_display] [T0 : measurableType d0]
+  [T1 : measurableType d1] [T2 : measurableType d2] 
+  {R : realType},
+(T0 -&gt; {measure set T1 -&gt; \bar R}%R) -&gt;
+(T1 -&gt; {measure set T2 -&gt; \bar R}%R) -&gt; T0 -&gt; set (T1 * T2) -&gt; \bar R
 
-Kernel_isSubProbability.phant_Build is not universe polymorphic
-Arguments Kernel_isSubProbability.phant_Build [d d']%_measure_display_scope
-  [X Y R] [k]%_function_scope [m] [d0 d'0]%_measure_display_scope 
-  [X0 Y0 R0] [klocal]%_function_scope unif_arbitrary 
-  [s] unif_arbitrary0 [c] unif_arbitrary1 [m0] unif_arbitrary2
-  unif_arbitrary3 sprob_kernel
-Kernel_isSubProbability.phant_Build is transparent
-Expands to: Constant
-            mathcomp.analysis.kernel.Kernel_isSubProbability.phant_Build
-Declared in library mathcomp.analysis.kernel, line 467, characters 0-251
+kproduct_snd is not universe polymorphic
+Arguments kproduct_snd [d0 d1 d2]%_measure_display_scope 
+  [T0 T1 T2] {R} (k1 k2)%_function_scope _ _%_classical_set_scope
+kproduct_snd is transparent
+Expands to: Constant mathcomp.analysis.kernel.kproduct_snd
+Declared in library mathcomp.analysis.kernel, line 1455, characters 11-23
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="gallina-kwd"> forall</span>&nbsp;(<span id="p:17" class="id"><span name="p:17" class="id anchor tooltip">p<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="q:18" class="id"><span name="q:18" class="id anchor tooltip">q<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="r:19" class="id"><span name="r:19" class="id anchor tooltip">r<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="s:20" class="id"><span name="s:20" class="id anchor tooltip">s<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:4406" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">{i01</a></span><span id="ref:4410" class="id"> </span><span id="ref:4411" class="id link"><a href="mathcomp.analysis.convex.html#ConvexQuasiAssoc.def.R">R</a></span><span id="ref:4412" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">}</a></span>)&nbsp;(<span id="a:21" class="id"><span name="a:21" class="id anchor tooltip">a<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="b:22" class="id"><span name="b:22" class="id anchor tooltip">b<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="c:23" class="id"><span name="c:23" class="id anchor tooltip">c<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L87" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:4424" class="id link"><a href="mathcomp.analysis.convex.html#ConvexQuasiAssoc.def.T">T</a></span>)<span class="id">,</span><br>
 &nbsp;&nbsp;<span id="ref:4430" class="id link"><a href="mathcomp.analysis.convex.html#p:17">p</a></span><span id="ref:4431" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span><span id="ref:4436" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span><span id="ref:4438" class="id"> </span><span id="ref:4439" class="id link"><a href="mathcomp.analysis.convex.html#r:19">r</a></span><span id="ref:4440" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span><span id="ref:4445" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#2d0cfb150261028f4ebd2ba355623dcc"> *</a></span><span id="ref:4447" class="id"> </span><span id="ref:4448" class="id link"><a href="mathcomp.analysis.convex.html#s:20">s</a></span><span id="ref:4449" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span><span id="ref:4454" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><br>
 &nbsp;&nbsp;<span id="ref:4460" class="id link"><a href="mathcomp.analysis.convex.html#s:20">s</a></span><span id="ref:4461" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span>.<span id="ref:4467" class="id link"><a href="mathcomp.classical.unstable.html#70aac91c746ed85ee92b0d5040f01853">~</a></span><span id="ref:4468" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span><span id="ref:4470" class="id"> </span><span id="ref:4471" class="id link"><a href="mathcomp.analysis.convex.html#p:17">p</a></span><span id="ref:4472" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span>.<span id="ref:4478" class="id link"><a href="mathcomp.classical.unstable.html#70aac91c746ed85ee92b0d5040f01853">~</a></span><span id="ref:4479" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#2d0cfb150261028f4ebd2ba355623dcc"> *</a></span><span id="ref:4481" class="id"> </span><span id="ref:4482" class="id link"><a href="mathcomp.analysis.convex.html#q:18">q</a></span><span id="ref:4483" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#1c0324eabc1cbd2d8f3ac221154b0692">%:num</a></span>.<span id="ref:4489" class="id link"><a href="mathcomp.classical.unstable.html#70aac91c746ed85ee92b0d5040f01853">~</a></span><span id="ref:4490" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><br>
@@ -213,192 +191,47 @@ Qed.</div></details>
 <br>
 <span class="vernacular">End lemmas.</span></div><br>
 <span class="vernacular">End </span><span id="ref:5491" class="id link"><a href="mathcomp.analysis.convex.html#ConvexQuasiAssoc">ConvexQuasiAssoc</a></span><span class="id">.</span></div><br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_quasi_associative" class="id"><span name="convex_quasi_associative" class="id anchor tooltip">convex_quasi_associative<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Kernel_isSubProbability.phant_Build :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType]
-  [k : X -&gt; {measure set Y -&gt; \bar R}%R] [m : isKernel.axioms_ d d' X Y R k]
-  [d0 d'0 : measure_display] [X0 : measurableType d0]
-  [Y0 : measurableType d'0] [R0 : realType]
-  [klocal : X0 -&gt; {measure set Y0 -&gt; \bar R0}%R],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X -&gt; {measure set Y -&gt; \bar R}%R) klocal k nomsg -&gt;
-forall [s : R0.-ker X0 ~&gt; Y0],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R) klocal s
-  (is_not_canonically_a (R0.-ker X0 ~&gt; Y0)) -&gt;
-forall [c : Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal],
-structures.unify (R0.-ker X0 ~&gt; Y0) (R0.-ker X0 ~&gt; Y0) s
-  {| Kernel.sort := klocal; Kernel.class := c |} nomsg -&gt;
-forall [m0 : isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal],
-structures.unify (isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal)
-  (isKernel.axioms_ d d' X Y R k) m0 m nomsg -&gt;
-structures.unify (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  {| Kernel.kernel_isKernel_mixin := m0 |} c nomsg -&gt;
-(ereal_sup (R:=R) [set k x [set: Y]%classic | x in [set: X]] &lt;= 1)%E -&gt;
-Kernel_isSubProbability.axioms_ d d' X Y R k m
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_quasi_associative" class="id"><span name="convex_quasi_associative" class="id anchor tooltip">convex_quasi_associative<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mkproduct :
+forall [d0 d1 d2 : measure_display] [T0 : measurableType d0]
+  [T1 : measurableType d1] [T2 : measurableType d2] 
+  {R : realType},
+R.-ftker T0 ~&gt; T1 -&gt;
+R.-ftker T0 * T1 ~&gt; T2 -&gt; T0 -&gt; {measure set (T1 * T2) -&gt; \bar R}%R
 
-Kernel_isSubProbability.phant_Build is not universe polymorphic
-Arguments Kernel_isSubProbability.phant_Build [d d']%_measure_display_scope
-  [X Y R] [k]%_function_scope [m] [d0 d'0]%_measure_display_scope 
-  [X0 Y0 R0] [klocal]%_function_scope unif_arbitrary 
-  [s] unif_arbitrary0 [c] unif_arbitrary1 [m0] unif_arbitrary2
-  unif_arbitrary3 sprob_kernel
-Kernel_isSubProbability.phant_Build is transparent
-Expands to: Constant
-            mathcomp.analysis.kernel.Kernel_isSubProbability.phant_Build
-Declared in library mathcomp.analysis.kernel, line 467, characters 0-251
+mkproduct is not universe polymorphic
+Arguments mkproduct [d0 d1 d2]%_measure_display_scope [T0 T1 T2] {R} k1 k2 _
+mkproduct is transparent
+Expands to: Constant mathcomp.analysis.kernel.mkproduct
+Declared in library mathcomp.analysis.kernel, line 1517, characters 11-20
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L127" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:5549" class="id link"><a href="mathcomp.analysis.convex.html#law">ConvexQuasiAssoc</a></span>.<span id="ref:5566" class="id link"><a href="mathcomp.analysis.convex.html#law">law</a></span>.<br>
 <br>
-<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="hierarchy-builder anchor tooltip">HB<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Kernel_isSubProbability.phant_Build :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType]
-  [k : X -&gt; {measure set Y -&gt; \bar R}%R] [m : isKernel.axioms_ d d' X Y R k]
-  [d0 d'0 : measure_display] [X0 : measurableType d0]
-  [Y0 : measurableType d'0] [R0 : realType]
-  [klocal : X0 -&gt; {measure set Y0 -&gt; \bar R0}%R],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X -&gt; {measure set Y -&gt; \bar R}%R) klocal k nomsg -&gt;
-forall [s : R0.-ker X0 ~&gt; Y0],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R) klocal s
-  (is_not_canonically_a (R0.-ker X0 ~&gt; Y0)) -&gt;
-forall [c : Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal],
-structures.unify (R0.-ker X0 ~&gt; Y0) (R0.-ker X0 ~&gt; Y0) s
-  {| Kernel.sort := klocal; Kernel.class := c |} nomsg -&gt;
-forall [m0 : isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal],
-structures.unify (isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal)
-  (isKernel.axioms_ d d' X Y R k) m0 m nomsg -&gt;
-structures.unify (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  {| Kernel.kernel_isKernel_mixin := m0 |} c nomsg -&gt;
-(ereal_sup (R:=R) [set k x [set: Y]%classic | x in [set: X]] &lt;= 1)%E -&gt;
-Kernel_isSubProbability.axioms_ d d' X Y R k m
+<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="hierarchy-builder anchor tooltip">HB<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kcomp_noparam :
+forall [d0 d1 d2 : measure_display] [T0 : measurableType d0]
+  [T1 : measurableType d1] [T2 : measurableType d2] 
+  {R : realType},
+(T0 -&gt; {measure set T1 -&gt; \bar R}%R) -&gt;
+(T1 -&gt; {measure set T2 -&gt; \bar R}%R) -&gt; T0 -&gt; set T2 -&gt; \bar R
 
-Kernel_isSubProbability.phant_Build is not universe polymorphic
-Arguments Kernel_isSubProbability.phant_Build [d d']%_measure_display_scope
-  [X Y R] [k]%_function_scope [m] [d0 d'0]%_measure_display_scope 
-  [X0 Y0 R0] [klocal]%_function_scope unif_arbitrary 
-  [s] unif_arbitrary0 [c] unif_arbitrary1 [m0] unif_arbitrary2
-  unif_arbitrary3 sprob_kernel
-Kernel_isSubProbability.phant_Build is transparent
-Expands to: Constant
-            mathcomp.analysis.kernel.Kernel_isSubProbability.phant_Build
-Declared in library mathcomp.analysis.kernel, line 467, characters 0-251
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>.<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip">mixin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Kernel_isSubProbability.phant_Build :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType]
-  [k : X -&gt; {measure set Y -&gt; \bar R}%R] [m : isKernel.axioms_ d d' X Y R k]
-  [d0 d'0 : measure_display] [X0 : measurableType d0]
-  [Y0 : measurableType d'0] [R0 : realType]
-  [klocal : X0 -&gt; {measure set Y0 -&gt; \bar R0}%R],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X -&gt; {measure set Y -&gt; \bar R}%R) klocal k nomsg -&gt;
-forall [s : R0.-ker X0 ~&gt; Y0],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R) klocal s
-  (is_not_canonically_a (R0.-ker X0 ~&gt; Y0)) -&gt;
-forall [c : Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal],
-structures.unify (R0.-ker X0 ~&gt; Y0) (R0.-ker X0 ~&gt; Y0) s
-  {| Kernel.sort := klocal; Kernel.class := c |} nomsg -&gt;
-forall [m0 : isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal],
-structures.unify (isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal)
-  (isKernel.axioms_ d d' X Y R k) m0 m nomsg -&gt;
-structures.unify (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  {| Kernel.kernel_isKernel_mixin := m0 |} c nomsg -&gt;
-(ereal_sup (R:=R) [set k x [set: Y]%classic | x in [set: X]] &lt;= 1)%E -&gt;
-Kernel_isSubProbability.axioms_ d d' X Y R k m
+kcomp_noparam is not universe polymorphic
+Arguments kcomp_noparam [d0 d1 d2]%_measure_display_scope 
+  [T0 T1 T2] {R} (k1 k2)%_function_scope x A%_classical_set_scope
+kcomp_noparam is transparent
+Expands to: Constant mathcomp.analysis.kernel.kcomp_noparam
+Declared in library mathcomp.analysis.kernel, line 1587, characters 11-24
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>.<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip">mixin<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kernel_snd not a defined object.
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="vernacular anchor tooltip"> Record<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mkcomp_noparam :
+forall [d0 d1 d2 : measure_display] [T0 : measurableType d0]
+  [T1 : measurableType d1] [T2 : measurableType d2] 
+  {R : realType},
+R.-spker T0 ~&gt; T1 -&gt; R.-spker T1 ~&gt; T2 -&gt; T0 -&gt; {measure set T2 -&gt; \bar R}%R
 
-Kernel_isSubProbability.phant_Build is not universe polymorphic
-Arguments Kernel_isSubProbability.phant_Build [d d']%_measure_display_scope
-  [X Y R] [k]%_function_scope [m] [d0 d'0]%_measure_display_scope 
-  [X0 Y0 R0] [klocal]%_function_scope unif_arbitrary 
-  [s] unif_arbitrary0 [c] unif_arbitrary1 [m0] unif_arbitrary2
-  unif_arbitrary3 sprob_kernel
-Kernel_isSubProbability.phant_Build is transparent
-Expands to: Constant
-            mathcomp.analysis.kernel.Kernel_isSubProbability.phant_Build
-Declared in library mathcomp.analysis.kernel, line 467, characters 0-251
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="vernacular anchor tooltip"> Record<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>Kernel_isSubProbability.phant_Build :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType]
-  [k : X -&gt; {measure set Y -&gt; \bar R}%R] [m : isKernel.axioms_ d d' X Y R k]
-  [d0 d'0 : measure_display] [X0 : measurableType d0]
-  [Y0 : measurableType d'0] [R0 : realType]
-  [klocal : X0 -&gt; {measure set Y0 -&gt; \bar R0}%R],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X -&gt; {measure set Y -&gt; \bar R}%R) klocal k nomsg -&gt;
-forall [s : R0.-ker X0 ~&gt; Y0],
-structures.unify (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R)
-  (X0 -&gt; {measure set Y0 -&gt; \bar R0}%R) klocal s
-  (is_not_canonically_a (R0.-ker X0 ~&gt; Y0)) -&gt;
-forall [c : Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal],
-structures.unify (R0.-ker X0 ~&gt; Y0) (R0.-ker X0 ~&gt; Y0) s
-  {| Kernel.sort := klocal; Kernel.class := c |} nomsg -&gt;
-forall [m0 : isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal],
-structures.unify (isKernel.axioms_ d0 d'0 X0 Y0 R0 klocal)
-  (isKernel.axioms_ d d' X Y R k) m0 m nomsg -&gt;
-structures.unify (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  (Kernel.axioms_ (X:=X0) (Y:=Y0) (R:=R0) klocal)
-  {| Kernel.kernel_isKernel_mixin := m0 |} c nomsg -&gt;
-(ereal_sup (R:=R) [set k x [set: Y]%classic | x in [set: X]] &lt;= 1)%E -&gt;
-Kernel_isSubProbability.axioms_ d d' X Y R k m
-
-Kernel_isSubProbability.phant_Build is not universe polymorphic
-Arguments Kernel_isSubProbability.phant_Build [d d']%_measure_display_scope
-  [X Y R] [k]%_function_scope [m] [d0 d'0]%_measure_display_scope 
-  [X0 Y0 R0] [klocal]%_function_scope unif_arbitrary 
-  [s] unif_arbitrary0 [c] unif_arbitrary1 [m0] unif_arbitrary2
-  unif_arbitrary3 sprob_kernel
-Kernel_isSubProbability.phant_Build is transparent
-Expands to: Constant
-            mathcomp.analysis.kernel.Kernel_isSubProbability.phant_Build
-Declared in library mathcomp.analysis.kernel, line 467, characters 0-251
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> isConvexSpace<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kdirac :
-forall {d d' : measure_display} {X : measurableType d}
-  {Y : measurableType d'} {R : realType} {f : X -&gt; Y},
-measurable_fun (T:=X) (U:=Y) [set: X] f -&gt; X -&gt; {measure set Y -&gt; \bar R}%R
-
-kdirac is not universe polymorphic
-Arguments kdirac {d d'}%_measure_display_scope {X Y R} 
-  {f}%_function_scope mf x
-kdirac is transparent
-Expands to: Constant mathcomp.analysis.kernel.kdirac
-Declared in library mathcomp.analysis.kernel, line 712, characters 11-17
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;(<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip">R<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kprobability :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType] [P : X -&gt; pprobability Y R],
-measurable_fun (T:=X) (U:=pprobability Y R) [set: X] P -&gt;
-X -&gt; {measure set Y -&gt; \bar R}%R
-
-kprobability is not universe polymorphic
-Arguments kprobability [d d']%_measure_display_scope 
-  [X Y R] [P]%_function_scope mP _
-kprobability is transparent
-Expands to: Constant mathcomp.analysis.kernel.kprobability
-Declared in library mathcomp.analysis.kernel, line 742, characters 11-23
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> :<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kadd :
-forall [d d' : measure_display] [X : measurableType d]
-  [Y : measurableType d'] [R : realType],
-R.-ker X ~&gt; Y -&gt; R.-ker X ~&gt; Y -&gt; X -&gt; {measure set Y -&gt; \bar R}%R
-
-kadd is not universe polymorphic
-Arguments kadd [d d']%_measure_display_scope [X Y R] k1 k2 x
-kadd is transparent
-Expands to: Constant mathcomp.analysis.kernel.kadd
-Declared in library mathcomp.analysis.kernel, line 774, characters 11-15
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> numDomainType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>knormalize :
-forall {d d' : measure_display} {X : measurableType d}
-  {Y : measurableType d'} {R : realType},
-R.-ker X ~&gt; Y -&gt; probability Y R -&gt; X -&gt; {measure set Y -&gt; \bar R}%R
-
-knormalize is not universe polymorphic
-Arguments knormalize {d d'}%_measure_display_scope {X Y R} f P _
-knormalize is transparent
-Expands to: Constant mathcomp.analysis.kernel.knormalize
-Declared in library mathcomp.analysis.kernel, line 838, characters 11-21
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>)<span class="id"> T</span><span class="id"> :=</span><span class="id"> {</span><br>
+mkcomp_noparam is not universe polymorphic
+Arguments mkcomp_noparam [d0 d1 d2]%_measure_display_scope 
+  [T0 T1 T2] {R} k1 k2 _
+mkcomp_noparam is transparent
+Expands to: Constant mathcomp.analysis.kernel.mkcomp_noparam
+Declared in library mathcomp.analysis.kernel, line 1696, characters 11-25
+</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> isConvexSpace<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;(<span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip">R<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> :<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span><span id="isConvexSpace.phant_Build" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.phant_axioms" class="id"><span id="isConvexSpace.convmm" class="id"><span id="isConvexSpace.identity_builder" class="id"><span id="isConvexSpace.convA" class="id"><span id="isConvexSpace.isConvexSpace.T" class="id"><span id="isConvexSpace.Exports" class="id"><span id="isConvexSpace.convC" class="id"><span id="isConvexSpace.Build" class="id"><span id="isConvexSpace.conv1" class="id"><span id="isConvexSpace.axioms_" class="id"><span id="isConvexSpace" class="id"><span id="isConvexSpace.conv" class="id"><span id="isConvexSpace.isConvexSpace.R" class="id"><span id="isConvexSpace.axioms" class="id"><span name="isConvexSpace.phant_Build" class="id anchor tooltip"> numDomainType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L129" target="_blank">Source code</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>)<span class="id"> T</span><span class="id"> :=</span><span class="id"> {</span><br>
 &nbsp;&nbsp;<span class="id">conv</span><span class="id"> :</span><span class="id"> </span><span id="ref:5638" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">{i01</a></span><span id="ref:5642" class="id"> </span><span id="ref:5643" class="id link"><a href="mathcomp.analysis.convex.html#R:42">R</a></span><span id="ref:5644" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">}</a></span><span id="ref:5645" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:5648" class="id"> </span><span id="ref:5649" class="id link"><a href="mathcomp.analysis.convex.html#T:43">T</a></span><span id="ref:5650" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:5653" class="id"> </span><span id="ref:5654" class="id link"><a href="mathcomp.analysis.convex.html#T:43">T</a></span><span id="ref:5655" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:5658" class="id"> </span><span id="ref:5659" class="id link"><a href="mathcomp.analysis.convex.html#T:43">T</a></span><span class="id"> ;</span><br>
 &nbsp;&nbsp;<span class="id">conv1</span><span class="id"> :</span><span class="gallina-kwd"> forall</span><span class="id"> </span><span id="a:45" class="id"><span name="a:45" class="id anchor tooltip">a<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L131" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="b:46" class="id"><span name="b:46" class="id anchor tooltip">b<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L131" target="_blank">Source code</a></span></span></span><span class="id">,</span><span class="id"> </span><span id="ref:5685" class="id link"><a href="mathcomp.analysis.convex.html#conv:44">conv</a></span><span class="id"> 1</span><span id="ref:5691" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#6f3de57098366bd7061d7af471b21d2c">%:i01</a></span><span class="id"> </span><span id="ref:5697" class="id link"><a href="mathcomp.analysis.convex.html#a:45">a</a></span><span class="id"> </span><span id="ref:5699" class="id link"><a href="mathcomp.analysis.convex.html#b:46">b</a></span><span id="ref:5700" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span><span id="ref:5702" class="id"> </span><span id="ref:5703" class="id link"><a href="mathcomp.analysis.convex.html#a:45">a</a></span><span class="id"> ;</span><br>
 &nbsp;&nbsp;<span class="id">convmm</span><span class="id"> :</span><span class="gallina-kwd"> forall</span>&nbsp;(<span id="p:48" class="id"><span name="p:48" class="id anchor tooltip">p<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L132" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:5730" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">{i01</a></span><span id="ref:5734" class="id"> </span><span id="ref:5735" class="id link"><a href="mathcomp.analysis.convex.html#R:42">R</a></span><span id="ref:5736" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">}</a></span>)<span class="id"> </span><span id="a:49" class="id"><span name="a:49" class="id anchor tooltip">a<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L132" target="_blank">Source code</a></span></span></span><span class="id">,</span><span class="id"> </span><span id="ref:5742" class="id link"><a href="mathcomp.analysis.convex.html#conv:44">conv</a></span><span class="id"> </span><span id="ref:5747" class="id link"><a href="mathcomp.analysis.convex.html#p:48">p</a></span><span class="id"> </span><span id="ref:5749" class="id link"><a href="mathcomp.analysis.convex.html#a:49">a</a></span><span class="id"> </span><span id="ref:5751" class="id link"><a href="mathcomp.analysis.convex.html#a:49">a</a></span><span id="ref:5752" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span><span id="ref:5754" class="id"> </span><span id="ref:5755" class="id link"><a href="mathcomp.analysis.convex.html#a:49">a</a></span><span class="id"> ;</span><br>
@@ -428,21 +261,7 @@ Qed.</div></details>
 <span class="vernacular">End convex_space_lemmas.</span></div><br>
 <span class="vernacular">Local</span><span class="vernacular"> Open</span><span class="vernacular"> Scope</span><span class="id"> convex_scope</span>.<br>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_lmodType" class="id"><span name="convex_lmodType" class="id anchor tooltip">convex_lmodType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kcomp :
-forall [d1 d2 d3 : measure_display] [X : measurableType d1]
-  [Y : measurableType d2] [Z : measurableType d3] 
-  [R : realType],
-(X -&gt; {measure set Y -&gt; \bar R}%R) -&gt;
-(X * Y -&gt; {measure set Z -&gt; \bar R}%R) -&gt;
-X -&gt; set Z -&gt; GRing.BaseAddMagma.sort \bar R
-
-kcomp is not universe polymorphic
-Arguments kcomp [d1 d2 d3]%_measure_display_scope 
-  [X Y Z R] (l k)%_function_scope x U%_classical_set_scope
-kcomp is transparent
-Expands to: Constant mathcomp.analysis.kernel.kcomp
-Declared in library mathcomp.analysis.kernel, line 921, characters 11-16
-</p><hr>Used by
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_lmodType" class="id"><span name="convex_lmodType" class="id anchor tooltip">convex_lmodType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.normedtype_theory.normed_module</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:8931">Builders_1.Builders_1.locally_convex_set 8931</a></li><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:8053">Builders_1.ball_convex_set 8053</a></li><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:8237">Builders_1.ball_convex_set 8237</a></li><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:8301">Builders_1.ball_convex_set 8301</a></li></ul></details></li><li><details><summary>mathcomp.analysis.normedtype_theory.tvs</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.tvs.html#ref:55346">has_closed_nbhs_basis 55346</a></li><li><a href="mathcomp.analysis.normedtype_theory.tvs.html#ref:55471">has_closed_nbhs_basis 55471</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L157" target="_blank">Source code</a></span></span></span><span class="id"> {</span><span id="R:65" class="id"><span name="R:65" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L157" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:6385" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span><span class="id">}</span>&nbsp;(<span id="E:66" class="id"><span name="E:66" class="id anchor tooltip">E<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L157" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:6405" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#GRing.Lmodule.Exports.lmodType">lmodType</a></span><span class="id"> </span><span id="ref:6414" class="id link"><a href="mathcomp.analysis.convex.html#R:65">R</a></span>)<span class="id"> :</span><span class="gallina-kwd"> Type</span><span class="id"> :=</span><span class="id"> </span><span id="ref:6427" class="id link"><a href="mathcomp.analysis.convex.html#E:66">E</a></span>.<br>
 <br>
 <div class="block section">
@@ -501,18 +320,7 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> rewrite</span><span class="id"> [in</span><span class="id"> X</span><span class="gallina-kwd"> in</span>&nbsp;(_<span id="ref:7682" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"> =</a></span>&nbsp;&nbsp;_<span id="ref:7687" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#c7f78cf1f6a5e4f664654f7d671ca752"> +</a></span>&nbsp;&nbsp;(<span id="ref:7692" class="id"> </span>_<span id="ref:7694" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#c7f78cf1f6a5e4f664654f7d671ca752"> +</a></span><span id="ref:7696" class="id"> </span><span class="id">X</span>))<span class="id">]</span><span id="ref:7701" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.addrCA">addrCA</a></span><span class="id"> </span><span id="ref:7708" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.addrN">addrN</a></span><span class="id"> </span><span id="ref:7714" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.addr0">addr0</a></span><span class="id"> </span><span id="ref:7720" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#GRing.Theory.scale1r">scale1r</a></span><span class="id"> </span><span id="ref:7728" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.nmodule.html#Algebra.Theory.addrA">addrA</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_numDomainType" class="id"><span name="convex_numDomainType" class="id anchor tooltip">convex_numDomainType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>mkcomp :
-forall [d1 d2 d3 : measure_display] [X : measurableType d1]
-  [Y : measurableType d2] [Z : measurableType d3] 
-  [R : realType],
-R.-ker X ~&gt; Y -&gt; R.-ker X * Y ~&gt; Z -&gt; X -&gt; {measure set Z -&gt; \bar R}%R
-
-mkcomp is not universe polymorphic
-Arguments mkcomp [d1 d2 d3]%_measure_display_scope [X Y Z R] l k _
-mkcomp is transparent
-Expands to: Constant mathcomp.analysis.kernel.mkcomp
-Declared in library mathcomp.analysis.kernel, line 953, characters 11-17
-</p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L201" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:85" class="id"><span name="R:85" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L201" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:7778" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)<span class="id"> :</span><span class="gallina-kwd"> Type</span><span class="id"> :=</span><span class="id"> </span><span id="ref:7803" class="id link"><a href="mathcomp.analysis.convex.html#R:85">R</a></span><span id="ref:7804" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#32d8c90f413029fb5c0e82f0559cd7ef">^o</a></span>.<br>
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_numDomainType" class="id"><span name="convex_numDomainType" class="id anchor tooltip">convex_numDomainType<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L201" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:85" class="id"><span name="R:85" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L201" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:7778" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)<span class="id"> :</span><span class="gallina-kwd"> Type</span><span class="id"> :=</span><span class="id"> </span><span id="ref:7803" class="id link"><a href="mathcomp.analysis.convex.html#R:85">R</a></span><span id="ref:7804" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#32d8c90f413029fb5c0e82f0559cd7ef">^o</a></span>.<br>
 <br>
 <div class="block section">
 <span class="vernacular">Section numDomainType_convex_space.</span><br>
@@ -610,18 +418,7 @@ Qed.</div></details>
 <span class="id"> by</span><span class="id"> move=&gt;</span><span class="id"> ab;</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:9496" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.interval.html#in_itv">in_itv</a></span><span class="id">/=</span><span class="id"> -</span><span id="ref:9506" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Theory.lerN2">lerN2</a></span><span class="id"> </span><span id="ref:9512" class="id link"><a href="mathcomp.analysis.convex.html#convN">convN</a></span><span class="id"> </span><span id="ref:9518" class="id link"><a href="mathcomp.analysis.convex.html#convC">convC</a></span><span class="id"> !</span><span id="ref:9525" class="id link"><a href="mathcomp.analysis.convex.html#conv_le">conv_le</a></span><span class="id"> ?</span><span id="ref:9534" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.orderedzmod.html#Num.Theory.lerN2">lerN2</a></span>. Qed.</div></details>
 <br>
 <span class="vernacular">End conv_numDomainType.</span></div><br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_set" class="id"><span name="convex_set" class="id anchor tooltip">convex_set<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>kfcomp :
-forall {d1 d2 : measure_display} {T1 : measurableType d1}
-  {T2 : measurableType d2} {R : realType},
-(T1 -&gt; {measure set T2 -&gt; \bar R}%R) -&gt; (T1 * T2 -&gt; \bar R) -&gt; T1 -&gt; \bar R
-
-kfcomp is not universe polymorphic
-Arguments kfcomp {d1 d2}%_measure_display_scope {T1 T2 R}
-  (k f)%_function_scope _
-kfcomp is transparent
-Expands to: Constant mathcomp.analysis.kernel.kfcomp
-Declared in library mathcomp.analysis.kernel, line 1226, characters 11-17
-</p><hr>Used by
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_set" class="id"><span name="convex_set" class="id anchor tooltip">convex_set<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.normedtype_theory.normed_module</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:8082">Builders_1.ball_convex_set 8082</a></li></ul></details></li><li><details><summary>mathcomp.analysis.normedtype_theory.tvs</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.tvs.html#ref:63122">convex_seminorm_subbasis 63122</a></li><li><a href="mathcomp.analysis.normedtype_theory.tvs.html#ref:42419">standard_topology.standard_ball_convex_set 42419</a></li><li><a href="mathcomp.analysis.normedtype_theory.tvs.html#ref:9243">absolutely_convex_set 9243</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L264" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:119" class="id"><span name="R:119" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L264" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:9599" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numdomain.html#Num.NumDomain.Exports.numDomainType">numDomainType</a></span>)&nbsp;(<span id="M:120" class="id"><span name="M:120" class="id anchor tooltip">M<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L264" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:9619" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#GRing.Lmodule.Exports.lmodType">lmodType</a></span><span class="id"> </span><span id="ref:9628" class="id link"><a href="mathcomp.analysis.convex.html#R:119">R</a></span>)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;(<span id="A:121" class="id"><span name="A:121" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L265" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:9640" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span>&nbsp;(<span id="ref:9645" class="id link"><a href="mathcomp.analysis.convex.html#convex_lmodType">convex_lmodType</a></span><span class="id"> </span><span id="ref:9661" class="id link"><a href="mathcomp.analysis.convex.html#M:120">M</a></span>))<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">forall</span><span class="id"> </span><span id="x:122" class="id"><span name="x:122" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L266" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="y:123" class="id"><span name="y:123" class="id anchor tooltip">y<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L266" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="lambda:124" class="id"><span name="lambda:124" class="id anchor tooltip">lambda<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L266" target="_blank">Source code</a></span></span></span><span class="id">,</span><span class="id"> </span><span id="ref:9689" class="id link"><a href="mathcomp.analysis.convex.html#x:122">x</a></span><span id="ref:9690" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#b09457274bcb94927e289b8a9e9cd3f7"> \in</a></span><span id="ref:9694" class="id"> </span><span id="ref:9695" class="id link"><a href="mathcomp.analysis.convex.html#A:121">A</a></span><span id="ref:9696" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:9699" class="id"> </span><span id="ref:9700" class="id link"><a href="mathcomp.analysis.convex.html#y:123">y</a></span><span id="ref:9701" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#b09457274bcb94927e289b8a9e9cd3f7"> \in</a></span><span id="ref:9705" class="id"> </span><span id="ref:9706" class="id link"><a href="mathcomp.analysis.convex.html#A:121">A</a></span><span id="ref:9707" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:9710" class="id"> </span><span id="ref:9711" class="id link"><a href="mathcomp.analysis.convex.html#x:122">x</a></span><span id="ref:9712" class="id link"><a href="mathcomp.analysis.convex.html#515280232a0776f02aa884f5266603fe"> &lt;|</a></span><span id="ref:9715" class="id"> </span><span id="ref:9716" class="id link"><a href="mathcomp.analysis.convex.html#lambda:124">lambda</a></span><span id="ref:9722" class="id link"><a href="mathcomp.analysis.convex.html#515280232a0776f02aa884f5266603fe"> |&gt;</a></span><span id="ref:9725" class="id"> </span><span id="ref:9726" class="id link"><a href="mathcomp.analysis.convex.html#y:123">y</a></span><span id="ref:9727" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#b09457274bcb94927e289b8a9e9cd3f7"> \in</a></span><span id="ref:9731" class="id"> </span><span id="ref:9732" class="id link"><a href="mathcomp.analysis.convex.html#A:121">A</a></span>.<br>
@@ -644,8 +441,7 @@ Declared in library mathcomp.analysis.kernel, line 1226, characters 11-17
 <span class="id">-</span><span class="id"> by</span><span class="id"> rewrite</span><span class="id"> </span><span id="ref:10208" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.order.porder.html#Order.POrderTheory.lt_neqAle">lt_neqAle</a></span><span class="id"> l1</span><span class="id"> </span><span id="ref:10221" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#le1">le1</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_function" class="id"><span name="convex_function" class="id anchor tooltip">convex_function<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>intker_indic not a defined object.
-</p><hr>Used by
+<span class="vernacular">Definition</span><span class="id"> </span><span id="convex_function" class="id"><span name="convex_function" class="id anchor tooltip">convex_function<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.hoelder</summary><ul><li><a href="mathcomp.analysis.hoelder.html#ref:22064">convex_powR 22064</a></li></ul></details></li><li><details><summary>mathcomp.analysis.functional_analysis.hahn_banach_theorem</summary><ul><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:21208">hahn_banach_extension_initialsubctvs 21208</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:21252">hahn_banach_extension_initialsubctvs 21252</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:18474">hahn_banach_extension_subctvs 18474</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:18517">hahn_banach_extension_subctvs 18517</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:15448">hahn_banach_extension_normed 15448</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:15491">hahn_banach_extension_normed 15491</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:13773">hahn_banach.p_cvx 13773</a></li><li><a href="mathcomp.analysis.functional_analysis.hahn_banach_theorem.html#ref:4143">HahnBanachZornInternal.hahnbanachzorn.p_cvx 4143</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L283" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="R:131" class="id"><span name="R:131" class="id anchor tooltip">R<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L283" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:10264" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.numeric_hierarchy.numfield.html#Num.NumField.Exports.numFieldType">numFieldType</a></span>)&nbsp;(<span id="E:132" class="id"><span name="E:132" class="id anchor tooltip">E<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L283" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:10283" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#GRing.Lmodule.Exports.lmodType">lmodType</a></span><span class="id"> </span><span id="ref:10292" class="id link"><a href="mathcomp.analysis.convex.html#R:131">R</a></span>)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;(<span id="E':133" class="id"><span name="E':133" class="id anchor tooltip">E'<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L284" target="_blank">Source code</a></span></span></span><span class="id"> :=</span><span class="id"> </span><span id="ref:10306" class="id link"><a href="mathcomp.analysis.convex.html#convex_lmodType">convex_lmodType</a></span><span class="id"> </span><span id="ref:10322" class="id link"><a href="mathcomp.analysis.convex.html#E:132">E</a></span>)&nbsp;(<span id="D:134" class="id"><span name="D:134" class="id anchor tooltip">D<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L284" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:10330" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:10334" class="id link"><a href="mathcomp.analysis.convex.html#E':133">E'</a></span>)&nbsp;(<span id="f:135" class="id"><span name="f:135" class="id anchor tooltip">f<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L284" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:10343" class="id link"><a href="mathcomp.analysis.convex.html#E':133">E'</a></span><span id="ref:10345" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"> -&gt;</a></span><span id="ref:10348" class="id"> </span><span id="ref:10349" class="id link"><a href="mathcomp.analysis.convex.html#R:131">R</a></span><span id="ref:10350" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.algebraic_hierarchy.rings_modules_and_algebras.html#32d8c90f413029fb5c0e82f0559cd7ef">^o</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">forall</span>&nbsp;(<span id="t:136" class="id"><span name="t:136" class="id anchor tooltip">t<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/theories/convex.v#L285" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:10371" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">{i01</a></span><span id="ref:10375" class="id"> </span><span id="ref:10376" class="id link"><a href="mathcomp.analysis.convex.html#R:131">R</a></span><span id="ref:10377" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.algebra.interval_inference.html#58e5ec49e5d2038a0b415e060d91ce39">}</a></span>)<span class="id">,</span><br>

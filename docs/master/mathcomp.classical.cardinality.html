@@ -5,7 +5,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>Module mathcomp.classical.cardinality</title>
-<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.01-00:01">
+<meta name="description" content="Documentation of Coq module Mathcomp Analysis ad5cd75 2027.01.02-00:07">
 <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/markdown-it-deflist/dist/markdown-it-deflist.min.js"></script>
@@ -731,7 +731,14 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> rewrite</span>&nbsp;(<span id="ref:19613" class="id link"><a href="mathcomp.classical.cardinality.html#card_le_eql">card_le_eql</a></span>&nbsp;(<span id="ref:19626" class="id link"><a href="mathcomp.classical.cardinality.html#inj_card_eq">inj_card_eq</a></span><span class="id"> _</span>))<span class="id">//</span><span class="id"> </span><span id="ref:19644" class="id link"><a href="mathcomp.classical.cardinality.html#card_le_II">card_le_II</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="countable" class="id"><span name="countable" class="id anchor tooltip">countable<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><hr>Used by
+<span class="vernacular">Definition</span><span class="id"> </span><span id="countable" class="id"><span name="countable" class="id anchor tooltip">countable<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>card_le : forall [T U : Type], set T -&gt; set U -&gt; bool
+
+card_le is not universe polymorphic
+Arguments card_le [T U]%_type_scope (A B)%_classical_set_scope
+card_le is transparent
+Expands to: Constant mathcomp.classical.cardinality.card_le
+Declared in library mathcomp.classical.cardinality, line 68, characters 11-18
+</p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.normedtype_theory.normed_module</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.normed_module.html#ref:93258">countable_isolated 93258</a></li></ul></details></li><li><details><summary>mathcomp.analysis.normedtype_theory.vitali_lemma</summary><ul><li><a href="mathcomp.analysis.normedtype_theory.vitali_lemma.html#ref:22996">vitali_lemma_infinite_cover 22996</a></li><li><a href="mathcomp.analysis.normedtype_theory.vitali_lemma.html#ref:17055">vitali_lemma_infinite 17055</a></li><li><a href="mathcomp.analysis.normedtype_theory.vitali_lemma.html#ref:15965">separated_closed_ball_countable 15965</a></li></ul></details></li><li><details><summary>mathcomp.analysis.real_measure.lebesgue_measure</summary><ul><li><a href="mathcomp.analysis.real_measure.lebesgue_measure.html#ref:48657">vitali_theorem 48657</a></li><li><a href="mathcomp.analysis.real_measure.lebesgue_measure.html#ref:29696">countable_lebesgue_measure0 29696</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.uniform_metrizable</summary><ul><li><a href="mathcomp.analysis.topology_theory.uniform_metrizable.html#ref:13657">sup_pseudometric.Icnt 13657</a></li><li><a href="mathcomp.analysis.topology_theory.uniform_metrizable.html#ref:13458">sup_pseudometric 13458</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.compact</summary><ul><li><a href="mathcomp.analysis.topology_theory.compact.html#ref:20151">clopen_countable 20151</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.num_topology</summary><ul><li><a href="mathcomp.analysis.topology_theory.num_topology.html#ref:23487">separated_open_countable 23487</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.topology_structure</summary><ul><li><a href="mathcomp.analysis.topology_theory.topology_structure.html#ref:50188">separableTE 50188</a></li><li><a href="mathcomp.analysis.topology_theory.topology_structure.html#ref:50114">second_countable 50114</a></li><li><a href="mathcomp.analysis.topology_theory.topology_structure.html#ref:49815">separable_set 49815</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.uniform_structure</summary><ul><li><a href="mathcomp.analysis.topology_theory.uniform_structure.html#ref:12768">countable_uniformity 12768</a></li></ul></details></li><li><details><summary>mathcomp.analysis.topology_theory.supremum_topology</summary><ul><li><a href="mathcomp.analysis.topology_theory.supremum_topology.html#ref:8402">countable_sup_ent 8402</a></li></ul></details></li><li><details><summary>mathcomp.analysis.measure_theory.measurable_structure</summary><ul><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:61378">covered_by_countable 61378</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:50839">countable_bigcupT_measurable 50839</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:49854">countable_measurable 49854</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:48542">countable_bigcap_measurable 48542</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:48200">countable_bigcup_measurable 48200</a></li></ul></details></li><li><details><summary>mathcomp.analysis.realfun</summary><ul><li><a href="mathcomp.analysis.realfun.html#ref:110230">discontinuity_countable 110230</a></li></ul></details></li><li><details><summary>mathcomp.analysis.probability_theory.random_variable</summary><ul><li><a href="mathcomp.analysis.probability_theory.random_variable.html#ref:50598">MeasurableFun_isDiscrete.MeasurableFun_isDiscrete.local_mixin_measurable_function_isMeasurableFun 50598</a></li><li><a href="mathcomp.analysis.probability_theory.random_variable.html#ref:12995">lebesgue_integral_pmf 12995</a></li><li><a href="mathcomp.analysis.probability_theory.random_variable.html#ref:9781">pmf_gt0_countable 9781</a></li><li><a href="mathcomp.analysis.probability_theory.random_variable.html#ref:9837">pmf_gt0_countable 9837</a></li></ul></details></li><li><details><summary>mathcomp.classical.filter</summary><ul><li><a href="mathcomp.classical.filter.html#ref:72353">open_finI_from_countable 72353</a></li><li><a href="mathcomp.classical.filter.html#ref:72368">open_finI_from_countable 72368</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L466" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T:336" class="id"><span name="T:336" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L466" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="A:337" class="id"><span name="A:337" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L466" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:19690" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:19694" class="id link"><a href="mathcomp.classical.cardinality.html#T:336">T</a></span>)<span class="id"> :=</span><span class="id"> </span><span id="ref:19700" class="id link"><a href="mathcomp.classical.cardinality.html#A:337">A</a></span><span id="ref:19701" class="id link"><a href="mathcomp.classical.cardinality.html#da4939c51f1de3dacaf064e6d0750439"> #&lt;=</a></span><span id="ref:19705" class="id"> </span><span class="id">@</span><span id="ref:19707" class="id link"><a href="mathcomp.classical.classical_sets.html#setT">setT</a></span><span class="id"> </span><span id="ref:19712" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#nat">nat</a></span>.<br>
 <br>
 <span class="vernacular">Lemma</span><span class="id"> </span><span id="eq_countable" class="id"><span name="eq_countable" class="id anchor tooltip">eq_countable<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L468" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T:338" class="id"><span name="T:338" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L468" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="U:339" class="id"><span name="U:339" class="id anchor tooltip">U<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L468" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="A:340" class="id"><span name="A:340" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L468" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:19746" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:19750" class="id link"><a href="mathcomp.classical.cardinality.html#T:338">T</a></span>)&nbsp;(<span id="B:341" class="id"><span name="B:341" class="id anchor tooltip">B<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L468" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:19758" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:19762" class="id link"><a href="mathcomp.classical.cardinality.html#U:339">U</a></span>)<span class="id"> :</span><br>
@@ -1206,13 +1213,56 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> move=&gt;</span><span class="id"> r/=</span><span class="id"> [x</span><span class="id"> Xx</span><span class="id"> &lt;-];</span><span class="id"> exists</span>&nbsp;(<span class="id">fa</span><span class="id"> x</span><span id="ref:31685" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#e6756e10c36f149b18b4a8741ed83079">,</a></span><span id="ref:31686" class="id"> </span><span class="id">fb</span><span class="id"> x</span>)<span class="id"> =&gt;</span><span class="id"> //;</span><span class="id"> split;</span><span class="id"> exists</span><span class="id"> x</span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="fset_set" class="id"><span name="fset_set" class="id anchor tooltip">fset_set<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>card_le : forall [T U : Type], set T -&gt; set U -&gt; bool
+<span class="vernacular">Definition</span><span class="id"> </span><span id="fset_set" class="id"><span name="fset_set" class="id anchor tooltip">fset_set<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>card_eq : forall [T U : Type], set T -&gt; set U -&gt; bool
 
-card_le is not universe polymorphic
-Arguments card_le [T U]%_type_scope (A B)%_classical_set_scope
-card_le is transparent
-Expands to: Constant mathcomp.classical.cardinality.card_le
-Declared in library mathcomp.classical.cardinality, line 68, characters 11-18
+card_eq is not universe polymorphic
+Arguments card_eq [T U]%_type_scope (A B)%_classical_set_scope
+card_eq is transparent
+Expands to: Constant mathcomp.classical.cardinality.card_eq
+Declared in library mathcomp.classical.cardinality, line 73, characters 11-18
+finite_set : forall {T : Type}, set T -&gt; Prop
+
+finite_set is not universe polymorphic
+Arguments finite_set {T}%_type_scope A%_classical_set_scope
+finite_set is transparent
+Expands to: Constant mathcomp.classical.cardinality.finite_set
+Declared in library mathcomp.classical.cardinality, line 78, characters 11-21
+emptyE_subdef :
+(forall T : emptyType, all_equal_to (set0 : set T)) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U), (A #&lt;= B)%card) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
+ (B #&lt;= A)%card = (B == set0)) *
+(forall (T : eqType) (x y : T), (x == y : Prop) = (x = y))
+
+emptyE_subdef is not universe polymorphic
+emptyE_subdef is transparent
+Expands to: Constant mathcomp.classical.cardinality.emptyE_subdef
+Declared in
+library mathcomp.classical.cardinality, line 198, characters 11-24
+emptyE :
+(forall T : emptyType, all_equal_to (set0 : set T)) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U), (A #&lt;= B)%card) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
+ (B #&lt;= A)%card = (B == set0)) *
+(forall (T : eqType) (x y : T), (x == y : Prop) = (x = y)) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
+ (B #= A)%card = (B == set0)) *
+(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
+ (A #= B)%card = (B == set0))
+
+emptyE is not universe polymorphic
+emptyE is transparent
+Expands to: Constant mathcomp.classical.cardinality.emptyE
+Declared in
+library mathcomp.classical.cardinality, line 370, characters 11-17
+countable : forall [T : Type], set T -&gt; bool
+
+countable is not universe polymorphic
+Arguments countable [T]%_type_scope A%_classical_set_scope
+countable is transparent
+Expands to: Constant mathcomp.classical.cardinality.countable
+Declared in
+library mathcomp.classical.cardinality, line 466, characters 11-20
 </p><hr>Used by
 <ul><li><details><summary>mathcomp.analysis.numfun</summary><ul><li><a href="mathcomp.analysis.numfun.html#ref:45216">fimfunEord 45216</a></li></ul></details></li><li><details><summary>mathcomp.analysis.esum</summary><ul><li><a href="mathcomp.analysis.esum.html#ref:15355">PosEsum.reindex_pos_esum 15355</a></li><li><a href="mathcomp.analysis.esum.html#ref:13007">PosEsum.pos_esum_esum 13007</a></li><li><a href="mathcomp.analysis.esum.html#ref:13033">PosEsum.pos_esum_esum 13033</a></li><li><a href="mathcomp.analysis.esum.html#ref:13228">PosEsum.pos_esum_esum 13228</a></li></ul></details></li><li><details><summary>mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_definition</summary><ul><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_definition.html#ref:12714">nd_sintegral_lim_lemma 12714</a></li><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_definition.html#ref:9958">sintegral_nondecreasing_limit_lemma.mfleg 9958</a></li><li><a href="mathcomp.analysis.lebesgue_integral_theory.lebesgue_integral_definition.html#ref:10004">sintegral_nondecreasing_limit_lemma.mfleg 10004</a></li></ul></details></li><li><details><summary>mathcomp.analysis.real_measure.lebesgue_measure</summary><ul><li><a href="mathcomp.analysis.real_measure.lebesgue_measure.html#ref:71789">vitali_theorem_corollary 71789</a></li></ul></details></li><li><details><summary>mathcomp.analysis.measure_theory.dirac_measure</summary><ul><li><a href="mathcomp.analysis.measure_theory.dirac_measure.html#ref:3640">finite_card_dirac 3640</a></li><li><a href="mathcomp.analysis.measure_theory.dirac_measure.html#ref:3395">finite_card_sum 3395</a></li></ul></details></li><li><details><summary>mathcomp.analysis.measure_theory.measure_function</summary><ul><li><a href="mathcomp.analysis.measure_theory.measure_function.html#ref:45573">ring_sigma_subadditive 45573</a></li></ul></details></li><li><details><summary>mathcomp.analysis.measure_theory.counting_measure</summary><ul><li><a href="mathcomp.analysis.measure_theory.counting_measure.html#ref:2368">measure_count.counting_sigma_additive 2368</a></li><li><a href="mathcomp.analysis.measure_theory.counting_measure.html#ref:2450">measure_count.counting_sigma_additive 2450</a></li><li><a href="mathcomp.analysis.measure_theory.counting_measure.html#ref:4182">measure_count.counting_sigma_additive 4182</a></li><li><a href="mathcomp.analysis.measure_theory.counting_measure.html#ref:1281">counting 1281</a></li></ul></details></li><li><details><summary>mathcomp.analysis.measure_theory.measurable_structure</summary><ul><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:60493">covered_by_finite 60493</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:60522">covered_by_finite 60522</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:60957">covered_by_finite 60957</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:60987">covered_by_finite 60987</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:58601">big_trivIset 58601</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:58650">big_trivIset 58650</a></li><li><a href="mathcomp.analysis.measure_theory.measurable_structure.html#ref:58770">big_trivIset 58770</a></li></ul></details></li><li><details><summary>mathcomp.analysis.ereal</summary><ul><li><a href="mathcomp.analysis.ereal.html#ref:11723">DualAddTheoryNumDomain.finite_supportNe 11723</a></li><li><a href="mathcomp.analysis.ereal.html#ref:10832">ge0_mule_fsumr 10832</a></li></ul></details></li><li><details><summary>mathcomp.analysis.probability_theory.bernoulli_distribution</summary><ul><li><a href="mathcomp.analysis.probability_theory.bernoulli_distribution.html#ref:7398">measurable_bernoulli_prob 7398</a></li></ul></details></li><li><details><summary>mathcomp.classical.fsbigop</summary><ul><li><a href="mathcomp.classical.fsbigop.html#ref:16112">fsbig_finite 16112</a></li><li><a href="mathcomp.classical.fsbigop.html#ref:11085">__deprecated__full_fsbigID 11085</a></li><li><a href="mathcomp.classical.fsbigop.html#ref:3885">finite_supportP 3885</a></li><li><a href="mathcomp.classical.fsbigop.html#ref:3040">no_finite_support 3040</a></li><li><a href="mathcomp.classical.fsbigop.html#ref:2144">finite_support 2144</a></li><li><a href="mathcomp.classical.fsbigop.html#ref:1868">::big_scope:'\big'_'['_x_'/'_x_']_'_'('_x_'\in'_x_')'_x 1868</a></li></ul></details></li></ul><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L768" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="T:563" class="id"><span name="T:563" class="id anchor tooltip">T<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L768" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:31748" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span>)&nbsp;(<span id="A:564" class="id"><span name="A:564" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L768" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:31765" class="id link"><a href="mathcomp.classical.classical_sets.html#set">set</a></span><span class="id"> </span><span id="ref:31769" class="id link"><a href="mathcomp.classical.cardinality.html#T:563">T</a></span>)<span class="id"> :=</span><br>
 &nbsp;&nbsp;<span class="gallina-kwd">if</span><span class="id"> </span><span id="ref:31780" class="id link"><a href="mathcomp.classical.boolp.html#pselect">pselect</a></span>&nbsp;(<span id="ref:31789" class="id link"><a href="mathcomp.classical.cardinality.html#finite_set">finite_set</a></span><span class="id"> </span><span id="ref:31800" class="id link"><a href="mathcomp.classical.cardinality.html#A:564">A</a></span>)<span class="id"> is</span><span class="id"> </span><span id="ref:31806" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Specif.html#left">left</a></span><span class="id"> Afin</span><br>
@@ -1334,50 +1384,24 @@ Qed.</div></details>
 <span class="id">by</span><span class="id"> move=&gt;</span><span class="id"> /</span><span id="ref:34653" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrbool.html#andP">andP</a></span><span class="id">[];</span><span class="id"> rewrite</span><span class="id"> !</span><span id="ref:34670" class="id link"><a href="mathcomp.classical.classical_sets.html#inE">inE</a></span>.<br>
 Qed.</div></details>
 <br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="fst_fset" class="id"><span name="fst_fset" class="id anchor tooltip">fst_fset<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>card_eq : forall [T U : Type], set T -&gt; set U -&gt; bool
+<span class="vernacular">Definition</span><span class="id"> </span><span id="fst_fset" class="id"><span name="fst_fset" class="id anchor tooltip">fst_fset<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>fset_set : forall [T : choiceType], set T -&gt; {fset T}
 
-card_eq is not universe polymorphic
-Arguments card_eq [T U]%_type_scope (A B)%_classical_set_scope
-card_eq is transparent
-Expands to: Constant mathcomp.classical.cardinality.card_eq
-Declared in library mathcomp.classical.cardinality, line 73, characters 11-18
-finite_set : forall {T : Type}, set T -&gt; Prop
-
-finite_set is not universe polymorphic
-Arguments finite_set {T}%_type_scope A%_classical_set_scope
-finite_set is transparent
-Expands to: Constant mathcomp.classical.cardinality.finite_set
-Declared in library mathcomp.classical.cardinality, line 78, characters 11-21
-emptyE_subdef :
-(forall T : emptyType, all_equal_to (set0 : set T)) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U), (A #&lt;= B)%card) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
- (B #&lt;= A)%card = (B == set0)) *
-(forall (T : eqType) (x y : T), (x == y : Prop) = (x = y))
-
-emptyE_subdef is not universe polymorphic
-emptyE_subdef is transparent
-Expands to: Constant mathcomp.classical.cardinality.emptyE_subdef
+fset_set is not universe polymorphic
+Arguments fset_set [T] A%_classical_set_scope
+fset_set is transparent
+Expands to: Constant mathcomp.classical.cardinality.fset_set
 Declared in
-library mathcomp.classical.cardinality, line 198, characters 11-24
+library mathcomp.classical.cardinality, line 768, characters 11-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L853" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="T1:596" class="id"><span name="T1:596" class="id anchor tooltip">T1<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L853" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T2:597" class="id"><span name="T2:597" class="id anchor tooltip">T2<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L853" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:34710" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span>)&nbsp;(<span id="A:598" class="id"><span name="A:598" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L853" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:34727" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">{fset</a></span>&nbsp;(<span id="ref:34734" class="id link"><a href="mathcomp.classical.cardinality.html#T1:596">T1</a></span><span id="ref:34736" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#11c698c8685bb8ab1cf725545c085ac4"> *</a></span><span id="ref:34738" class="id"> </span><span id="ref:34739" class="id link"><a href="mathcomp.classical.cardinality.html#T2:597">T2</a></span>)<span id="ref:34742" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">}</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:34747" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">{fset</a></span><span id="ref:34752" class="id"> </span><span id="ref:34753" class="id link"><a href="mathcomp.classical.cardinality.html#T1:596">T1</a></span><span id="ref:34755" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">}</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:34762" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89">[fset</a></span><span id="ref:34767" class="id"> </span><span id="ref:34768" class="id link"><a href="mathcomp.classical.cardinality.html#x:599">x</a></span>.<span id="ref:34770" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#::pair_scope:x_'.1'">1</a></span><span id="ref:34771" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89"> |</a></span><span id="ref:34773" class="id"> </span><span id="x:599" class="id"><span name="x:599" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L854" target="_blank">Source code</a></span></span></span><span id="ref:34775" class="gallina-kwd link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89"> in</a></span><span id="ref:34778" class="id"> </span><span id="ref:34779" class="id link"><a href="mathcomp.classical.cardinality.html#A:598">A</a></span><span id="ref:34780" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89">]</a></span><span class="id">%fset</span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="snd_fset" class="id"><span name="snd_fset" class="id anchor tooltip">snd_fset<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>emptyE :
-(forall T : emptyType, all_equal_to (set0 : set T)) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U), (A #&lt;= B)%card) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
- (B #&lt;= A)%card = (B == set0)) *
-(forall (T : eqType) (x y : T), (x == y : Prop) = (x = y)) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
- (B #= A)%card = (B == set0)) *
-(forall (T : emptyType) (U : Type) (A : set T) (B : set U),
- (A #= B)%card = (B == set0))
+<span class="vernacular">Definition</span><span class="id"> </span><span id="snd_fset" class="id"><span name="snd_fset" class="id anchor tooltip">snd_fset<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>fst_fset : forall [T1 T2 : choiceType], {fset T1 * T2} -&gt; {fset T1}
 
-emptyE is not universe polymorphic
-emptyE is transparent
-Expands to: Constant mathcomp.classical.cardinality.emptyE
+fst_fset is not universe polymorphic
+Arguments fst_fset [T1 T2] A
+fst_fset is transparent
+Expands to: Constant mathcomp.classical.cardinality.fst_fset
 Declared in
-library mathcomp.classical.cardinality, line 370, characters 11-17
+library mathcomp.classical.cardinality, line 853, characters 11-19
 </p><hr><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L855" target="_blank">Source code</a></span></span></span>&nbsp;(<span id="T1:600" class="id"><span name="T1:600" class="id anchor tooltip">T1<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L855" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="T2:601" class="id"><span name="T2:601" class="id anchor tooltip">T2<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L855" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:34817" class="id link"><a href="https://math-comp.github.io/htmldoc_2_6_0/mathcomp.boot.choice.html#Choice.Exports.choiceType">choiceType</a></span>)&nbsp;(<span id="A:602" class="id"><span name="A:602" class="id anchor tooltip">A<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L855" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> </span><span id="ref:34834" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">{fset</a></span>&nbsp;(<span id="ref:34841" class="id link"><a href="mathcomp.classical.cardinality.html#T1:600">T1</a></span><span id="ref:34843" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.Init.Datatypes.html#11c698c8685bb8ab1cf725545c085ac4"> *</a></span><span id="ref:34845" class="id"> </span><span id="ref:34846" class="id link"><a href="mathcomp.classical.cardinality.html#T2:601">T2</a></span>)<span id="ref:34849" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">}</a></span>)<span class="id"> :</span><span class="id"> </span><span id="ref:34854" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">{fset</a></span><span id="ref:34859" class="id"> </span><span id="ref:34860" class="id link"><a href="mathcomp.classical.cardinality.html#T2:601">T2</a></span><span id="ref:34862" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#56b55a79be47ef2ec896f3a7734c305c">}</a></span><span class="id"> :=</span><br>
 &nbsp;&nbsp;<span id="ref:34869" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89">[fset</a></span><span id="ref:34874" class="id"> </span><span id="ref:34875" class="id link"><a href="mathcomp.classical.cardinality.html#x:603">x</a></span>.<span id="ref:34877" class="id link"><a href="https://rocq-prover.org/corelib/Corelib.ssr.ssrfun.html#::pair_scope:x_'.2'">2</a></span><span id="ref:34878" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89"> |</a></span><span id="ref:34880" class="id"> </span><span id="x:603" class="id"><span name="x:603" class="id anchor tooltip">x<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L856" target="_blank">Source code</a></span></span></span><span id="ref:34882" class="gallina-kwd link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89"> in</a></span><span id="ref:34885" class="id"> </span><span id="ref:34886" class="id link"><a href="mathcomp.classical.cardinality.html#A:602">A</a></span><span id="ref:34887" class="id link"><a href="NOTFOUND the module url for mathcomp.finmap.finmap#6001bf45df8f6b6e57fd188448320a89">]</a></span><span class="id">%fset</span>.<br>
 <span class="vernacular">Notation</span>&nbsp;<span id="18d2f9d0ec0b31d06037469aaf9184f7" class="id"><span name="18d2f9d0ec0b31d06037469aaf9184f7" class="quoted id anchor tooltip">&quot;A .`1&quot;<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L857" target="_blank">Source code</a></span></span></span><span class="id"> :=</span>&nbsp;(<span id="ref:34916" class="id link"><a href="mathcomp.classical.cardinality.html#fst_fset">fst_fset</a></span><span class="id"> A</span>)<span class="id"> :</span><span class="id"> fset_scope</span>.<br>
@@ -2034,31 +2058,7 @@ Qed.</div></details>
 <div class="block section">
 <span class="vernacular">Section fimfun_pred.</span><br>
 <span class="vernacular">Context</span><span class="id"> {</span><span id="fimfun_pred.aT" class="id"><span name="fimfun_pred.aT" class="id anchor tooltip">aT<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L1346" target="_blank">Source code</a></span></span></span><span class="id"> </span><span id="fimfun_pred.rT" class="id"><span name="fimfun_pred.rT" class="id anchor tooltip">rT<span class="tooltip-area"><a href="https://github.com/math-comp/analysis/tree/ad5cd75386afc6f3e514c8570b53ee728c303f12/classical/cardinality.v#L1346" target="_blank">Source code</a></span></span></span><span class="id"> :</span><span class="id"> Type}</span>.<br>
-<span class="vernacular">Definition</span><span class="id"> </span><span id="fimfun" class="id"><span name="fimfun" class="id anchor tooltip">fimfun<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>countable : forall [T : Type], set T -&gt; bool
-
-countable is not universe polymorphic
-Arguments countable [T]%_type_scope A%_classical_set_scope
-countable is transparent
-Expands to: Constant mathcomp.classical.cardinality.countable
-Declared in
-library mathcomp.classical.cardinality, line 466, characters 11-20
-fset_set : forall [T : choiceType], set T -&gt; {fset T}
-
-fset_set is not universe polymorphic
-Arguments fset_set [T] A%_classical_set_scope
-fset_set is transparent
-Expands to: Constant mathcomp.classical.cardinality.fset_set
-Declared in
-library mathcomp.classical.cardinality, line 768, characters 11-19
-fst_fset : forall [T1 T2 : choiceType], {fset T1 * T2} -&gt; {fset T1}
-
-fst_fset is not universe polymorphic
-Arguments fst_fset [T1 T2] A
-fst_fset is transparent
-Expands to: Constant mathcomp.classical.cardinality.fst_fset
-Declared in
-library mathcomp.classical.cardinality, line 853, characters 11-19
-snd_fset : forall [T1 T2 : choiceType], {fset T1 * T2} -&gt; {fset T2}
+<span class="vernacular">Definition</span><span class="id"> </span><span id="fimfun" class="id"><span name="fimfun" class="id anchor tooltip">fimfun<span class="tooltip-area"><!-- html-validate-disable-block element-permitted-content --><p>snd_fset : forall [T1 T2 : choiceType], {fset T1 * T2} -&gt; {fset T2}
 
 snd_fset is not universe polymorphic
 Arguments snd_fset [T1 T2] A
